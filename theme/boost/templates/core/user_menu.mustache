@@ -1,0 +1,50 @@
+<div class="usermenu">
+    {{#unauthenticateduser}}
+        <span class="login ps-2">
+            {{#url}}<a href="{{url}}" class="btn btn-primary fw-bold">{{#str}} login, core {{/str}}</a>{{/url}}
+        </span>
+    {{/unauthenticateduser}}
+
+    {{^unauthenticateduser}}
+        <div class="dropdown" id="user-menu-dropdown-container">
+            {{! data-bs-toggle dành cho Moodle 4.x/5.x }}
+            <a href="#" role="button" id="user-menu-toggle" 
+               data-bs-toggle="dropdown" 
+               aria-haspopup="true" 
+               aria-expanded="false" 
+               class="btn d-flex align-items-center px-1 py-1 border-0 text-decoration-none">
+                
+                <div class="userbutton-wrapper d-flex align-items-center position-relative bg-light rounded-circle justify-content-center" style="width: 42px; height: 42px; border: 2px solid #e2e8f0;">
+                    <span class="userbutton font-weight-bold text-dark" style="font-size: 0.9rem;">
+                        {{#metadata}}{{{content}}}{{/metadata}}
+                        {{^metadata}}{{{userfullname}}}{{/metadata}}
+                    </span>
+                    <span class="online-led-pulse"></span> {{! Đèn LED }}
+                </div>
+                <i class="fa fa-caret-down ms-1 text-muted" style="font-size: 0.8rem;"></i>
+            </a>
+            
+            <div id="user-action-menu" class="dropdown-menu dropdown-menu-end shadow-lg border-0 mt-2 p-2" style="min-width: 250px; border-radius: 15px; z-index: 2000;">
+                <div id="carousel-item-main">
+                    {{> core/user_action_menu_items }}
+                </div>
+            </div>
+        </div>
+    {{/unauthenticateduser}}
+</div>
+
+{{#js}}
+require(['jquery'], function($) {
+    // Đoạn mã 'bảo hiểm' đảm bảo click là phải ra
+    $('#user-menu-toggle').on('click', function(e) {
+        e.preventDefault();
+        $(this).parent().find('.dropdown-menu').toggleClass('show');
+    });
+
+    $(document).on('click', function(e) {
+        if (!$(e.target).closest('.usermenu').length) {
+            $('.usermenu .dropdown-menu').removeClass('show');
+        }
+    });
+});
+{{/js}}

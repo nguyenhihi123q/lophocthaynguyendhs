@@ -1,0 +1,13 @@
+.adaptive-card {
+    transition: transform 0.2s;
+    border-left: 4px solid #007bff !important;
+}
+.advanced-option {
+    border-left: 4px solid #28a745 !important;
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(40, 167, 69, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0); }
+}

@@ -1,0 +1,11 @@
+# Loại bỏ thư mục dữ liệu (Rất nặng và chứa thông tin cá nhân)
+/moodledata/
+/cache/
+/localcache/
+/sessions/
+/temp/
+/trashdir/
+
+
+# Loại bỏ các file log
+*.log

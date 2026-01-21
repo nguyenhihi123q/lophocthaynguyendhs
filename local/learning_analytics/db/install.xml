@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/learning_analytics/db" VERSION="2026011906" COMMENT="Learning analytics tables">
+    <TABLES>
+        <TABLE NAME="local_la_log" COMMENT="Learning analytics log">
+            <FIELDS>
+                <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+                <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true"/>
+                <FIELD NAME="event" TYPE="char" LENGTH="50" NOTNULL="true"/>
+                <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true"/>
+            </FIELDS>
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+            </KEYS>
+        </TABLE>
+
+        <TABLE NAME="local_la_recommend" COMMENT="Lưu trữ lộ trình học thích ứng">
+            <FIELDS>
+                <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+                <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true"/>
+                <FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true"/>
+                <FIELD NAME="current_cmid" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Bài vừa học xong"/>
+                <FIELD NAME="suggested_cmid" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Bài thuật toán đề xuất"/>
+                <FIELD NAME="reason" TYPE="char" LENGTH="20" NOTNULL="true" COMMENT="remedial, popular, or advanced"/>
+                <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true"/>
+            </FIELDS>
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+            </KEYS>
+            <INDEXES>
+                <INDEX NAME="user_course" UNIQUE="false" FIELDS="userid, courseid"/>
+            </INDEXES>
+        </TABLE>
+    </TABLES>
+</XMLDB>
