@@ -19,7 +19,7 @@ $CFG->dboptions = array (
 );
 
 $CFG->wwwroot   = 'http://localhost/lophocthaynguyendhs';
-$CFG->dataroot  = 'C:\\Xampp\\moodledata';
+$CFG->dataroot  = 'D:\\Xampp\\moodledata';
 $CFG->admin     = 'admin';
 
 $CFG->directorypermissions = 0777;
