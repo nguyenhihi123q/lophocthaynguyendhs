@@ -73,4 +73,20 @@ class analytics_helper {
             return null;
         }
     }
+
+    // ... (Giữ nguyên code cũ)
+
+    /**
+     * Tìm ID bài học dựa trên từ khóa trong tên (Ví dụ: "Bài 7")
+     */
+    public static function find_cmid_by_name($courseid, $keyword) {
+        $modinfo = \get_fast_modinfo($courseid);
+        foreach ($modinfo->cms as $cm) {
+            // 👇 SỬA Ở ĐÂY: Thêm dấu \ trước core_text
+            if (strpos(\core_text::strtolower($cm->name), \core_text::strtolower($keyword)) !== false) {
+                return $cm->id;
+            }
+        }
+        return null; 
+    }
 }
