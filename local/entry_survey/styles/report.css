@@ -1,0 +1,253 @@
+/**
+ * Entry Survey - Report Styles
+ */
+
+.survey-report-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #5B9BD5 0%, #3D7AB3 100%);
+    border-radius: 1rem;
+    color: #fff;
+}
+
+.report-header h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.report-header p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.report-header .header-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.report-header .btn {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.report-header .btn-success {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.report-header .btn-success:hover {
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+.report-header .btn-primary {
+    background: #fff;
+    color: #3D7AB3;
+}
+
+.report-header .btn-primary:hover {
+    background: #f0f0f0;
+}
+
+/* Table Styles */
+.survey-table {
+    background: #fff;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(91, 155, 213, 0.1);
+}
+
+.survey-table thead th {
+    background: #F5F8FC;
+    color: #3D7AB3;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 1rem 0.75rem;
+    border: none;
+    white-space: nowrap;
+}
+
+.survey-table tbody td {
+    padding: 0.75rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #E8EEF5;
+    font-size: 0.9rem;
+}
+
+.survey-table tbody tr:hover {
+    background: #F5F8FC;
+}
+
+/* Badges */
+.badge {
+    padding: 0.35rem 0.65rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.badge-grade {
+    background: linear-gradient(135deg, #5B9BD5, #3D7AB3);
+    color: #fff;
+}
+
+.badge-goal {
+    background: linear-gradient(135deg, #4ECDC4, #45B7AF);
+    color: #fff;
+}
+
+.badge-subject {
+    background: linear-gradient(135deg, #F7B733, #E8A400);
+    color: #fff;
+}
+
+.badge-career {
+    background: linear-gradient(135deg, #9B59B6, #8E44AD);
+    color: #fff;
+}
+
+/* Tech Level */
+.tech-level {
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.tech-1 {
+    background: #E8EEF5;
+    color: #718096;
+}
+
+.tech-2 {
+    background: #DDE7F4;
+    color: #5B9BD5;
+}
+
+.tech-3 {
+    background: linear-gradient(135deg, #45B7AF, #3AA099);
+    color: #fff;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(91, 155, 213, 0.1);
+}
+
+.stat-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2D3748;
+    margin: 0 0 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #E8EEF5;
+}
+
+.stat-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.stat-bar-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.stat-bar-item .label {
+    width: 100px;
+    font-size: 0.9rem;
+    color: #2D3748;
+    flex-shrink: 0;
+}
+
+.stat-bar-item .bar-container {
+    flex: 1;
+    height: 24px;
+    background: #F5F8FC;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.stat-bar-item .bar {
+    height: 100%;
+    border-radius: 12px;
+    transition: width 0.5s ease;
+}
+
+.stat-bar-item .value {
+    width: 80px;
+    font-size: 0.85rem;
+    color: #718096;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+/* Alert */
+.alert-info {
+    background: #DDE7F4;
+    color: #3D7AB3;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 1rem 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .report-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-bar-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .stat-bar-item .label,
+    .stat-bar-item .value {
+        width: auto;
+    }
+
+    .stat-bar-item .bar-container {
+        width: 100%;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+}

@@ -1,0 +1,846 @@
+// =====================================================
+// MY COURSES PAGE STYLES - Trang Các Khóa Học Của Tôi
+// Phong cách hiện đại, tối giản với tông màu xanh dương nhạt
+// Giảm tải nhận thức, dễ quan sát
+// =====================================================
+
+// === Kế thừa màu từ dashboard ===
+$mycourses-primary: #5B9BD5;
+$mycourses-primary-light: #89BDE8;
+$mycourses-primary-lighter: #DDE7F4;
+$mycourses-primary-dark: #3D7AB3;
+$mycourses-accent: #4ECDC4;
+$mycourses-warning: #F7B733;
+$mycourses-success: #45B7AF;
+$mycourses-bg: #F5F8FC;
+$mycourses-card-bg: #FFFFFF;
+$mycourses-text-primary: #2D3748;
+$mycourses-text-secondary: #718096;
+$mycourses-text-muted: #A0AEC0;
+$mycourses-border: #E8EEF5;
+$mycourses-shadow: rgba(91, 155, 213, 0.1);
+
+// === Main Page Layout ===
+.pagelayout-mycourses,
+#page-my-courses,
+.page-mycourses {
+    background: linear-gradient(135deg, $mycourses-bg 0%, #EDF2F9 100%);
+    min-height: 100vh;
+
+    // === Page Header ===
+    #page-header {
+        background: linear-gradient(135deg, $mycourses-primary 0%, $mycourses-primary-dark 100%);
+        padding: 2rem 2.5rem;
+        border-radius: 0 0 1.5rem 1.5rem;
+        margin-bottom: 0;
+        box-shadow: 0 4px 20px $mycourses-shadow;
+        position: relative;
+        overflow: hidden;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -10%;
+            width: 250px;
+            height: 250px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -5%;
+            width: 180px;
+            height: 180px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+        }
+
+        .page-header-headings {
+            background: none;
+            position: relative;
+            z-index: 1;
+
+            h1 {
+                color: #fff !important;
+                font-weight: 700;
+                font-size: 1.85rem;
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                letter-spacing: -0.02em;
+            }
+        }
+
+        // === Header Action Buttons ===
+        .header-actions-container {
+            position: relative;
+            z-index: 1;
+
+            .btn-group {
+                gap: 0.5rem;
+
+                .btn {
+                    border-radius: 0.75rem;
+                    padding: 0.65rem 1.25rem;
+                    font-weight: 500;
+                    transition: all 0.3s ease;
+                    border: none;
+
+                    &.btn-outline-secondary,
+                    &:not(.btn-primary) {
+                        background: rgba(255, 255, 255, 0.15);
+                        color: #fff;
+                        border: 1px solid rgba(255, 255, 255, 0.25);
+                        backdrop-filter: blur(10px);
+
+                        &:hover {
+                            background: rgba(255, 255, 255, 0.25);
+                            transform: translateY(-2px);
+                        }
+                    }
+
+                    &.btn-primary {
+                        background: #fff;
+                        color: $mycourses-primary-dark;
+                        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+                        &:hover {
+                            background: $mycourses-primary-lighter;
+                            transform: translateY(-2px);
+                            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // === Main Content Area ===
+    #page-content {
+        padding: 2rem 0;
+    }
+
+    #region-main {
+        background: transparent;
+
+        >.card {
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+    }
+
+    // === Course Overview Card ===
+    .block_myoverview {
+        background: $mycourses-card-bg;
+        border-radius: 1.25rem;
+        box-shadow: 0 4px 25px $mycourses-shadow;
+        border: none;
+        overflow: hidden;
+
+        .card-body {
+            padding: 0;
+        }
+
+        // === Course Overview Header ===
+        .course-overview-header,
+        .block-header {
+            background: linear-gradient(135deg, $mycourses-primary-lighter 0%, rgba(91, 155, 213, 0.08) 100%);
+            padding: 1.25rem 1.75rem;
+            border-bottom: 1px solid $mycourses-border;
+
+            h5,
+            .h5,
+            .block-title {
+                color: $mycourses-primary-dark;
+                font-weight: 600;
+                font-size: 1.15rem;
+                margin: 0;
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+
+                &::before {
+                    content: '';
+                    width: 4px;
+                    height: 24px;
+                    background: linear-gradient(180deg, $mycourses-primary 0%, $mycourses-accent 100%);
+                    border-radius: 2px;
+                }
+            }
+        }
+
+        // === Filter Controls ===
+        .paged-content-controls,
+        .course-filter-controls {
+            padding: 1.25rem 1.75rem;
+            background: #FAFBFC;
+            border-bottom: 1px solid $mycourses-border;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            .dropdown {
+                .btn {
+                    background: #fff;
+                    border: 1px solid $mycourses-border;
+                    border-radius: 0.625rem;
+                    padding: 0.5rem 1rem;
+                    color: $mycourses-text-primary;
+                    font-size: 0.9rem;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        border-color: $mycourses-primary;
+                        box-shadow: 0 2px 8px rgba(91, 155, 213, 0.15);
+                    }
+
+                    &:focus {
+                        border-color: $mycourses-primary;
+                        box-shadow: 0 0 0 3px rgba(91, 155, 213, 0.1);
+                    }
+                }
+
+                .dropdown-menu {
+                    border: none;
+                    border-radius: 0.75rem;
+                    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+                    padding: 0.5rem;
+
+                    .dropdown-item {
+                        border-radius: 0.5rem;
+                        padding: 0.65rem 1rem;
+                        color: $mycourses-text-primary;
+                        transition: all 0.2s ease;
+
+                        &:hover,
+                        &.active {
+                            background: $mycourses-primary;
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+
+            // Search Input
+            input[type="text"],
+            input[type="search"],
+            .form-control {
+                background: #fff;
+                border: 1px solid $mycourses-border;
+                border-radius: 0.625rem;
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+                min-width: 200px;
+                transition: all 0.3s ease;
+
+                &:focus {
+                    border-color: $mycourses-primary;
+                    box-shadow: 0 0 0 3px rgba(91, 155, 213, 0.1);
+                    outline: none;
+                }
+
+                &::placeholder {
+                    color: $mycourses-text-muted;
+                }
+            }
+
+            // View Toggle Buttons
+            .btn-group .btn-icon-only,
+            [data-region="view-toggle"] .btn {
+                width: 40px;
+                height: 40px;
+                padding: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 0.5rem;
+                background: #fff;
+                border: 1px solid $mycourses-border;
+                color: $mycourses-text-secondary;
+                transition: all 0.2s ease;
+
+                &:hover,
+                &.active {
+                    background: $mycourses-primary;
+                    color: #fff;
+                    border-color: $mycourses-primary;
+                }
+            }
+        }
+
+        // === Course Cards Container ===
+        .paged-content-page-container {
+            padding: 1.5rem;
+            background: $mycourses-bg;
+        }
+    }
+
+    // === Course Card Deck ===
+    .dashboard-card-deck {
+        display: grid !important;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+        padding: 0;
+
+        &.fixed-width-cards {
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        }
+    }
+
+    // === Individual Course Card ===
+    .dashboard-card {
+        background: $mycourses-card-bg;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 4px 20px $mycourses-shadow;
+        border: none;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+
+        &:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(91, 155, 213, 0.2);
+
+            .dashboard-card-img {
+                transform: scale(1.05);
+            }
+
+            .course-card-actions {
+                opacity: 1;
+            }
+        }
+
+        // === Course Image ===
+        .dashboard-card-img {
+            height: 160px !important;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.35s ease;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                height: 60%;
+                background: linear-gradient(to top, rgba(0, 0, 0, 0.5) 0%, transparent 100%);
+            }
+
+            // === Category Badge ===
+            .course-category {
+                position: absolute;
+                top: 12px;
+                left: 12px;
+                z-index: 2;
+                background: linear-gradient(135deg, $mycourses-primary 0%, $mycourses-primary-dark 100%);
+                color: #fff;
+                padding: 0.35rem 0.85rem;
+                border-radius: 2rem;
+                font-size: 0.75rem;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.03em;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+
+                span.categoryname {
+                    color: #fff;
+                }
+            }
+        }
+
+        // === Course Body ===
+        .card-body.course-info-container {
+            padding: 1.25rem;
+            position: relative;
+
+            .coursename {
+                margin-bottom: 0.5rem;
+
+                a,
+                .text-truncate {
+                    font-weight: 600;
+                    font-size: 1.05rem;
+                    color: $mycourses-text-primary;
+                    line-height: 1.4;
+                    white-space: normal;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 2;
+                    -webkit-box-orient: vertical;
+                    overflow: hidden;
+                    transition: color 0.2s ease;
+
+                    &:hover {
+                        color: $mycourses-primary;
+                    }
+                }
+            }
+
+            .course-summary {
+                font-size: 0.875rem;
+                color: $mycourses-text-secondary;
+                line-height: 1.5;
+                margin-top: 0.5rem;
+            }
+        }
+
+        // === Progress Section ===
+        .dashboard-card-footer,
+        .card-footer {
+            background: linear-gradient(135deg, $mycourses-primary-lighter 0%, #fff 100%);
+            padding: 1rem 1.25rem;
+            border-top: 1px solid $mycourses-border;
+
+            .progress {
+                height: 10px;
+                border-radius: 5px;
+                background: rgba(91, 155, 213, 0.15);
+                overflow: visible;
+                position: relative;
+
+                .progress-bar {
+                    background: linear-gradient(90deg, $mycourses-primary 0%, $mycourses-accent 100%);
+                    border-radius: 5px;
+                    position: relative;
+                    transition: width 0.6s ease;
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        right: -4px;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        width: 16px;
+                        height: 16px;
+                        background: #fff;
+                        border: 3px solid $mycourses-primary;
+                        border-radius: 50%;
+                        box-shadow: 0 2px 8px rgba(91, 155, 213, 0.4);
+                    }
+                }
+            }
+
+            .progress-text,
+            small {
+                font-size: 0.8rem;
+                font-weight: 500;
+                color: $mycourses-text-secondary;
+                margin-top: 0.5rem;
+                display: block;
+            }
+        }
+
+        // === Action Menu ===
+        .course-card-actions,
+        .dashboard-card-footer.menu {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 3;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+
+            .btn.btn-link.btn-icon {
+                width: 36px;
+                height: 36px;
+                background: rgba(255, 255, 255, 0.95);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: $mycourses-text-primary;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+                transition: all 0.2s ease;
+
+                &:hover {
+                    background: $mycourses-primary;
+                    color: #fff;
+                    transform: rotate(90deg);
+                }
+            }
+        }
+
+        // === Dimmed State (Hidden Courses) ===
+        &.dimmed {
+            opacity: 0.7;
+
+            .dashboard-card-img::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.4);
+                z-index: 1;
+            }
+        }
+    }
+
+    // === List View ===
+    .course-listitem,
+    .list-group-item {
+        background: $mycourses-card-bg;
+        border-radius: 0.75rem;
+        margin-bottom: 0.75rem;
+        border: none;
+        box-shadow: 0 2px 12px $mycourses-shadow;
+        padding: 1rem 1.25rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        transition: all 0.3s ease;
+
+        &:hover {
+            transform: translateX(8px);
+            box-shadow: 0 4px 20px rgba(91, 155, 213, 0.15);
+            background: linear-gradient(135deg, #fff 0%, $mycourses-primary-lighter 100%);
+        }
+
+        .course-listitem-img {
+            width: 80px;
+            height: 60px;
+            border-radius: 0.5rem;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .course-listitem-content {
+            flex: 1;
+
+            .coursename {
+                font-weight: 600;
+                color: $mycourses-text-primary;
+            }
+
+            .progress {
+                height: 6px;
+                margin-top: 0.5rem;
+                max-width: 200px;
+            }
+        }
+    }
+
+    // === Summary View ===
+    .course-summaryitem {
+        background: $mycourses-card-bg;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 4px 20px $mycourses-shadow;
+        margin-bottom: 1.5rem;
+        display: flex;
+        border: none;
+
+        &:hover {
+            box-shadow: 0 8px 30px rgba(91, 155, 213, 0.18);
+        }
+
+        .course-summaryitem-img {
+            width: 35%;
+            min-height: 200px;
+            object-fit: cover;
+        }
+
+        .course-summaryitem-content {
+            flex: 1;
+            padding: 1.5rem;
+        }
+    }
+
+    // === Empty State ===
+    .empty-state-container,
+    [data-region="empty-message"] {
+        padding: 4rem 2rem;
+        text-align: center;
+
+        .empty-state-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, $mycourses-primary-lighter 0%, #fff 100%);
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .icon {
+                font-size: 3rem;
+                color: $mycourses-primary;
+            }
+        }
+
+        h5,
+        .h5 {
+            color: $mycourses-text-primary;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            color: $mycourses-text-secondary;
+            font-size: 1rem;
+            max-width: 400px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, $mycourses-primary 0%, $mycourses-primary-dark 100%);
+            border: none;
+            border-radius: 0.75rem;
+            padding: 0.75rem 2rem;
+            font-weight: 500;
+
+            &:hover {
+                transform: scale(1.05);
+                box-shadow: 0 4px 20px rgba(91, 155, 213, 0.4);
+            }
+        }
+    }
+
+    // === Pagination ===
+    .paging,
+    .pagination {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 1.5rem;
+
+        .page-item {
+            .page-link {
+                width: 40px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 0.5rem;
+                border: 1px solid $mycourses-border;
+                background: #fff;
+                color: $mycourses-text-primary;
+                font-weight: 500;
+                transition: all 0.2s ease;
+
+                &:hover {
+                    background: $mycourses-primary-lighter;
+                    border-color: $mycourses-primary-light;
+                }
+            }
+
+            &.active .page-link {
+                background: $mycourses-primary;
+                border-color: $mycourses-primary;
+                color: #fff;
+            }
+        }
+    }
+
+    // === Loading State ===
+    .loading-icon {
+        text-align: center;
+        padding: 3rem;
+
+        .icon {
+            font-size: 2rem;
+            color: $mycourses-primary;
+            animation: spin 1s linear infinite;
+        }
+    }
+}
+
+// === Quick Course Stats Widget ===
+.course-stats-widget {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px $mycourses-shadow;
+
+    .stats-header {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 1.25rem;
+
+        .stats-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, $mycourses-primary 0%, $mycourses-primary-dark 100%);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.25rem;
+        }
+
+        .stats-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: $mycourses-text-primary;
+        }
+    }
+
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background: $mycourses-bg;
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+
+            &:hover {
+                background: $mycourses-primary-lighter;
+                transform: translateY(-4px);
+            }
+
+            .stat-value {
+                font-size: 1.75rem;
+                font-weight: 700;
+                color: $mycourses-primary;
+                line-height: 1;
+            }
+
+            .stat-label {
+                font-size: 0.8rem;
+                color: $mycourses-text-secondary;
+                margin-top: 0.5rem;
+            }
+        }
+    }
+}
+
+// === Animation Keyframes ===
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// === Apply Animations ===
+.pagelayout-mycourses,
+.page-mycourses {
+    .dashboard-card {
+        animation: slideInUp 0.5s ease-out both;
+
+        @for $i from 1 through 12 {
+            &:nth-child(#{$i}) {
+                animation-delay: #{$i * 0.08}s;
+            }
+        }
+    }
+}
+
+// === Responsive - Tablet ===
+@include media-breakpoint-down(lg) {
+
+    .pagelayout-mycourses,
+    .page-mycourses {
+        .dashboard-card-deck {
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.25rem;
+        }
+
+        .course-stats-widget .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+}
+
+// === Responsive - Mobile ===
+@include media-breakpoint-down(md) {
+
+    .pagelayout-mycourses,
+    .page-mycourses {
+        #page-header {
+            padding: 1.5rem;
+            border-radius: 0 0 1rem 1rem;
+
+            .page-header-headings h1 {
+                font-size: 1.5rem;
+            }
+
+            .header-actions-container .btn-group {
+                flex-direction: column;
+                width: 100%;
+
+                .btn {
+                    width: 100%;
+                    justify-content: center;
+                }
+            }
+        }
+
+        .dashboard-card-deck {
+            grid-template-columns: 1fr !important;
+        }
+
+        .block_myoverview {
+            border-radius: 0.75rem;
+
+            .paged-content-controls {
+                flex-direction: column;
+                align-items: stretch;
+
+                .dropdown,
+                input[type="text"] {
+                    width: 100%;
+                }
+            }
+        }
+
+        .course-stats-widget .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .course-summaryitem {
+            flex-direction: column;
+
+            .course-summaryitem-img {
+                width: 100%;
+                min-height: 150px;
+            }
+        }
+    }
+}
+
+// === Print Styles ===
+@media print {
+
+    .pagelayout-mycourses,
+    .page-mycourses {
+        background: #fff;
+
+        .dashboard-card,
+        .block_myoverview {
+            box-shadow: none;
+            border: 1px solid #ddd;
+        }
+
+        #page-header {
+            background: #333;
+        }
+    }
+}

@@ -1,0 +1,1641 @@
+/**
+ * Custom Dashboard Styles - Giao diện Bảng Điều Khiển
+ * Phong cách hiện đại, tối giản với tông màu xanh dương nhạt
+ * Tập trung vào trải nghiệm học tập
+ * 
+ * Để sử dụng: Copy toàn bộ CSS này vào:
+ * Site Administration > Appearance > Themes > Moove > Advanced settings > Raw SCSS
+ */
+
+/* === Color Variables === */
+:root {
+    --dashboard-primary: #5B9BD5;
+    --dashboard-primary-light: #89BDE8;
+    --dashboard-primary-lighter: #DDE7F4;
+    --dashboard-primary-dark: #3D7AB3;
+    --dashboard-accent: #4ECDC4;
+    --dashboard-warning: #F7B733;
+    --dashboard-success: #45B7AF;
+    --dashboard-bg: #F5F8FC;
+    --dashboard-card-bg: #FFFFFF;
+    --dashboard-text-primary: #2D3748;
+    --dashboard-text-secondary: #718096;
+    --dashboard-text-muted: #A0AEC0;
+    --dashboard-border: #E8EEF5;
+    --dashboard-shadow: rgba(91, 155, 213, 0.1);
+}
+
+/* === Page Layout for Dashboard === */
+.pagelayout-mydashboard {
+    background: linear-gradient(135deg, var(--dashboard-bg) 0%, #EDF2F9 100%);
+    min-height: 100vh;
+}
+
+/* === Header Section === */
+.pagelayout-mydashboard #page-header {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    padding: 1.5rem 2rem;
+    border-radius: 0 0 1.5rem 1.5rem;
+    margin-bottom: 0;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+}
+
+.pagelayout-mydashboard #page-header h1 {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 1.75rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.pagelayout-mydashboard #page-header .page-header-headings {
+    background: none;
+}
+
+.pagelayout-mydashboard #page-header .page-header-headings h1 {
+    color: #fff !important;
+}
+
+.pagelayout-mydashboard #page-header .btn-primary,
+.pagelayout-mydashboard #page-header .btn-secondary {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard #page-header .btn-primary:hover,
+.pagelayout-mydashboard #page-header .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* === Main Content Area === */
+.pagelayout-mydashboard #page-content {
+    padding: 2rem 0;
+}
+
+.pagelayout-mydashboard #region-main {
+    background: transparent;
+}
+
+/* === Card Base Styles === */
+.pagelayout-mydashboard .card {
+    background: var(--dashboard-card-bg);
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(91, 155, 213, 0.15);
+}
+
+.pagelayout-mydashboard .card .card-header {
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, rgba(91, 155, 213, 0.05) 100%);
+    border-bottom: 1px solid var(--dashboard-border);
+    padding: 1.25rem 1.5rem;
+}
+
+.pagelayout-mydashboard .card .card-header h5,
+.pagelayout-mydashboard .card .card-header .h5,
+.pagelayout-mydashboard .card .card-header .card-title {
+    color: var(--dashboard-primary-dark);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.pagelayout-mydashboard .card .card-body {
+    padding: 1.5rem;
+}
+
+/* === Block Styles === */
+.pagelayout-mydashboard .block {
+    background: var(--dashboard-card-bg);
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    border: none;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.pagelayout-mydashboard .block .card-body.p-3 {
+    padding: 1.25rem !important;
+}
+
+.pagelayout-mydashboard .block .block-header {
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, rgba(91, 155, 213, 0.08) 100%);
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.pagelayout-mydashboard .block .header-title {
+    color: var(--dashboard-primary-dark);
+    font-weight: 600;
+}
+
+/* === Timeline Block - Mốc Thời Gian === */
+.pagelayout-mydashboard .block_timeline .card {
+    box-shadow: none;
+}
+
+.pagelayout-mydashboard .block_timeline .timeline-filter-controls {
+    background: var(--dashboard-primary-lighter);
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.pagelayout-mydashboard .block_timeline .timeline-filter-controls .dropdown .btn,
+.pagelayout-mydashboard .block_timeline .timeline-filter-controls .btn {
+    background: #fff;
+    border: 1px solid var(--dashboard-border);
+    color: var(--dashboard-text-primary);
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.pagelayout-mydashboard .block_timeline .timeline-filter-controls .dropdown .btn:hover,
+.pagelayout-mydashboard .block_timeline .timeline-filter-controls .btn:hover {
+    background: var(--dashboard-primary);
+    color: #fff;
+    border-color: var(--dashboard-primary);
+}
+
+.pagelayout-mydashboard .block_timeline .event-list-container .event-item,
+.pagelayout-mydashboard .block_timeline .event-list-container .activity-item {
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid var(--dashboard-primary);
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .block_timeline .event-list-container .event-item:hover,
+.pagelayout-mydashboard .block_timeline .event-list-container .activity-item:hover {
+    background: var(--dashboard-primary-lighter);
+    transform: translateX(4px);
+}
+
+.pagelayout-mydashboard .block_timeline .event-list-container .icon {
+    color: var(--dashboard-primary);
+}
+
+.pagelayout-mydashboard .block_timeline .text-muted {
+    color: var(--dashboard-text-secondary) !important;
+}
+
+/* === Calendar Block - Lịch Học === */
+.pagelayout-mydashboard .block_calendar_month .card {
+    box-shadow: none;
+}
+
+.pagelayout-mydashboard .block_calendar_month .calendar-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0.5rem;
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.pagelayout-mydashboard .block_calendar_month .calendar-controls .btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: #fff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .block_calendar_month .calendar-controls .btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.pagelayout-mydashboard .block_calendar_month .calendar-controls .current {
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.pagelayout-mydashboard .block_calendar_month .calendarwrapper {
+    background: #fff;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 3px;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable th {
+    background: var(--dashboard-primary-lighter);
+    color: var(--dashboard-primary-dark);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    border-radius: 0.5rem;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td {
+    background: #F8FAFB;
+    border-radius: 0.5rem;
+    text-align: center;
+    padding: 0.5rem;
+    vertical-align: middle;
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td:hover {
+    background: var(--dashboard-primary-lighter);
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td.today {
+    background: var(--dashboard-primary);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(91, 155, 213, 0.3);
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td.today a {
+    color: #fff !important;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td.hasevent {
+    position: relative;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td.hasevent::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: var(--dashboard-accent);
+    border-radius: 50%;
+}
+
+.pagelayout-mydashboard .block_calendar_month table.calendartable td a {
+    color: var(--dashboard-text-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.pagelayout-mydashboard .block_calendar_month .content-centered .btn-primary,
+.pagelayout-mydashboard .block_calendar_month .content-centered .btn-secondary {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .block_calendar_month .content-centered .btn-primary:hover,
+.pagelayout-mydashboard .block_calendar_month .content-centered .btn-secondary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(91, 155, 213, 0.3);
+}
+
+/* === Recently Accessed Items === */
+.pagelayout-mydashboard .block_recentlyaccesseditems .dashboard-card-deck {
+    padding: 0.5rem;
+}
+
+.pagelayout-mydashboard .block_recentlyaccesseditems .recentlyaccesseditems-item,
+.pagelayout-mydashboard .block_recentlyaccesseditems .dashboard-card {
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    margin: 0.5rem;
+    border: 1px solid var(--dashboard-border);
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .block_recentlyaccesseditems .recentlyaccesseditems-item:hover,
+.pagelayout-mydashboard .block_recentlyaccesseditems .dashboard-card:hover {
+    background: var(--dashboard-primary-lighter);
+    border-color: var(--dashboard-primary-light);
+    transform: translateY(-2px);
+}
+
+.pagelayout-mydashboard .block_recentlyaccesseditems .icon {
+    color: var(--dashboard-primary);
+}
+
+/* === Course Cards === */
+.pagelayout-mydashboard .dashboard-card-deck {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0.5rem;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card {
+    background: var(--dashboard-card-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(91, 155, 213, 0.2);
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .dashboard-card-img {
+    height: 140px !important;
+    position: relative;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .course-category {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    border-radius: 0.5rem;
+    padding: 0.35rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .card-body.course-info-container {
+    padding: 1rem;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .text-truncate,
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .coursename {
+    font-weight: 600;
+    color: var(--dashboard-text-primary);
+    line-height: 1.4;
+}
+
+/* Progress bar */
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .progress {
+    height: 8px;
+    border-radius: 4px;
+    background: var(--dashboard-primary-lighter);
+    overflow: hidden;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .progress .progress-bar {
+    background: linear-gradient(90deg, var(--dashboard-primary) 0%, var(--dashboard-accent) 100%);
+    border-radius: 4px;
+}
+
+.pagelayout-mydashboard .dashboard-card-deck .dashboard-card .dashboard-card-footer {
+    background: #FAFBFC;
+    border-top: 1px solid var(--dashboard-border);
+    padding: 0.75rem 1rem;
+}
+
+/* === Quick Stats Cards === */
+.quick-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.25rem;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(91, 155, 213, 0.15);
+}
+
+.stat-card .stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.stat-card .stat-icon.courses {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+}
+
+.stat-card .stat-icon.completed {
+    background: linear-gradient(135deg, var(--dashboard-success) 0%, #56CCC3 100%);
+}
+
+.stat-card .stat-icon.upcoming {
+    background: linear-gradient(135deg, var(--dashboard-warning) 0%, #F9CF58 100%);
+}
+
+.stat-card .stat-icon.certificates {
+    background: linear-gradient(135deg, var(--dashboard-accent) 0%, #66E3DA 100%);
+}
+
+.stat-card .stat-content {
+    flex: 1;
+}
+
+.stat-card .stat-content .stat-number {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--dashboard-text-primary);
+    line-height: 1;
+}
+
+.stat-card .stat-content .stat-label {
+    font-size: 0.85rem;
+    color: var(--dashboard-text-secondary);
+    margin-top: 0.25rem;
+}
+
+/* === Welcome Banner === */
+.welcome-banner {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    border-radius: 1.25rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -25%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.welcome-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+}
+
+.welcome-banner .banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-banner .banner-content .greeting {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0.5rem;
+}
+
+.welcome-banner .banner-content .user-name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+
+.welcome-banner .banner-content .banner-message {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 500px;
+}
+
+.welcome-banner .banner-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.welcome-banner .banner-stats .banner-stat {
+    text-align: center;
+    padding: 0.75rem 1.25rem;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(10px);
+}
+
+.welcome-banner .banner-stats .banner-stat .stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.welcome-banner .banner-stats .banner-stat .stat-label {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* === Learning Suggestions === */
+.learning-suggestions {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    margin-bottom: 1.5rem;
+}
+
+.learning-suggestions .suggestion-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.learning-suggestions .suggestion-header .suggestion-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--dashboard-warning) 0%, #F9CF58 100%);
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.learning-suggestions .suggestion-header .suggestion-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--dashboard-text-primary);
+}
+
+.learning-suggestions .suggestion-list .suggestion-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--dashboard-bg);
+    border-radius: 0.75rem;
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.learning-suggestions .suggestion-list .suggestion-item:hover {
+    background: var(--dashboard-primary-lighter);
+    transform: translateX(4px);
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-icon {
+    width: 44px;
+    height: 44px;
+    background: #fff;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dashboard-primary);
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-content {
+    flex: 1;
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-content .item-title {
+    font-weight: 600;
+    color: var(--dashboard-text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-content .item-meta {
+    font-size: 0.85rem;
+    color: var(--dashboard-text-secondary);
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-action {
+    color: var(--dashboard-primary);
+}
+
+.learning-suggestions .suggestion-list .suggestion-item .item-action .icon {
+    font-size: 1.25rem;
+}
+
+/* === Learning Progress Widget === */
+.learning-progress-widget {
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, #fff 100%);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.learning-progress-widget .progress-title {
+    color: var(--dashboard-primary-dark);
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.learning-progress-widget .progress-ring {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.learning-progress-widget .progress-ring .ring-chart {
+    width: 120px;
+    height: 120px;
+    position: relative;
+}
+
+.learning-progress-widget .progress-ring .ring-chart svg {
+    transform: rotate(-90deg);
+}
+
+.learning-progress-widget .progress-ring .ring-chart .percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dashboard-primary-dark);
+}
+
+.learning-progress-widget .progress-ring .progress-stats {
+    flex: 1;
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--dashboard-border);
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item:last-child {
+    border-bottom: none;
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item .stat-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--dashboard-primary-lighter);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dashboard-primary);
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item .stat-info {
+    flex: 1;
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item .stat-info .stat-label {
+    font-size: 0.85rem;
+    color: var(--dashboard-text-secondary);
+}
+
+.learning-progress-widget .progress-ring .progress-stats .stat-item .stat-info .stat-value {
+    font-weight: 600;
+    color: var(--dashboard-text-primary);
+}
+
+/* === Buttons Styling === */
+.pagelayout-mydashboard .btn-primary {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(91, 155, 213, 0.3);
+}
+
+.pagelayout-mydashboard .btn-secondary {
+    background: var(--dashboard-primary-lighter);
+    border: 1px solid var(--dashboard-border);
+    color: var(--dashboard-primary-dark);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .btn-secondary:hover {
+    background: var(--dashboard-primary-light);
+    color: #fff;
+}
+
+/* === Dropdown Styling === */
+.pagelayout-mydashboard .dropdown-menu {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    padding: 0.5rem;
+}
+
+.pagelayout-mydashboard .dropdown-menu .dropdown-item {
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    color: var(--dashboard-text-primary);
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mydashboard .dropdown-menu .dropdown-item:hover,
+.pagelayout-mydashboard .dropdown-menu .dropdown-item:focus {
+    background: var(--dashboard-primary);
+    color: #fff;
+}
+
+/* === Form Controls === */
+.pagelayout-mydashboard .form-control,
+.pagelayout-mydashboard input[type="text"],
+.pagelayout-mydashboard input[type="search"] {
+    border: 1px solid var(--dashboard-border);
+    border-radius: 0.5rem;
+    padding: 0.625rem 1rem;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mydashboard .form-control:focus,
+.pagelayout-mydashboard input[type="text"]:focus,
+.pagelayout-mydashboard input[type="search"]:focus {
+    border-color: var(--dashboard-primary);
+    box-shadow: 0 0 0 3px rgba(91, 155, 213, 0.1);
+}
+
+/* === Empty State === */
+.pagelayout-mydashboard .empty-state,
+.pagelayout-mydashboard .no-items,
+.pagelayout-mydashboard .text-center.text-muted {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.pagelayout-mydashboard .empty-state .icon,
+.pagelayout-mydashboard .no-items .icon {
+    font-size: 4rem;
+    color: var(--dashboard-primary-light);
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.pagelayout-mydashboard .empty-state p,
+.pagelayout-mydashboard .no-items p {
+    color: var(--dashboard-text-secondary);
+    font-size: 1rem;
+}
+
+/* === Block Region Content === */
+.pagelayout-mydashboard #block-region-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.pagelayout-mydashboard #block-region-content .block {
+    flex: 1;
+    min-width: 300px;
+}
+
+.pagelayout-mydashboard #block-region-content .dashboard-card-deck:not(.fixed-width-cards) .dashboard-card {
+    width: calc(33.33% - 1.5rem);
+    margin: 0;
+}
+
+/* === Animation Keyframes === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* === Apply Animations === */
+.pagelayout-mydashboard .card,
+.pagelayout-mydashboard .block,
+.stat-card {
+    animation: fadeInUp 0.4s ease-out;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.pagelayout-mydashboard .dashboard-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+/* === Responsive - Tablet === */
+@media (max-width: 1024px) {
+    .pagelayout-mydashboard #block-region-content .dashboard-card-deck:not(.fixed-width-cards) .dashboard-card {
+        width: calc(50% - 1rem);
+    }
+
+    .quick-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-banner .banner-stats {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
+
+/* === Responsive - Mobile === */
+@media (max-width: 768px) {
+    .pagelayout-mydashboard #page-header {
+        padding: 1.25rem 1rem;
+        border-radius: 0 0 1rem 1rem;
+    }
+
+    .pagelayout-mydashboard #page-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .pagelayout-mydashboard #block-region-content .dashboard-card-deck:not(.fixed-width-cards) .dashboard-card {
+        width: 100%;
+    }
+
+    .quick-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-banner {
+        padding: 1.5rem;
+    }
+
+    .welcome-banner .banner-content .user-name {
+        font-size: 1.35rem;
+    }
+
+    .welcome-banner .banner-stats .banner-stat {
+        flex: 1;
+        min-width: 100px;
+    }
+
+    .learning-progress-widget .progress-ring {
+        flex-direction: column;
+    }
+
+    .learning-progress-widget .progress-ring .ring-chart {
+        margin-bottom: 1rem;
+    }
+}
+
+/* === Print Styles === */
+@media print {
+    .pagelayout-mydashboard {
+        background: #fff;
+    }
+
+    .pagelayout-mydashboard .card,
+    .pagelayout-mydashboard .block {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+
+/* =======================================================================
+   MY COURSES PAGE STYLES - Trang Các Khóa Học Của Tôi
+   Phong cách hiện đại, tối giản với tông màu xanh dương nhạt
+   ======================================================================= */
+
+/* === Main Page Layout === */
+.pagelayout-mycourses,
+#page-my-courses,
+.page-mycourses {
+    background: linear-gradient(135deg, var(--dashboard-bg) 0%, #EDF2F9 100%);
+    min-height: 100vh;
+}
+
+/* === Page Header === */
+.pagelayout-mycourses #page-header,
+.page-mycourses #page-header {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    padding: 2rem 2.5rem;
+    border-radius: 0 0 1.5rem 1.5rem;
+    margin-bottom: 0;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.pagelayout-mycourses #page-header::before,
+.page-mycourses #page-header::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -10%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+}
+
+.pagelayout-mycourses #page-header::after,
+.page-mycourses #page-header::after {
+    content: '';
+    position: absolute;
+    bottom: -50%;
+    left: -5%;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+}
+
+.pagelayout-mycourses #page-header .page-header-headings,
+.page-mycourses #page-header .page-header-headings {
+    background: none;
+    position: relative;
+    z-index: 1;
+}
+
+.pagelayout-mycourses #page-header .page-header-headings h1,
+.page-mycourses #page-header .page-header-headings h1 {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.85rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    letter-spacing: -0.02em;
+}
+
+/* === Header Action Buttons === */
+.pagelayout-mycourses .header-actions-container,
+.page-mycourses .header-actions-container {
+    position: relative;
+    z-index: 1;
+}
+
+.pagelayout-mycourses .header-actions-container .btn-group,
+.page-mycourses .header-actions-container .btn-group {
+    gap: 0.5rem;
+}
+
+.pagelayout-mycourses .header-actions-container .btn,
+.page-mycourses .header-actions-container .btn {
+    border-radius: 0.75rem;
+    padding: 0.65rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.pagelayout-mycourses .header-actions-container .btn-outline-secondary,
+.pagelayout-mycourses .header-actions-container .btn:not(.btn-primary),
+.page-mycourses .header-actions-container .btn-outline-secondary,
+.page-mycourses .header-actions-container .btn:not(.btn-primary) {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+.pagelayout-mycourses .header-actions-container .btn-outline-secondary:hover,
+.pagelayout-mycourses .header-actions-container .btn:not(.btn-primary):hover,
+.page-mycourses .header-actions-container .btn-outline-secondary:hover,
+.page-mycourses .header-actions-container .btn:not(.btn-primary):hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.pagelayout-mycourses .header-actions-container .btn-primary,
+.page-mycourses .header-actions-container .btn-primary {
+    background: #fff !important;
+    color: var(--dashboard-primary-dark) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.pagelayout-mycourses .header-actions-container .btn-primary:hover,
+.page-mycourses .header-actions-container .btn-primary:hover {
+    background: var(--dashboard-primary-lighter) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Main Content Area === */
+.pagelayout-mycourses #page-content,
+.page-mycourses #page-content {
+    padding: 2rem 0;
+}
+
+.pagelayout-mycourses #region-main,
+.page-mycourses #region-main {
+    background: transparent;
+}
+
+.pagelayout-mycourses #region-main>.card,
+.page-mycourses #region-main>.card {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* === Course Overview Block === */
+.pagelayout-mycourses .block_myoverview,
+.page-mycourses .block_myoverview {
+    background: var(--dashboard-card-bg);
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 25px var(--dashboard-shadow);
+    border: none;
+    overflow: hidden;
+}
+
+.pagelayout-mycourses .block_myoverview .card-body,
+.page-mycourses .block_myoverview .card-body {
+    padding: 0;
+}
+
+/* === Course Overview Header === */
+.pagelayout-mycourses .block_myoverview .course-overview-header,
+.pagelayout-mycourses .block_myoverview .block-header,
+.page-mycourses .block_myoverview .course-overview-header,
+.page-mycourses .block_myoverview .block-header {
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, rgba(91, 155, 213, 0.08) 100%);
+    padding: 1.25rem 1.75rem;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.pagelayout-mycourses .block_myoverview h5,
+.pagelayout-mycourses .block_myoverview .h5,
+.page-mycourses .block_myoverview h5,
+.page-mycourses .block_myoverview .h5 {
+    color: var(--dashboard-primary-dark);
+    font-weight: 600;
+    font-size: 1.15rem;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* === Filter Controls === */
+.pagelayout-mycourses .paged-content-controls,
+.pagelayout-mycourses .course-filter-controls,
+.page-mycourses .paged-content-controls,
+.page-mycourses .course-filter-controls {
+    padding: 1.25rem 1.75rem;
+    background: #FAFBFC;
+    border-bottom: 1px solid var(--dashboard-border);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.pagelayout-mycourses .paged-content-controls .dropdown .btn,
+.page-mycourses .paged-content-controls .dropdown .btn {
+    background: #fff;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 0.625rem;
+    padding: 0.5rem 1rem;
+    color: var(--dashboard-text-primary);
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mycourses .paged-content-controls .dropdown .btn:hover,
+.page-mycourses .paged-content-controls .dropdown .btn:hover {
+    border-color: var(--dashboard-primary);
+    box-shadow: 0 2px 8px rgba(91, 155, 213, 0.15);
+}
+
+.pagelayout-mycourses .paged-content-controls .dropdown-menu,
+.page-mycourses .paged-content-controls .dropdown-menu {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    padding: 0.5rem;
+}
+
+.pagelayout-mycourses .paged-content-controls .dropdown-menu .dropdown-item,
+.page-mycourses .paged-content-controls .dropdown-menu .dropdown-item {
+    border-radius: 0.5rem;
+    padding: 0.65rem 1rem;
+    color: var(--dashboard-text-primary);
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mycourses .paged-content-controls .dropdown-menu .dropdown-item:hover,
+.pagelayout-mycourses .paged-content-controls .dropdown-menu .dropdown-item.active,
+.page-mycourses .paged-content-controls .dropdown-menu .dropdown-item:hover,
+.page-mycourses .paged-content-controls .dropdown-menu .dropdown-item.active {
+    background: var(--dashboard-primary);
+    color: #fff;
+}
+
+/* Search Input */
+.pagelayout-mycourses .paged-content-controls input[type="text"],
+.pagelayout-mycourses .paged-content-controls input[type="search"],
+.pagelayout-mycourses .paged-content-controls .form-control,
+.page-mycourses .paged-content-controls input[type="text"],
+.page-mycourses .paged-content-controls input[type="search"],
+.page-mycourses .paged-content-controls .form-control {
+    background: #fff;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 0.625rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    min-width: 200px;
+    transition: all 0.3s ease;
+}
+
+.pagelayout-mycourses .paged-content-controls input:focus,
+.page-mycourses .paged-content-controls input:focus {
+    border-color: var(--dashboard-primary);
+    box-shadow: 0 0 0 3px rgba(91, 155, 213, 0.1);
+    outline: none;
+}
+
+/* View Toggle Buttons */
+.pagelayout-mycourses [data-region="view-toggle"] .btn,
+.page-mycourses [data-region="view-toggle"] .btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    background: #fff;
+    border: 1px solid var(--dashboard-border);
+    color: var(--dashboard-text-secondary);
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mycourses [data-region="view-toggle"] .btn:hover,
+.pagelayout-mycourses [data-region="view-toggle"] .btn.active,
+.page-mycourses [data-region="view-toggle"] .btn:hover,
+.page-mycourses [data-region="view-toggle"] .btn.active {
+    background: var(--dashboard-primary);
+    color: #fff;
+    border-color: var(--dashboard-primary);
+}
+
+/* === Course Cards Container === */
+.pagelayout-mycourses .paged-content-page-container,
+.page-mycourses .paged-content-page-container {
+    padding: 1.5rem;
+    background: var(--dashboard-bg);
+}
+
+/* === Course Card Deck === */
+.pagelayout-mycourses .dashboard-card-deck,
+.page-mycourses .dashboard-card-deck {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 0;
+}
+
+/* === Individual Course Card === */
+.pagelayout-mycourses .dashboard-card,
+.page-mycourses .dashboard-card {
+    background: var(--dashboard-card-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 20px var(--dashboard-shadow);
+    border: none;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.pagelayout-mycourses .dashboard-card:hover,
+.page-mycourses .dashboard-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(91, 155, 213, 0.2);
+}
+
+/* === Course Image === */
+.pagelayout-mycourses .dashboard-card .dashboard-card-img,
+.page-mycourses .dashboard-card .dashboard-card-img {
+    height: 160px !important;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease;
+}
+
+.pagelayout-mycourses .dashboard-card:hover .dashboard-card-img,
+.page-mycourses .dashboard-card:hover .dashboard-card-img {
+    transform: scale(1.05);
+}
+
+.pagelayout-mycourses .dashboard-card .dashboard-card-img::after,
+.page-mycourses .dashboard-card .dashboard-card-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.5) 0%, transparent 100%);
+}
+
+/* === Category Badge === */
+.pagelayout-mycourses .dashboard-card .course-category,
+.page-mycourses .dashboard-card .course-category {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-primary-dark) 100%);
+    color: #fff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.pagelayout-mycourses .dashboard-card .course-category span.categoryname,
+.page-mycourses .dashboard-card .course-category span.categoryname {
+    color: #fff;
+}
+
+/* === Course Body === */
+.pagelayout-mycourses .dashboard-card .card-body.course-info-container,
+.page-mycourses .dashboard-card .card-body.course-info-container {
+    padding: 1.25rem;
+    position: relative;
+}
+
+.pagelayout-mycourses .dashboard-card .coursename,
+.page-mycourses .dashboard-card .coursename {
+    margin-bottom: 0.5rem;
+}
+
+.pagelayout-mycourses .dashboard-card .coursename a,
+.pagelayout-mycourses .dashboard-card .coursename .text-truncate,
+.page-mycourses .dashboard-card .coursename a,
+.page-mycourses .dashboard-card .coursename .text-truncate {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--dashboard-text-primary);
+    line-height: 1.4;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+    transition: color 0.2s ease;
+}
+
+.pagelayout-mycourses .dashboard-card .coursename a:hover,
+.page-mycourses .dashboard-card .coursename a:hover {
+    color: var(--dashboard-primary);
+}
+
+/* === Progress Section === */
+.pagelayout-mycourses .dashboard-card .dashboard-card-footer,
+.pagelayout-mycourses .dashboard-card .card-footer,
+.page-mycourses .dashboard-card .dashboard-card-footer,
+.page-mycourses .dashboard-card .card-footer {
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, #fff 100%);
+    padding: 1rem 1.25rem;
+    border-top: 1px solid var(--dashboard-border);
+}
+
+.pagelayout-mycourses .dashboard-card .progress,
+.page-mycourses .dashboard-card .progress {
+    height: 10px;
+    border-radius: 5px;
+    background: rgba(91, 155, 213, 0.15);
+    overflow: visible;
+    position: relative;
+}
+
+.pagelayout-mycourses .dashboard-card .progress .progress-bar,
+.page-mycourses .dashboard-card .progress .progress-bar {
+    background: linear-gradient(90deg, var(--dashboard-primary) 0%, var(--dashboard-accent) 100%);
+    border-radius: 5px;
+    position: relative;
+    transition: width 0.6s ease;
+}
+
+.pagelayout-mycourses .dashboard-card .progress .progress-bar::after,
+.page-mycourses .dashboard-card .progress .progress-bar::after {
+    content: '';
+    position: absolute;
+    right: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border: 3px solid var(--dashboard-primary);
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(91, 155, 213, 0.4);
+}
+
+.pagelayout-mycourses .dashboard-card .progress-text,
+.pagelayout-mycourses .dashboard-card small,
+.page-mycourses .dashboard-card .progress-text,
+.page-mycourses .dashboard-card small {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--dashboard-text-secondary);
+    margin-top: 0.5rem;
+    display: block;
+}
+
+/* === Action Menu === */
+.pagelayout-mycourses .dashboard-card .course-card-actions,
+.pagelayout-mycourses .dashboard-card .dashboard-card-footer.menu,
+.page-mycourses .dashboard-card .course-card-actions,
+.page-mycourses .dashboard-card .dashboard-card-footer.menu {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 3;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.pagelayout-mycourses .dashboard-card:hover .course-card-actions,
+.pagelayout-mycourses .dashboard-card:hover .dashboard-card-footer.menu,
+.page-mycourses .dashboard-card:hover .course-card-actions,
+.page-mycourses .dashboard-card:hover .dashboard-card-footer.menu {
+    opacity: 1;
+}
+
+.pagelayout-mycourses .dashboard-card .btn.btn-link.btn-icon,
+.page-mycourses .dashboard-card .btn.btn-link.btn-icon {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dashboard-text-primary);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mycourses .dashboard-card .btn.btn-link.btn-icon:hover,
+.page-mycourses .dashboard-card .btn.btn-link.btn-icon:hover {
+    background: var(--dashboard-primary);
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+/* === Dimmed State === */
+.pagelayout-mycourses .dashboard-card.dimmed,
+.page-mycourses .dashboard-card.dimmed {
+    opacity: 0.7;
+}
+
+/* === Empty State === */
+.pagelayout-mycourses .empty-state-container,
+.pagelayout-mycourses [data-region="empty-message"],
+.page-mycourses .empty-state-container,
+.page-mycourses [data-region="empty-message"] {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.pagelayout-mycourses .empty-state-container .empty-state-icon,
+.page-mycourses .empty-state-container .empty-state-icon {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, var(--dashboard-primary-lighter) 0%, #fff 100%);
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagelayout-mycourses .empty-state-container h5,
+.page-mycourses .empty-state-container h5 {
+    color: var(--dashboard-text-primary);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.pagelayout-mycourses .empty-state-container p,
+.page-mycourses .empty-state-container p {
+    color: var(--dashboard-text-secondary);
+    font-size: 1rem;
+    max-width: 400px;
+    margin: 0 auto 1.5rem;
+}
+
+/* === Pagination === */
+.pagelayout-mycourses .paging,
+.pagelayout-mycourses .pagination,
+.page-mycourses .paging,
+.page-mycourses .pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.pagelayout-mycourses .page-item .page-link,
+.page-mycourses .page-item .page-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    border: 1px solid var(--dashboard-border);
+    background: #fff;
+    color: var(--dashboard-text-primary);
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.pagelayout-mycourses .page-item .page-link:hover,
+.page-mycourses .page-item .page-link:hover {
+    background: var(--dashboard-primary-lighter);
+    border-color: var(--dashboard-primary-light);
+}
+
+.pagelayout-mycourses .page-item.active .page-link,
+.page-mycourses .page-item.active .page-link {
+    background: var(--dashboard-primary);
+    border-color: var(--dashboard-primary);
+    color: #fff;
+}
+
+/* === Animation Keyframes === */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Apply Animations === */
+.pagelayout-mycourses .dashboard-card,
+.page-mycourses .dashboard-card {
+    animation: slideInUp 0.5s ease-out both;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(1),
+.page-mycourses .dashboard-card:nth-child(1) {
+    animation-delay: 0.08s;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(2),
+.page-mycourses .dashboard-card:nth-child(2) {
+    animation-delay: 0.16s;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(3),
+.page-mycourses .dashboard-card:nth-child(3) {
+    animation-delay: 0.24s;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(4),
+.page-mycourses .dashboard-card:nth-child(4) {
+    animation-delay: 0.32s;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(5),
+.page-mycourses .dashboard-card:nth-child(5) {
+    animation-delay: 0.40s;
+}
+
+.pagelayout-mycourses .dashboard-card:nth-child(6),
+.page-mycourses .dashboard-card:nth-child(6) {
+    animation-delay: 0.48s;
+}
+
+/* === Responsive - Tablet === */
+@media (max-width: 1024px) {
+
+    .pagelayout-mycourses .dashboard-card-deck,
+    .page-mycourses .dashboard-card-deck {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.25rem;
+    }
+}
+
+/* === Responsive - Mobile === */
+@media (max-width: 768px) {
+
+    .pagelayout-mycourses #page-header,
+    .page-mycourses #page-header {
+        padding: 1.5rem;
+        border-radius: 0 0 1rem 1rem;
+    }
+
+    .pagelayout-mycourses #page-header .page-header-headings h1,
+    .page-mycourses #page-header .page-header-headings h1 {
+        font-size: 1.5rem;
+    }
+
+    .pagelayout-mycourses .header-actions-container .btn-group,
+    .page-mycourses .header-actions-container .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .pagelayout-mycourses .header-actions-container .btn,
+    .page-mycourses .header-actions-container .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pagelayout-mycourses .dashboard-card-deck,
+    .page-mycourses .dashboard-card-deck {
+        grid-template-columns: 1fr !important;
+    }
+
+    .pagelayout-mycourses .block_myoverview,
+    .page-mycourses .block_myoverview {
+        border-radius: 0.75rem;
+    }
+
+    .pagelayout-mycourses .paged-content-controls,
+    .page-mycourses .paged-content-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .pagelayout-mycourses .paged-content-controls .dropdown,
+    .pagelayout-mycourses .paged-content-controls input[type="text"],
+    .page-mycourses .paged-content-controls .dropdown,
+    .page-mycourses .paged-content-controls input[type="text"] {
+        width: 100%;
+    }
+}

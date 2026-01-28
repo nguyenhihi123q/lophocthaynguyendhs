@@ -1,0 +1,151 @@
+{{!
+    Custom Dashboard Widget Template
+    Hiển thị widget tiến độ học tập và gợi ý học tập cá nhân hóa
+    @template local_learning_analytics/dashboard_widget
+}}
+
+<div class="dashboard-widgets-container">
+    {{! Welcome Banner }}
+    <div class="welcome-banner">
+        <div class="banner-content">
+            <p class="greeting">Chào mừng trở lại!</p>
+            <h2 class="user-name">{{userfullname}}</h2>
+            <p class="banner-message">Hãy tiếp tục hành trình học tập của bạn. Mỗi bước tiến nhỏ sẽ dẫn đến thành công lớn!</p>
+        </div>
+        <div class="banner-stats">
+            <div class="banner-stat">
+                <span class="stat-value">{{#totalcourses}}{{totalcourses}}{{/totalcourses}}{{^totalcourses}}0{{/totalcourses}}</span>
+                <span class="stat-label">Khóa học</span>
+            </div>
+            <div class="banner-stat">
+                <span class="stat-value">{{#completedcourses}}{{completedcourses}}{{/completedcourses}}{{^completedcourses}}0{{/completedcourses}}</span>
+                <span class="stat-label">Hoàn thành</span>
+            </div>
+            <div class="banner-stat">
+                <span class="stat-value">{{#avgprogress}}{{avgprogress}}%{{/avgprogress}}{{^avgprogress}}0%{{/avgprogress}}</span>
+                <span class="stat-label">Tiến độ</span>
+            </div>
+        </div>
+    </div>
+
+    {{! Quick Stats Cards }}
+    <div class="quick-stats">
+        <div class="stat-card">
+            <div class="stat-icon courses">
+                <i class="fa fa-book"></i>
+            </div>
+            <div class="stat-content">
+                <div class="stat-number">{{#activecourses}}{{activecourses}}{{/activecourses}}{{^activecourses}}0{{/activecourses}}</div>
+                <div class="stat-label">Khóa học đang học</div>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon completed">
+                <i class="fa fa-check-circle"></i>
+            </div>
+            <div class="stat-content">
+                <div class="stat-number">{{#completedactivities}}{{completedactivities}}{{/completedactivities}}{{^completedactivities}}0{{/completedactivities}}</div>
+                <div class="stat-label">Hoạt động đã hoàn thành</div>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon upcoming">
+                <i class="fa fa-calendar"></i>
+            </div>
+            <div class="stat-content">
+                <div class="stat-number">{{#upcomingdeadlines}}{{upcomingdeadlines}}{{/upcomingdeadlines}}{{^upcomingdeadlines}}0{{/upcomingdeadlines}}</div>
+                <div class="stat-label">Deadline sắp tới</div>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon certificates">
+                <i class="fa fa-certificate"></i>
+            </div>
+            <div class="stat-content">
+                <div class="stat-number">{{#badges}}{{badges}}{{/badges}}{{^badges}}0{{/badges}}</div>
+                <div class="stat-label">Huy hiệu đạt được</div>
+            </div>
+        </div>
+    </div>
+
+    {{! Learning Suggestions Widget }}
+    <div class="learning-suggestions">
+        <div class="suggestion-header">
+            <div class="suggestion-icon">
+                <i class="fa fa-lightbulb-o"></i>
+            </div>
+            <h3 class="suggestion-title">Gợi ý học tập cho bạn</h3>
+        </div>
+        <div class="suggestion-list">
+            {{#suggestions}}
+            <div class="suggestion-item" data-course-id="{{courseid}}">
+                <div class="item-icon">
+                    <i class="fa {{icon}}"></i>
+                </div>
+                <div class="item-content">
+                    <div class="item-title">{{title}}</div>
+                    <div class="item-meta">{{description}}</div>
+                </div>
+                <div class="item-action">
+                    <i class="fa fa-arrow-right"></i>
+                </div>
+            </div>
+            {{/suggestions}}
+            {{^suggestions}}
+            <div class="suggestion-item">
+                <div class="item-icon">
+                    <i class="fa fa-star"></i>
+                </div>
+                <div class="item-content">
+                    <div class="item-title">Tiếp tục học tập</div>
+                    <div class="item-meta">Hãy chọn một khóa học để bắt đầu ngay!</div>
+                </div>
+                <div class="item-action">
+                    <i class="fa fa-arrow-right"></i>
+                </div>
+            </div>
+            {{/suggestions}}
+        </div>
+    </div>
+
+    {{! Learning Progress Widget }}
+    <div class="learning-progress-widget">
+        <h3 class="progress-title">
+            <i class="fa fa-bar-chart"></i> Tiến độ học tập tổng quan
+        </h3>
+        <div class="progress-ring">
+            <div class="ring-chart">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#E8EEF5" stroke-width="12"/>
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#5B9BD5" stroke-width="12"
+                            stroke-dasharray="{{progresscircle}} 314"
+                            stroke-linecap="round"/>
+                </svg>
+                <span class="percentage">{{avgprogress}}%</span>
+            </div>
+            <div class="progress-stats">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa fa-clock-o"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Thời gian học tập</span>
+                        <span class="stat-value">{{learningtime}} giờ</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa fa-tasks"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Bài tập đã nộp</span>
+                        <span class="stat-value">{{submittedassignments}}</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa fa-comments"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Bài đăng diễn đàn</span>
+                        <span class="stat-value">{{forumposts}}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

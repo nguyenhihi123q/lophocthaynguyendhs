@@ -1,0 +1,480 @@
+/**
+ * Entry Survey - Custom Styles
+ * Modern, minimalist design with light blue color scheme
+ */
+
+/* === Color Variables === */
+:root {
+    --survey-primary: #5B9BD5;
+    --survey-primary-light: #89BDE8;
+    --survey-primary-lighter: #DDE7F4;
+    --survey-primary-dark: #3D7AB3;
+    --survey-accent: #4ECDC4;
+    --survey-success: #45B7AF;
+    --survey-warning: #F7B733;
+    --survey-bg: #F5F8FC;
+    --survey-card-bg: #FFFFFF;
+    --survey-text: #2D3748;
+    --survey-text-secondary: #718096;
+    --survey-border: #E8EEF5;
+    --survey-shadow: rgba(91, 155, 213, 0.15);
+}
+
+/* === Main Container === */
+.entry-survey-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* === Survey Header === */
+.survey-header {
+    text-align: center;
+    padding: 2.5rem 2rem;
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-dark) 100%);
+    border-radius: 1.5rem;
+    margin-bottom: 2rem;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.survey-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.survey-header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+}
+
+.survey-header .survey-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.survey-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.survey-header .survey-intro {
+    font-size: 1rem;
+    opacity: 0.95;
+    max-width: 500px;
+    margin: 0 auto 1rem;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+}
+
+.survey-header .survey-time {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* === Progress Bar === */
+.survey-progress {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 0 0.5rem;
+}
+
+.survey-progress .progress-bar {
+    flex: 1;
+    height: 8px;
+    background: var(--survey-border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.survey-progress .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--survey-primary) 0%, var(--survey-accent) 100%);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.survey-progress .progress-text {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--survey-primary-dark);
+    white-space: nowrap;
+}
+
+/* === Survey Parts === */
+.survey-part {
+    display: none;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.survey-part.active {
+    display: block;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Part Header === */
+.part-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--survey-primary-lighter);
+    border-radius: 1rem;
+    border-left: 4px solid var(--survey-primary);
+}
+
+.part-header .part-number {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-dark) 100%);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.part-header .part-info h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--survey-primary-dark);
+    margin: 0 0 0.5rem;
+}
+
+.part-header .part-info p {
+    font-size: 0.95rem;
+    color: var(--survey-text-secondary);
+    margin: 0;
+}
+
+/* === Question Card === */
+.question-card {
+    background: var(--survey-card-bg);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px var(--survey-shadow);
+    border: 1px solid var(--survey-border);
+    transition: all 0.3s ease;
+}
+
+.question-card:hover {
+    box-shadow: 0 8px 30px rgba(91, 155, 213, 0.2);
+}
+
+.question-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--survey-text);
+    margin: 0 0 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed var(--survey-border);
+}
+
+/* === Options Grid === */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.options-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 600px) {
+
+    .options-grid,
+    .options-grid.cols-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* === Option Card === */
+.option-card {
+    cursor: pointer;
+    display: block;
+}
+
+.option-card input[type="radio"] {
+    display: none;
+}
+
+.option-card .option-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.25rem 1rem;
+    background: var(--survey-bg);
+    border: 2px solid transparent;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.option-card:hover .option-content {
+    background: var(--survey-primary-lighter);
+    border-color: var(--survey-primary-light);
+    transform: translateY(-2px);
+}
+
+.option-card input:checked+.option-content,
+.option-card.selected .option-content {
+    background: var(--survey-primary-lighter);
+    border-color: var(--survey-primary);
+    box-shadow: 0 4px 15px rgba(91, 155, 213, 0.2);
+}
+
+.option-card .option-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.option-card .option-text {
+    font-size: 0.9rem;
+    color: var(--survey-text);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* === Subject Card === */
+.subject-card .subject-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    margin-bottom: 0.75rem;
+}
+
+/* === Time Card === */
+.time-card .time-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--survey-primary);
+    margin-bottom: 0.5rem;
+}
+
+.time-card .time-label {
+    font-size: 0.85rem;
+    color: var(--survey-text-secondary);
+}
+
+/* === Career Card === */
+.career-card .career-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.career-card .career-tag {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    background: var(--survey-primary);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 1rem;
+}
+
+/* === Options List (Pills) === */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.option-pill {
+    cursor: pointer;
+    display: block;
+}
+
+.option-pill input[type="radio"] {
+    display: none;
+}
+
+.option-pill .pill-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--survey-bg);
+    border: 2px solid transparent;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    color: var(--survey-text);
+}
+
+.option-pill:hover .pill-content {
+    background: var(--survey-primary-lighter);
+    border-color: var(--survey-primary-light);
+    transform: translateX(4px);
+}
+
+.option-pill input:checked+.pill-content,
+.option-pill.selected .pill-content {
+    background: var(--survey-primary-lighter);
+    border-color: var(--survey-primary);
+    font-weight: 500;
+}
+
+.option-pill .pill-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.option-pill.highlight .pill-content {
+    background: linear-gradient(135deg, rgba(78, 205, 196, 0.1) 0%, rgba(91, 155, 213, 0.1) 100%);
+}
+
+.option-pill.highlight input:checked+.pill-content {
+    background: linear-gradient(135deg, rgba(78, 205, 196, 0.2) 0%, rgba(91, 155, 213, 0.2) 100%);
+    border-color: var(--survey-accent);
+}
+
+/* === Part Actions === */
+.part-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--survey-border);
+}
+
+.part-actions .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.part-actions .btn-primary {
+    background: linear-gradient(135deg, var(--survey-primary) 0%, var(--survey-primary-dark) 100%);
+    color: #fff;
+    margin-left: auto;
+}
+
+.part-actions .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(91, 155, 213, 0.4);
+}
+
+.part-actions .btn-secondary {
+    background: var(--survey-bg);
+    color: var(--survey-text-secondary);
+    border: 1px solid var(--survey-border);
+}
+
+.part-actions .btn-secondary:hover {
+    background: var(--survey-primary-lighter);
+    color: var(--survey-primary-dark);
+}
+
+.part-actions .btn-success {
+    background: linear-gradient(135deg, var(--survey-success) 0%, #3AA099 100%);
+    color: #fff;
+    margin-left: auto;
+}
+
+.part-actions .btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(69, 183, 175, 0.4);
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+    .entry-survey-container {
+        padding: 1rem 0.5rem;
+    }
+
+    .survey-header {
+        padding: 1.5rem;
+        border-radius: 1rem;
+    }
+
+    .survey-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .part-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .question-card {
+        padding: 1rem;
+    }
+
+    .question-card h3 {
+        font-size: 1rem;
+    }
+
+    .part-actions {
+        flex-direction: column;
+    }
+
+    .part-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .part-actions .btn-primary,
+    .part-actions .btn-success {
+        order: -1;
+    }
+}
