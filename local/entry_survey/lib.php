@@ -87,127 +87,6 @@ function local_entry_survey_get_responses($userid)
 }
 
 /**
- * Analyze survey responses and get course recommendations
- * 
- * @param object $responses Survey response object
- * @return array Recommended course shortnames with scores
- */
-function local_entry_survey_get_recommendations($responses)
-{
-    $scores = array(
-        'TINHOC' => 0,
-        'SINHHOC' => 0,
-        'TOANHOC' => 0,
-        'VATLY' => 0,
-        'HOAHOC' => 0,
-        'NGUVAN' => 0,
-        'LICHSU' => 0,
-        'DIALY' => 0,
-        'TIENGANH' => 0,
-    );
-
-    // Q2: Learning goal
-    if ($responses->learning_goal == 'skill_dev') {
-        $scores['TINHOC'] += 30;
-        $scores['TIENGANH'] += 30;
-    }
-
-    // Q4: Dominant subject group
-    switch ($responses->dominant_subject) {
-        case 'math_physics':
-            $scores['TOANHOC'] += 40;
-            $scores['VATLY'] += 40;
-            $scores['TINHOC'] += 20;
-            break;
-        case 'chem_bio':
-            $scores['HOAHOC'] += 40;
-            $scores['SINHHOC'] += 40;
-            break;
-        case 'lit_lang':
-            $scores['NGUVAN'] += 40;
-            $scores['TIENGANH'] += 40;
-            break;
-        case 'history_geo':
-            $scores['LICHSU'] += 40;
-            $scores['DIALY'] += 40;
-            break;
-    }
-
-    // Q5: Problem solving - boost for programming
-    if ($responses->problem_solving == 'self_explore') {
-        $scores['TINHOC'] += 30;
-        $scores['TOANHOC'] += 20;
-    }
-
-    // Q6: Tech literacy
-    if ($responses->tech_literacy >= 3) {
-        $scores['TINHOC'] += 30;
-    }
-
-    // Q7: Memory type
-    switch ($responses->memory_type) {
-        case 'logic':
-            $scores['TOANHOC'] += 20;
-            $scores['VATLY'] += 15;
-            $scores['TINHOC'] += 15;
-            break;
-        case 'events':
-            $scores['LICHSU'] += 25;
-            $scores['DIALY'] += 20;
-            $scores['NGUVAN'] += 15;
-            break;
-        case 'language':
-            $scores['TIENGANH'] += 30;
-            $scores['NGUVAN'] += 15;
-            break;
-    }
-
-    // Q8: Career interest
-    switch ($responses->career_interest) {
-        case 'tech':
-            $scores['TINHOC'] += 30;
-            $scores['TOANHOC'] += 25;
-            $scores['VATLY'] += 20;
-            break;
-        case 'science':
-            $scores['SINHHOC'] += 30;
-            $scores['HOAHOC'] += 30;
-            break;
-        case 'arts':
-            $scores['NGUVAN'] += 30;
-            $scores['TIENGANH'] += 20;
-            break;
-        case 'business':
-            $scores['TOANHOC'] += 20;
-            $scores['TIENGANH'] += 20;
-            break;
-    }
-
-    // Q9: Hobby cluster
-    switch ($responses->hobby_cluster) {
-        case 'gaming':
-            $scores['TOANHOC'] += 15;
-            $scores['TINHOC'] += 25;
-            break;
-        case 'reading':
-            $scores['NGUVAN'] += 25;
-            $scores['TIENGANH'] += 20;
-            break;
-        case 'discovery':
-            $scores['VATLY'] += 15;
-            $scores['HOAHOC'] += 15;
-            $scores['SINHHOC'] += 20;
-            $scores['DIALY'] += 15;
-            break;
-    }
-
-    // Sort by score descending
-    arsort($scores);
-
-    return $scores;
-}
-
-/**
  * Hook into page output to redirect users who need to complete the survey
  * This is called via local_entry_survey_before_footer
  */
@@ -249,7 +128,12 @@ function local_entry_survey_extend_navigation(global_navigation $navigation)
 {
     global $PAGE, $SESSION, $USER;
 
-    // Skip if not logged in
+    // Inject Modern Styles for Frontpage (runs early, before head is printed)
+    if ($PAGE->pagetype === 'site-index') {
+        $PAGE->requires->css('/local/entry_survey/styles/frontpage.css');
+    }
+
+    // Skip remainder if not logged in
     if (!isloggedin() || isguestuser()) {
         return;
     }

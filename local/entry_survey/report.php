@@ -14,12 +14,19 @@ admin_externalpage_setup('local_entry_survey_report');
 $page = optional_param('page', 0, PARAM_INT);
 $perpage = optional_param('perpage', 25, PARAM_INT);
 $download = optional_param('download', '', PARAM_ALPHA);
+$action = optional_param('action', '', PARAM_ALPHA);
 
 // Page setup
 $PAGE->set_url(new moodle_url('/local/entry_survey/report.php'));
 $PAGE->set_title(get_string('report_title', 'local_entry_survey'));
 $PAGE->set_heading(get_string('report_title', 'local_entry_survey'));
 $PAGE->requires->css('/local/entry_survey/styles/report.css');
+
+// Handle Reset Action
+if ($action === 'reset' && confirm_sesskey()) {
+    $DB->delete_records('local_entry_survey_responses');
+    redirect(new moodle_url('/local/entry_survey/report.php'), 'Đã xóa toàn bộ dữ liệu khảo sát thành công!', null, \core\output\notification::NOTIFY_SUCCESS);
+}
 
 // Get total count
 $totalcount = $DB->count_records('local_entry_survey_responses', array('completed' => 1));
@@ -166,6 +173,13 @@ echo $OUTPUT->header();
                 </strong></p>
         </div>
         <div class="header-actions">
+            <!-- Reset Button -->
+            <a href="<?php echo new moodle_url('/local/entry_survey/report.php', array('action' => 'reset', 'sesskey' => sesskey())); ?>"
+                class="btn btn-danger"
+                onclick="return confirm('CẢNH BÁO: Hành động này sẽ xóa vĩnh viễn tất cả dữ liệu khảo sát của học sinh.\n\nBạn có chắc chắn muốn tiếp tục không?');">
+                <i class="fa fa-trash"></i> Xóa tất cả
+            </a>
+
             <a href="<?php echo new moodle_url('/local/entry_survey/report.php', array('download' => 'csv')); ?>"
                 class="btn btn-success">
                 <i class="fa fa-download"></i> Xuất CSV

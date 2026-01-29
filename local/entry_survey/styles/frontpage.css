@@ -1,0 +1,80 @@
+/* Modern Frontpage Theme */
+#page-site-index {
+    background-color: #F0F9FF !important;
+    /* Light blue background */
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Feature Cards (Tại sao chọn...) */
+#page-site-index .card,
+#page-site-index .info-box,
+#page-site-index .features-box {
+    border: none !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.15) !important;
+    background: #FFFFFF !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    overflow: hidden;
+}
+
+#page-site-index .card:hover,
+#page-site-index .features-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px -15px rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Headings */
+#page-site-index h1,
+#page-site-index h2,
+#page-site-index h3 {
+    color: #1E293B !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+/* Stats Box (Kết quả chứng minh...) */
+#page-site-index .stats-card,
+#page-site-index .counter-box {
+    background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%) !important;
+    border-radius: 20px !important;
+    color: white !important;
+}
+
+#page-site-index .stats-card h2,
+#page-site-index .counter-box h2,
+#page-site-index .stats-card .counter,
+#page-site-index .counter-box .counter {
+    color: white !important;
+}
+
+/* Icons */
+#page-site-index i.fa,
+#page-site-index .icon {
+    color: #3B82F6;
+}
+
+/* Buttons */
+#page-site-index .btn-primary {
+    background: #3B82F6 !important;
+    border-color: #3B82F6 !important;
+    border-radius: 12px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+}
+
+#page-site-index .btn-primary:hover {
+    background: #2563EB !important;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+#page-footer {
+    background: #1E293B !important;
+    color: #94A3B8 !important;
+}
+
+/* Custom Block styling based on screenshot */
+.frontpage-course-list-enrolled {
+    padding: 40px 0;
+}

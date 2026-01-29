@@ -28,15 +28,15 @@ if ($responses && $responses->completed == 1) {
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && confirm_sesskey()) {
     $data = new stdClass();
     $data->grade_level = required_param('grade_level', PARAM_INT);
-    $data->learning_goal = required_param('learning_goal', PARAM_ALPHA);
+    $data->learning_goal = required_param('learning_goal', PARAM_ALPHANUMEXT);
     $data->time_budget = required_param('time_budget', PARAM_INT);
-    $data->dominant_subject = required_param('dominant_subject', PARAM_ALPHA);
-    $data->problem_solving = required_param('problem_solving', PARAM_ALPHA);
+    $data->dominant_subject = required_param('dominant_subject', PARAM_ALPHANUMEXT);
+    $data->problem_solving = required_param('problem_solving', PARAM_ALPHANUMEXT);
     $data->tech_literacy = required_param('tech_literacy', PARAM_INT);
-    $data->memory_type = required_param('memory_type', PARAM_ALPHA);
-    $data->career_interest = required_param('career_interest', PARAM_ALPHA);
-    $data->hobby_cluster = required_param('hobby_cluster', PARAM_ALPHA);
-    $data->learning_style = required_param('learning_style', PARAM_ALPHA);
+    $data->memory_type = required_param('memory_type', PARAM_ALPHANUMEXT);
+    $data->career_interest = required_param('career_interest', PARAM_ALPHANUMEXT);
+    $data->hobby_cluster = required_param('hobby_cluster', PARAM_ALPHANUMEXT);
+    $data->learning_style = required_param('learning_style', PARAM_ALPHANUMEXT);
 
     if (local_entry_survey_save_responses($USER->id, $data)) {
         redirect(
@@ -547,7 +547,7 @@ echo $OUTPUT->header();
             var fieldName = fields[i];
             var radios = document.querySelectorAll('input[name="' + fieldName + '"]');
             var isChecked = false;
-            radios.forEach(function(radio) {
+            radios.forEach(function (radio) {
                 if (radio.checked) {
                     isChecked = true;
                 }
@@ -562,7 +562,7 @@ echo $OUTPUT->header();
     function nextPart(partNum) {
         // Validate current part
         var currentPart = partNum - 1;
-        
+
         if (!validatePart(currentPart)) {
             alert('<?php echo get_string('required', 'local_entry_survey'); ?>');
             return;
