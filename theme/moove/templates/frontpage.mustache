@@ -50,6 +50,26 @@
     }
 }}
 {{> theme_moove/head }}
+<style>
+    /* User requested larger font size */
+    body {
+        font-size: 1.1rem !important;
+    }
+    h1, .h1 { font-size: 2.6rem !important; }
+    h2, .h2 { font-size: 2.1rem !important; }
+    h3, .h3 { font-size: 1.8rem !important; }
+    h4, .h4 { font-size: 1.5rem !important; }
+    h5, .h5 { font-size: 1.3rem !important; }
+    
+    .card-body, .marketing-content {
+        font-size: 1.1rem !important;
+    }
+    
+    /* Tăng kích thước menu top */
+    .navbar-nav .nav-link {
+        font-size: 1.05rem !important;
+    }
+</style>
 
 <body {{{ bodyattributes }}}>
 {{> core/local/toast/wrapper}}
@@ -226,5 +246,43 @@
         $('.carousel').carousel({
             interval: 5000
         });
+        
+        // Auto-rename Site Title (Updated for Robustness)
+        var targetText = "Hệ Thống Gia Sư Thông Minh";
+        var newText = "Trợ Thủ Học Tinh Anh";
+        
+        function replaceTitle() {
+            // Thay thế các thẻ Heading
+            $("h1, h2, h3, h4, .page-header-headings h1, .page-header-headings h2").each(function() {
+                 var text = $(this).text().trim();
+                 if (text.toLowerCase() === targetText.toLowerCase()) {
+                     $(this).text(newText);
+                     $(this).css('visibility', 'visible'); 
+                 }
+            });
+
+            // Thay thế trong Breadcrumb nếu có
+            $(".breadcrumb-item").each(function() {
+                if ($(this).text().trim() === targetText) {
+                    $(this).text(newText);
+                }
+            });
+            
+            // Thay thế Title trang
+            if (document.title.includes(targetText)) {
+                document.title = document.title.replace(targetText, newText);
+            }
+        }
+
+        // Run immediately
+        replaceTitle();
+
+        // Run repetitively for 2 seconds to catch any late rendering
+        var intervals = 0;
+        var loop = setInterval(function() {
+            replaceTitle();
+            intervals++;
+            if (intervals > 20) clearInterval(loop);
+        }, 100);
     });
 {{/js}}

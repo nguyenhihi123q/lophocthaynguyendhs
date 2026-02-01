@@ -59,9 +59,9 @@ echo $OUTPUT->header();
         <p class="survey-intro">
             <?php echo get_string('surveyintro', 'local_entry_survey'); ?>
         </p>
-        <p class="survey-time"><i class="fa fa-clock-o"></i>
+        <!-- <p class="survey-time"><i class="fa fa-clock-o"></i>
             <?php echo get_string('surveytime', 'local_entry_survey'); ?>
-        </p>
+        </p> -->
     </div>
 
     <div class="survey-progress">

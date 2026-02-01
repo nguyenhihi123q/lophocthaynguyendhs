@@ -6,7 +6,7 @@
 $string['pluginname'] = 'Khảo sát đầu vào';
 $string['surveypagetitle'] = 'Khảo sát năng lực đầu vào';
 $string['surveyintro'] = 'Chào mừng bạn đến với hệ thống học tập! Hãy hoàn thành bài khảo sát ngắn này để chúng tôi có thể đề xuất lộ trình học tập phù hợp nhất với bạn.';
-$string['surveytime'] = 'Thời gian hoàn thành: khoảng 3-5 phút';
+$string['surveytime'] = '';
 
 // Part 1
 $string['part1_title'] = 'Phần 1: Thông tin cơ bản & Mục tiêu';
