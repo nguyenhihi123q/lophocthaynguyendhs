@@ -1,0 +1,355 @@
+{{!
+    Adaptive Learning Path Widget
+    Hiển thị lộ trình học tập được cá nhân hóa bởi AI
+    @template local_learning_analytics/adaptive_path_widget
+}}
+<div class="adaptive-path-widget card shadow-sm">
+    <div class="card-header bg-gradient-primary text-white">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center">
+                <i class="fa fa-route mr-2"></i>
+                <h5 class="mb-0">Lộ trình gợi ý AI</h5>
+            </div>
+            <button class="btn btn-sm btn-light" id="refresh-path-btn" title="Làm mới">
+                <i class="fa fa-refresh"></i>
+            </button>
+        </div>
+    </div>
+    
+    <div class="card-body p-0">
+        <div id="adaptive-path-loading" class="text-center py-4">
+            <div class="spinner-border text-primary" role="status">
+                <span class="sr-only">Đang phân tích...</span>
+            </div>
+            <p class="text-muted mt-2 small">Đang phân tích lộ trình học tập...</p>
+        </div>
+        
+        <div id="adaptive-path-content" class="d-none">
+            <!-- Profile Summary -->
+            <div class="skills-profile p-3 bg-light border-bottom">
+                <h6 class="text-muted mb-2" style="font-size: 0.85rem;">
+                    <i class="fa fa-user-circle"></i> Phân tích kỹ năng
+                </h6>
+                <div id="skills-badges" class="skills-badges">
+                    <!-- Sẽ được populate bằng JS -->
+                </div>
+            </div>
+            
+            <!-- Recommended Path List -->
+            <div class="path-list" id="path-list">
+                <!-- Dynamic content sẽ được render bằng JS -->
+            </div>
+            
+        </div> <!-- End adaptive-path-content -->
+        
+        <!-- Empty State (Placed OUTSIDE content div to avoid logic config) -->
+        <div id="path-empty" class="text-center py-5 d-none">
+            <i class="fa fa-clipboard-list fa-3x text-warning mb-3"></i>
+            <h6 class="text-muted mb-2">Chưa có dữ liệu lộ trình</h6>
+            <p class="text-muted small" id="empty-message">
+                Bạn cần hoàn thành bài kiểm tra đầu vào để nhận được lộ trình học tập cá nhân hóa.
+            </p>
+            <a href="#" id="btn-take-quiz" class="btn btn-primary btn-sm mt-2">
+                <i class="fa fa-play-circle"></i> Làm bài kiểm tra đầu vào
+            </a>
+        </div>
+        
+        <div id="adaptive-path-error" class="alert alert-danger m-3 d-none">
+            <i class="fa fa-exclamation-triangle"></i>
+            <span id="error-message">Không thể tải lộ trình. Vui lòng thử lại.</span>
+        </div>
+    </div>
+</div>
+
+<style>
+.adaptive-path-widget {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.skills-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background: white;
+    border: 1px solid #dee2e6;
+}
+
+.skill-badge .skill-name {
+    margin-right: 0.3rem;
+}
+
+.skill-bar {
+    width: 40px;
+    height: 4px;
+    background: #e9ecef;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.skill-bar-fill {
+    height: 100%;
+    transition: width 0.3s;
+}
+
+.path-list {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.path-item {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e9ecef;
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.2s;
+}
+
+.path-item:hover {
+    background: #f8f9fa;
+}
+
+.path-rank {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #e7f3ff;
+    color: #0066cc;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+.path-rank.top-3 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.path-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.path-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.path-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+.path-score {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.match-badge {
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.match-badge.high {
+    background: #d4edda;
+    color: #155724;
+}
+
+.match-badge.medium {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.match-badge.low {
+    background: #f8d7da;
+    color: #721c24;
+}
+</style>
+
+{{#js}}
+require(['jquery', 'core/config'], function($, config) {
+    var courseId = "{{courseid}}";
+    var wwwroot = "{{wwwroot}}";
+
+    console.log('[Adaptive Path] Widget initializing...', { courseId: courseId, wwwroot: wwwroot });
+
+    if (!courseId) {
+        console.error('[Adaptive Path] Missing Course ID');
+        $('#error-message').text('Lỗi cấu hình: Thiếu Course ID');
+        $('#adaptive-path-error').removeClass('d-none');
+        $('#adaptive-path-loading').addClass('d-none');
+        return;
+    }
+
+    if (!wwwroot) {
+        // Fallback to Moodle config if template variable is missing
+        wwwroot = config.wwwroot;
+        console.warn('[Adaptive Path] Missing wwwroot in template, using config:', wwwroot);
+    }
+
+    function loadAdaptivePath() {
+        console.log('[Adaptive Path] Starting request...');
+        
+        // Show loading
+        $('#adaptive-path-loading').removeClass('d-none');
+        $('#adaptive-path-content').addClass('d-none');
+        $('#adaptive-path-error').addClass('d-none');
+        
+        // Failsafe timeout
+        var failsafeTimer = setTimeout(function() {
+            console.error('[Adaptive Path] Failsafe timeout reached!');
+            $('#adaptive-path-loading').addClass('d-none');
+            $('#adaptive-path-error').removeClass('d-none');
+            $('#error-message').text('Request timeout. Vui lòng thử lại hoặc liên hệ quản trị viên.');
+        }, 30000);
+        
+        $.ajax({
+            url: wwwroot + '/local/learning_analytics/ajax_adaptive_path.php',
+            data: { courseid: courseId },
+            method: 'GET',
+            dataType: 'json',
+            timeout: 25000,
+            cache: false,
+            beforeSend: function() {
+                console.log('[Adaptive Path] Sending request...', { url: this.url });
+            },
+            success: function(response) {
+                clearTimeout(failsafeTimer);
+                console.log('[Adaptive Path] Response received:', response);
+                
+                $('#adaptive-path-loading').addClass('d-none');
+                
+                // VERSION: 2026-01-31-FINAL-FIX
+                console.log('[Adaptive Path] JS Version: FINAL-FIX-LOADED');
+                console.log('[Adaptive Path] API Response:', response);
+
+                if (!response || !response.path || response.path.length === 0) {
+                    console.log('[Adaptive Path] Path is empty -> Show Empty state');
+                    $('#adaptive-path-content').addClass('d-none');
+                    $('#path-empty').removeClass('d-none');
+                    
+                    if (response.message) {
+                        $('#empty-message').text(response.message);
+                    }
+                    
+                    // Logic nút bấm (giữ nguyên)
+                    if (response.action_url) {
+                        $('#btn-take-quiz').attr('href', response.action_url);
+                        $('#btn-take-quiz').removeClass('d-none');
+                    }
+                    return;
+                }
+                
+                // CÓ DỮ LIỆU LỘ TRÌNH -> RENDER
+                console.log('[Adaptive Path] Rendering path with ' + response.path.length + ' items');
+                try {
+                    renderPath(response);
+                    $('#adaptive-path-content').removeClass('d-none');
+                    $('#path-empty').addClass('d-none'); // Ẩn màn hình empty
+                } catch (err) {
+                    console.error('[Adaptive Path] Render error:', err);
+                    showError('Lỗi hiển thị dữ liệu: ' + err.message);
+                }
+            },
+            error: function(xhr, status, error) {
+                clearTimeout(failsafeTimer);
+                console.error('[Adaptive Path] AJAX Error:', { status: status, error: error, xhr: xhr });
+                $('#adaptive-path-loading').addClass('d-none');
+                showError('Lỗi kết nối: ' + (error || status));
+            }
+        });
+    }
+    
+    function showError(message) {
+        $('#adaptive-path-error').removeClass('d-none');
+        $('#error-message').text(message);
+        $('#adaptive-path-content').addClass('d-none');
+    }
+    
+    function renderPath(data) {
+        // 1. Render Skills
+        var skillsHtml = '';
+
+        var skills = data.student_profile || {};
+        
+        // Check if skills object is empty
+        if ($.isEmptyObject(skills)) {
+             $('#skills-badges').html('<span class="text-muted small pl-2">Chưa có đánh giá kỹ năng</span>');
+        } else {
+            for (var skill in skills) {
+                 var level = parseFloat(skills[skill]);
+                 var percentage = Math.round(level * 100);
+                 var color = level > 0.7 ? '#28a745' : (level > 0.4 ? '#ffc107' : '#dc3545');
+                 
+                 // Limit to top 4 skills to save space if needed, or show all
+                 skillsHtml += '<div class="skill-badge"><span class="skill-name">' + skill + '</span><div class="skill-bar"><div class="skill-bar-fill" style="width:' + percentage + '%; background:' + color + ';"></div></div></div>';
+            }
+            $('#skills-badges').html(skillsHtml);
+        }
+        
+        // 2. Render Path List
+        var pathHtml = '';
+        if (data.path && data.path.length > 0) {
+            $.each(data.path, function(idx, item) {
+                var rank = idx + 1;
+                // Nếu API ko trả về URL, tạo link search trong course hoặc link tới bài học (nếu biết rule)
+                // Tạm thời để link #
+                var itemUrl = item.url ? item.url : (M.cfg.wwwroot + '/course/view.php?id=' + courseId + '&search=' + encodeURIComponent(item.title));
+                
+                pathHtml += '<a href="' + itemUrl + '" class="path-item">';
+                pathHtml += '<div class="path-rank">' + rank + '</div>';
+                pathHtml += '<div class="path-content"><div class="path-title">' + (item.title || 'Bài học') + '</div>';
+                
+                var score = item.match_score ? Math.round(item.match_score) : 0;
+                pathHtml += '<div class="path-meta"><span class="match-badge">' + score + '% phù hợp</span>';
+                
+                if (item.reason) {
+                    pathHtml += '<span class="text-secondary ml-1 small">• ' + item.reason + '</span>';
+                }
+                pathHtml += '</div></div></a>';
+            });
+        } else {
+             pathHtml = '<div class="p-3 text-muted text-center">Không có bài học đề xuất tiếp theo.</div>';
+        }
+        $('#path-list').html(pathHtml);
+    }
+    
+    // Initial Load
+    loadAdaptivePath();
+    
+    $('#refresh-path-btn').on('click', function(e) {
+        e.preventDefault();
+        loadAdaptivePath();
+    });
+});
+{{/js}}

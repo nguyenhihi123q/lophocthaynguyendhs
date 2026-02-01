@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Adaptive Path - Show Raw Response</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border-left: 4px solid #dc3545;
+        }
+
+        .response {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            max-height: 600px;
+            overflow-y: auto;
+            border: 1px solid #dee2e6;
+        }
+
+        .status {
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🔍 Debug: Show Raw Response</h1>
+        <p>Xem response thô (raw) từ PHP để debug lỗi 500</p>
+
+        <div>
+            <label>Course ID: <input type="number" id="courseid" value="3" style="padding: 8px; width: 100px;"></label>
+        </div>
+
+        <div style="margin-top: 15px;">
+            <button onclick="testRaw()">📄 Get Raw Response</button>
+            <button onclick="clearResponse()">🗑️ Clear</button>
+        </div>
+
+        <div id="status"></div>
+        <div id="response"></div>
+    </div>
+
+    <script>
+        const statusDiv = document.getElementById('status');
+        const responseDiv = document.getElementById('response');
+
+        function setStatus(message, type) {
+            statusDiv.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+
+        function clearResponse() {
+            responseDiv.innerHTML = '';
+            statusDiv.innerHTML = '';
+        }
+
+        async function testRaw() {
+            clearResponse();
+
+            const courseid = document.getElementById('courseid').value;
+            const url = `/lophocthaynguyendhs/local/learning_analytics/ajax_adaptive_path.php?courseid=${courseid}`;
+
+            setStatus(`⏳ Fetching: ${url}`, 'info');
+
+            try {
+                const response = await fetch(url, {
+                    method: 'GET',
+                    headers: { 'Accept': '*/*' }
+                });
+
+                const text = await response.text();
+
+                setStatus(
+                    `HTTP ${response.status} ${response.statusText} | Length: ${text.length} bytes`,
+                    response.ok ? 'success' : 'error'
+                );
+
+                // Display raw response
+                responseDiv.innerHTML = `<div class="response">${escapeHtml(text)}</div>`;
+
+                // Try to identify error type
+                if (text.includes('Fatal error')) {
+                    setStatus('❌ PHP FATAL ERROR detected!', 'error');
+                } else if (text.includes('Warning')) {
+                    setStatus('⚠️ PHP WARNING detected!', 'error');
+                } else if (text.includes('Notice')) {
+                    setStatus('⚠️ PHP NOTICE detected!', 'error');
+                } else if (text.trim().startsWith('{')) {
+                    setStatus('✅ Response looks like JSON', 'success');
+                } else {
+                    setStatus('❓ Unknown response format', 'info');
+                }
+
+            } catch (error) {
+                setStatus(`❌ Fetch error: ${error.message}`, 'error');
+                responseDiv.innerHTML = `<div class="error">${error.stack}</div>`;
+            }
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Auto-run
+        setStatus('Click "Get Raw Response" to see the error', 'info');
+    </script>
+</body>
+
+</html>

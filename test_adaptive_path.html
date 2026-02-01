@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Adaptive Path Widget</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            max-width: 800px; 
+            margin: 50px auto; 
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; }
+        .status { 
+            padding: 15px; 
+            margin: 15px 0; 
+            border-radius: 5px; 
+            font-weight: bold;
+        }
+        .status.loading { background: #fff3cd; color: #856404; }
+        .status.success { background: #d4edda; color: #155724; }
+        .status.error { background: #f8d7da; color: #721c24; }
+        .log {
+            background: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            margin: 10px 0;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .log-entry { margin: 5px 0; }
+        .log-entry.error { color: #dc3545; }
+        .log-entry.success { color: #28a745; }
+        .log-entry.info { color: #007bff; }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+        }
+        button:hover { background: #0056b3; }
+        #response-data {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-family: monospace;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 Test Adaptive Path API</h1>
+        <p>Test trực tiếp AJAX endpoint mà không cần Moodle</p>
+        
+        <div>
+            <label>Course ID: <input type="number" id="courseid" value="3" style="padding: 5px; width: 100px;"></label>
+        </div>
+        
+        <div style="margin-top: 15px;">
+            <button onclick="testAPI()">▶ Test API Call</button>
+            <button onclick="clearLog()">🗑️ Clear Log</button>
+        </div>
+        
+        <div id="status" class="status loading" style="display: none;">
+            Loading...
+        </div>
+        
+        <div id="log" class="log"></div>
+        
+        <div id="response-data" style="display: none;"></div>
+    </div>
+
+    <script>
+        const logDiv = document.getElementById('log');
+        const statusDiv = document.getElementById('status');
+        const responseDiv = document.getElementById('response-data');
+
+        function log(message, type = 'info') {
+            const entry = document.createElement('div');
+            entry.className = 'log-entry ' + type;
+            entry.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            logDiv.appendChild(entry);
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function clearLog() {
+            logDiv.innerHTML = '';
+            responseDiv.style.display = 'none';
+            statusDiv.style.display = 'none';
+        }
+
+        function setStatus(message, type) {
+            statusDiv.textContent = message;
+            statusDiv.className = 'status ' + type;
+            statusDiv.style.display = 'block';
+        }
+
+        function testAPI() {
+            clearLog();
+            
+            const courseid = document.getElementById('courseid').value;
+            const url = `/lophocthaynguyendhs/local/learning_analytics/ajax_adaptive_path.php?courseid=${courseid}`;
+            
+            log(`Testing URL: ${url}`, 'info');
+            log('Sending AJAX request...', 'info');
+            setStatus('⏳ Sending request...', 'loading');
+            
+            const startTime = Date.now();
+            
+            // Failsafe timeout
+            const failsafe = setTimeout(() => {
+                log('⚠️ FAILSAFE TIMEOUT REACHED (30s)', 'error');
+                setStatus('❌ Timeout after 30s!', 'error');
+            }, 30000);
+            
+            fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                clearTimeout(failsafe);
+                const elapsed = ((Date.now() - startTime) / 1000).toFixed(2);
+                
+                log(`Response received in ${elapsed}s`, 'success');
+                log(`HTTP Status: ${response.status} ${response.statusText}`, 
+                    response.ok ? 'success' : 'error');
+                
+                if (!response.ok) {
+                    setStatus(`❌ HTTP Error: ${response.status}`, 'error');
+                    return response.text();
+                }
+                
+                return response.json();
+            })
+            .then(data => {
+                clearTimeout(failsafe);
+                
+                if (typeof data === 'string') {
+                    // Error response (text)
+                    log('Response is not JSON!', 'error');
+                    responseDiv.textContent = data;
+                    responseDiv.style.display = 'block';
+                    setStatus('❌ Invalid response format', 'error');
+                    return;
+                }
+                
+                // Success - JSON response
+                log('✅ Valid JSON response received', 'success');
+                
+                if (data.success === false) {
+                    log(`Server error: ${data.message || 'Unknown'}`, 'error');
+                    setStatus(`⚠️ ${data.message}`, 'error');
+                } else if (!data.path || data.path.length === 0) {
+                    log('No recommendations (empty path)', 'info');
+                    log(`Message: ${data.message || 'No data'}`, 'info');
+                    setStatus('📭 No data available', 'success');
+                } else {
+                    log(`✅ Received ${data.path.length} recommendations`, 'success');
+                    data.path.slice(0, 3).forEach((item, idx) => {
+                        log(`  ${idx+1}. [${item.lesson_id}] ${item.title} - ${item.match_score}%`, 'success');
+                    });
+                    setStatus(`✅ Success! ${data.path.length} items`, 'success');
+                }
+                
+                // Show full response
+                responseDiv.textContent = JSON.stringify(data, null, 2);
+                responseDiv.style.display = 'block';
+            })
+            .catch(error => {
+                clearTimeout(failsafe);
+                const elapsed = ((Date.now() - startTime) / 1000).toFixed(2);
+                
+                log(`❌ Error after ${elapsed}s: ${error.message}`, 'error');
+                setStatus(`❌ ${error.message}`, 'error');
+                
+                responseDiv.textContent = error.stack || error.toString();
+                responseDiv.style.display = 'block';
+            });
+        }
+
+        // Auto-run on load
+        log('Test page loaded', 'info');
+        log('Click "Test API Call" to start', 'info');
+    </script>
+</body>
+</html>
