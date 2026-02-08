@@ -104,10 +104,20 @@ foreach ($quiz_records as $quiz) {
             // NẾU LÀ BÀI ĐẦU VÀO:
             // Không coi là một "Bài học" đã hoàn thành
             // Mà dùng điểm này để cập nhật Profile kỹ năng ban đầu
-            $student_profile_data['basic_syntax'] = $normalized_score;
-            $student_profile_data['variables'] = $normalized_score;
-            $student_profile_data['control_flow'] = $normalized_score;
-            // Gán các skill cơ bản bằng điểm bài test đầu vào
+            
+            // Danh sách kỹ năng đầy đủ (khớp với Python SKILLS)
+            $all_skills = [
+                'basic_syntax', 'variables', 'control_flow', 'functions', 
+                'pointers', 'arrays', 'oop_basic', 'oop_advanced', 
+                'memory', 'stl', 'algorithms', 'file_io', 'exception', 'templates', 'structs'
+            ];
+            
+            foreach ($all_skills as $skill) {
+                // Nếu điểm cao (ví dụ > 0.8), gán skill cao
+                // Nếu điểm thấp, có thể gán thấp hoặc giữ nguyên logic
+                $student_profile_data[$skill] = $normalized_score;
+            }
+            // student_profile_data đã được populate đầy đủ
         } else {
             // Quiz thường -> Map sang Lesson ID
             $lesson_id = intval($quiz->quiz_id);
@@ -258,25 +268,60 @@ if ($http_code === 200 && $response) {
         }
         
         // Enrich dữ liệu: Thêm URL và metadata từ Moodle
+        // Enrich dữ liệu: Thêm URL và metadata từ Moodle bằng cách tìm theo TÊN
+        // lấy danh sách toàn bộ module trong course để search
+        $all_cms = $modinfo->get_cms();
+        
         foreach ($data['path'] as &$item) {
             $lesson_id = $item['lesson_id'];
-
-            // Lấy thông tin module từ Moodle
-            try {
-                if ($modinfo) {
-                    $cm_info = $modinfo->get_cm($lesson_id);
-
-                    $item['url'] = $cm_info->url ? $cm_info->url->out(false) : '#';
-                    $item['module_type'] = $cm_info->modname;
-                    $item['available'] = $cm_info->uservisible;
-                } else {
-                    $item['url'] = '#';
-                    $item['available'] = false;
+            $lesson_title = mb_strtolower($item['title'], 'UTF-8');
+            
+            // Pattern tìm kiếm theo ID: "Bài <id> ... " hoặc "Bài <id>: ..."
+            // Ví dụ: Lesson ID 5 -> Tìm "Bài 5: ..." hoặc "Bài 5 "
+            $id_prefix_1 = 'bài ' . $lesson_id . ':';
+            $id_prefix_2 = 'bài ' . $lesson_id . ' ';
+            
+            // Tìm module có tên khớp nhất
+            foreach ($all_cms as $cm) {
+                if (!$cm->uservisible) continue;
+                
+                $cm_name = mb_strtolower($cm->name, 'UTF-8');
+                
+                // ƯU TIÊN 1: Khớp theo ID "Bài X" (Chắc chắn nhất)
+                if (strpos($cm_name, $id_prefix_1) === 0 || strpos($cm_name, $id_prefix_2) === 0) {
+                    $found_cm = $cm;
+                    break; // Tìm thấy đúng bài số X thì dừng luôn
                 }
-            } catch (Exception $e) {
-                error_log("Failed to enrich lesson $lesson_id: " . $e->getMessage());
-                $item['url'] = '#';
+                
+                // ƯU TIÊN 2: Khớp chính xác hoàn toàn tên (Fallback cũ)
+                if ($cm_name === $lesson_title) {
+                    $found_cm = $cm;
+                }
+                
+                // ƯU TIÊN 3: Khớp tương đối (chứa trong tên) - Chỉ dùng nếu chưa tìm thấy
+                if (!$found_cm && (strpos($cm_name, $lesson_title) !== false || strpos($lesson_title, $cm_name) !== false)) {
+                     $found_cm = $cm;
+                }
+            }
+            
+            // UPDATE: Nếu tìm thấy, cập nhật lại Title hiển thị cho khớp với Moodle
+            if ($found_cm) {
+                $item['title'] = $found_cm->name;
+            }
+            
+            if ($found_cm) {
+                $item['url'] = $found_cm->url ? $found_cm->url->out(false) : '#';
+                $item['module_type'] = $found_cm->modname;
+                $item['available'] = $found_cm->uservisible;
+                // Thêm trạng thái hoàn thành thực tế từ Moodle
+                $completion = new completion_info($modinfo->get_course());
+                $completion_data = $completion->get_data($found_cm, false);
+                $item['is_completed'] = ($completion_data->completionstate >= 1);
+            } else {
+                // Fallback: Link search
+                $item['url'] = $CFG->wwwroot . '/course/view.php?id=' . $courseid . '&search=' . urlencode($item['title']);
                 $item['available'] = false;
+                $item['is_completed'] = false;
             }
         }
 

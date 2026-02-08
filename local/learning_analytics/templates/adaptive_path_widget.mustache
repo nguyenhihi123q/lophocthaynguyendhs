@@ -26,12 +26,24 @@
         
         <div id="adaptive-path-content" class="d-none">
             <!-- Profile Summary -->
-            <div class="skills-profile p-3 bg-light border-bottom">
-                <h6 class="text-muted mb-2" style="font-size: 0.85rem;">
-                    <i class="fa fa-user-circle"></i> Phân tích kỹ năng
-                </h6>
-                <div id="skills-badges" class="skills-badges">
-                    <!-- Sẽ được populate bằng JS -->
+            <!-- Profile Summary Collapsible -->
+            <!-- Profile Summary Collapsible -->
+            <div class="skills-profile border-bottom">
+                <button id="skills-toggle-btn" class="btn btn-block text-left d-flex justify-content-between align-items-center p-3 bg-light shadow-none" 
+                        type="button" 
+                        style="border: none; border-radius: 0;">
+                    <span class="font-weight-bold text-dark" style="font-size: 0.9rem;">
+                        <i class="fa fa-chart-bar mr-2 text-primary"></i> Xem phân tích kỹ năng của tôi
+                    </span>
+                    <i class="fa fa-chevron-down transition-icon"></i>
+                </button>
+                
+                <div id="skills-content" style="display: none;">
+                    <div class="p-3 bg-white">
+                        <div id="skills-badges" class="skills-badges">
+                            <!-- Sẽ được populate bằng JS -->
+                        </div>
+                    </div>
                 </div>
             </div>
             
@@ -194,6 +206,24 @@
     background: #f8d7da;
     color: #721c24;
 }
+
+.transition-icon {
+    transition: transform 0.3s;
+}
+
+.rotate-180 {
+    transform: rotate(180deg);
+}
+
+.completed-item {
+    background-color: #f8fff9;
+    opacity: 0.8;
+}
+
+.completed-item .path-title {
+    text-decoration: line-through;
+    color: #28a745;
+}
 </style>
 
 {{#js}}
@@ -323,12 +353,15 @@ require(['jquery', 'core/config'], function($, config) {
             $.each(data.path, function(idx, item) {
                 var rank = idx + 1;
                 // Nếu API ko trả về URL, tạo link search trong course hoặc link tới bài học (nếu biết rule)
-                // Tạm thời để link #
-                var itemUrl = item.url ? item.url : (M.cfg.wwwroot + '/course/view.php?id=' + courseId + '&search=' + encodeURIComponent(item.title));
+                var itemUrl = item.url ? item.url : '#';
                 
-                pathHtml += '<a href="' + itemUrl + '" class="path-item">';
+                var activeClass = item.is_completed ? 'completed-item' : '';
+                var checkIcon = item.is_completed ? '<i class="fa fa-check-circle text-success mr-2"></i>' : '';
+                
+                pathHtml += '<a href="' + itemUrl + '" class="path-item ' + activeClass + '">';
                 pathHtml += '<div class="path-rank">' + rank + '</div>';
-                pathHtml += '<div class="path-content"><div class="path-title">' + (item.title || 'Bài học') + '</div>';
+                pathHtml += '<div class="path-content">';
+                pathHtml += '<div class="path-title">' + checkIcon + (item.title || 'Bài học') + '</div>';
                 
                 var score = item.match_score ? Math.round(item.match_score) : 0;
                 pathHtml += '<div class="path-meta"><span class="match-badge">' + score + '% phù hợp</span>';
@@ -350,6 +383,14 @@ require(['jquery', 'core/config'], function($, config) {
     $('#refresh-path-btn').on('click', function(e) {
         e.preventDefault();
         loadAdaptivePath();
+    });
+    
+    // Toggle handler for skills section using jQuery slideToggle
+    // This is more robust than Bootstrap's collapse in some Moodle themes
+    $('#skills-toggle-btn').on('click', function(e) {
+        e.preventDefault();
+        $('#skills-content').slideToggle(300);
+        $(this).find('.transition-icon').toggleClass('rotate-180');
     });
 });
 {{/js}}
