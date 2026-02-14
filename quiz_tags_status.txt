@@ -1,0 +1,73 @@
+[NO] QUIZZ                                                       
+[NO] bài test bài Giới thiệu về C++                      
+[NO] bài test bài Một số công cụ lập trình C++ và cách sử dụng
+[OK] bài test bài Chương trình C++ đầu tiên              => Tags: syntax, hello_world
+[OK] bài test bài Ý nghĩa của cout và cin trong C++        => Tags: syntax, io_stream
+[OK] bài test bài Các ký tự đặc biệt                   => Tags: syntax, special_characters
+[NO] bài test bài Hệ thống kiến thức Phần 1: Giới thiệu c++
+[OK] bài test bài Các loại ghi chú trong C++                => Tags: syntax, comments
+[OK] bài test bài Kiểu dữ liệu, định danh và khai báo biến => Tags: data_types, variables
+[OK] bài test bài Hằng số và biểu thức                 => Tags: constants, expressions
+[OK] bài test bài Chuyển kiểu dữ liệu                   => Tags: type_casting
+[OK] bài test bài Các toán tử trong C++                     => Tags: operators, arithmetic
+[NO] bài test bài Hệ thống kiến thức Phần 2: Các Khái niệm cơ bản
+[OK] bài test bài Câu lệnh If                                => Tags: control_flow, if_condition
+[OK] bài test bài Câu lệnh if ... else                       => Tags: control_flow, if_else
+[OK] bài test bài Câu lệnh If ... else lồng nhau           => Tags: control_flow, nested_if
+[OK] bài test bài Toán tử 3 ngôi và câu lệnh if         => Tags: ternary_operator
+[OK] bài test bài Câu lệnh switch                            => Tags: control_flow, switch_case
+[NO] bài test bài Hệ thống kiến thức Phần 3: Các câu lệnh rẽ nhánh
+[NO] bài test bài Vòng lặp While                            
+[OK] bài test bài Vòng do...While                              => Tags: loops, do_while
+[NO] bài test bài Vòng lặp For                              
+[NO] bài test bài Từ khóa Break                             
+[OK] bài test bài Câu lệnh continue                          => Tags: loops, continue
+[NO] bài test bài Vòng lặp lồng nhau (Nested Loops)       
+[NO] bài test bài Hệ thống kiến thức Phần 4: Vòng lặp
+[OK] bài test bài Bài 41 : Khái niệm về mảng và cách khai báo => Tags: arrays, declaration
+[OK] bài test bài Bài 42 : Truy suất và thao tác trên mảng 1 chiều => Tags: arrays, 1d_array
+[OK] bài test bài Bài 43 : Tìm kiếm trên mảng 1 chiều  => Tags: arrays, searching
+[OK] bài test bài Bài 44 : Sắp xếp mảng 1 chiều        => Tags: arrays, sorting
+[OK] bài test bài Bài 45 : Cách khai báo mảng 2 chiều    => Tags: arrays, 2d_array
+[OK] bài test bài Bài 46 : Truy suất và thao tác trên mảng 2 chiều => Tags: arrays, 2d_array
+[NO] bài test bài Hệ thống kiến thức Phần 5: Mảng (Arrays)
+[OK] bài test bài Bài 53 : Khái niệm và cách sử dụng hàm => Tags: functions, modular
+[OK] bài test bài Bài 54 : Nguyên tắc hoạt động của hàm => Tags: functions, execution_flow
+[OK] bài test bài Bài 55 : Tham số hình thức và tham số thực => Tags: functions, parameters
+[OK] bài test bài Bài 56 : Truyền tham trị và tham biến => Tags: functions, memory
+[OK] bài test bài Bài 57 : Parameter mặc định             => Tags: functions
+[OK] bài test bài Bài 58 : Giới thiệu về hàm đệ qui  => Tags: recursion, stack
+[NO] bài test bài Hệ thống kiến thức Phần 6: Hàm (Functions)
+[OK] bài test bài Bài 65 : Khái niệm con trỏ & biến con trỏ => Tags: pointers, memory_address
+[OK] bài test bài Bài 65 : Khái niệm con trỏ & biến con trỏ (Part 2) => Tags: pointers, memory_address
+[OK] bài test bài Bài 66 : Các Toán tử con trỏ           => Tags: pointers, dereferencing
+[OK] bài test bài Bài 67 : Các thao tác trên con trỏ      => Tags: pointers, manipulation
+[OK] bài test bài Bài 68 : Con trỏ void và con trỏ null   => Tags: pointers, safety
+[OK] bài test bài Bài 69 : Con trỏ và mảng                => Tags: arrays, pointers
+[OK] bài test bài Bài 70 : Mảng Con trỏ                    => Tags: pointers, array_of_pointers
+[OK] bài test bài Bài 71 : Tương quan giữa Mảng 2 chiều và con trỏ cấp 2 => Tags: 2d_array, pointers
+[NO] bài test bài Hệ thống kiến thức Phần 7: Con trỏ (Pointers)
+[OK] bài test bài Bài 78 : Khái niệm và cấu trúc của chuỗi => Tags: strings, char_array
+[OK] bài test bài Bài 79 : Cách nhập chuỗi-xuất chuỗi => Tags: io_stream, strings
+[OK] bài test bài Bài 80 : Hàm strcpy,strncpy - sao chép chuỗi => Tags: functions, strings
+[OK] bài test bài Bài 81 : Hàm strcat,strncat - nối chuỗi => Tags: functions, strings
+[OK] bài test bài Bài 82 : Hàm strchr,strstr - tìm ký tự, chuỗi => Tags: searching, strings
+[OK] bài test bài Bài 83 : Hàm strcmp,strncmp - so sánh chuỗi => Tags: strings, comparison
+[OK] bài test bài Bài 84 : Hàm toUpper-ToLower- In Hoa, Thường => Tags: strings, conversion
+[NO] bài test bài Hệ thống kiến thức Phần 8: Chuỗi ký tự (Strings)
+[OK] bài test bài Bài 91 : Khái niệm và cách khai báo cấu trúc => Tags: struct, custom_types
+[OK] bài test bài Bài 92 : Truy cập các thành viên của biến cấu trúc => Tags: struct, member_access
+[OK] bài test bài Bài 93 : Lệnh gán cấu trúc             => Tags: struct, assignment
+[OK] bài test bài Bài 94 : Mảng cấu trúc                  => Tags: arrays, struct
+[OK] bài test bài Bài 95 : Con trỏ cấu trúc               => Tags: pointers, struct
+[NO] bài test bài Hệ thống kiến thức Phần 9: Kiểu dữ liệu cấu trúc (Struct)
+[OK] bài test bài Bài 100 : Khái niệm về tập tin        => Tags: file_io, data_persistence
+[OK] bài test bài Bài 101 : cách ghi tập tin text file      => Tags: file_io, writing
+[OK] bài test bài Bài 102 : Cách đọc tập tin text file   => Tags: file_io, reading
+[OK] bài test bài Bài 103 : Cách ghi cấu trúc xuống tập tin => Tags: file_io, serialization
+[OK] bài test bài Bài 104 : Cách đọc cấu trúc từ tập tin => Tags: file_io, deserialization
+[NO] bài test bài Hệ thống kiến thức Phần 10: Thao tác với Tập tin (Files)
+[NO] Kiểm tra năng lực đầu vào                          
+[NO] Kiểm Tra Năng Lực đầu vào                          
+
+Summary: Tagged: 52 | Untagged: 19

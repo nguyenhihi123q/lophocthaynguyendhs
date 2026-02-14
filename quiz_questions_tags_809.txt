@@ -1,0 +1,78 @@
+DANH SÁCH TAGS CÂU HỎI KIỂM TRA ĐẦU VÀO (Cập nhật: 2026-02-13 16:02:58)
+==================================================
+
+ID: 27 | Câu 1
+Tags: [Basic concepts, functions, functions]
+--------------------------------------------------
+ID: 28 | Câu 2
+Tags: [input_output]
+--------------------------------------------------
+ID: 29 | Câu 3
+Tags: [operators, arithmetic, arithmetic]
+--------------------------------------------------
+ID: 30 | Câu 4
+Tags: [data_types, variables]
+--------------------------------------------------
+ID: 31 | Câu 5
+Tags: [if_else, conditionals, if_else]
+--------------------------------------------------
+ID: 32 | Câu 6
+Tags: [switch_case, control_flow, switch_case]
+--------------------------------------------------
+ID: 33 | Câu 7
+Tags: [operators, Ternary, arithmetic]
+--------------------------------------------------
+ID: 34 | Câu 8
+Tags: [loops, for_loop, loops]
+--------------------------------------------------
+ID: 35 | Câu 9
+Tags: [loops, do_while, loops]
+--------------------------------------------------
+ID: 36 | Câu 10
+Tags: [loops, control_flow, loops]
+--------------------------------------------------
+ID: 37 | Câu 11
+Tags: [arrays, indexing, arrays]
+--------------------------------------------------
+ID: 38 | Câu 12
+Tags: [arrays, arrays]
+--------------------------------------------------
+ID: 39 | Câu 13
+Tags: [arrays, Access, arrays]
+--------------------------------------------------
+ID: 40 | Câu 14
+Tags: [functions, functions]
+--------------------------------------------------
+ID: 41 | Câu 15
+Tags: [functions, Reference, functions]
+--------------------------------------------------
+ID: 42 | Câu 16
+Tags: [scope, functions]
+--------------------------------------------------
+ID: 43 | Câu 17
+Tags: [pointers, pointers]
+--------------------------------------------------
+ID: 44 | Câu 18
+Tags: [pointers, Dereference, pointers, Dereference]
+--------------------------------------------------
+ID: 45 | Câu 19
+Tags: [pointers, Nullptr, pointers, Nullptr]
+--------------------------------------------------
+ID: 46 | Câu 20
+Tags: [strings, C strings, arrays]
+--------------------------------------------------
+ID: 47 | Câu 21
+Tags: [strings, comparison]
+--------------------------------------------------
+ID: 48 | Câu 22
+Tags: [Structs, user_defined_types]
+--------------------------------------------------
+ID: 49 | Câu 23
+Tags: [Structs, Access]
+--------------------------------------------------
+ID: 50 | Câu 24
+Tags: [file_io, Libraries, files]
+--------------------------------------------------
+ID: 51 | Câu 25
+Tags: [file_io, writing, files]
+--------------------------------------------------

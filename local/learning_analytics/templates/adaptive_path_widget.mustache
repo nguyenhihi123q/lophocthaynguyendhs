@@ -1,228 +1,240 @@
 {{!
-    Adaptive Learning Path Widget
-    Hiển thị lộ trình học tập được cá nhân hóa bởi AI
+    Adaptive Learning Path Widget - Resizable Floating Drawer Version
     @template local_learning_analytics/adaptive_path_widget
 }}
-<div class="adaptive-path-widget card shadow-sm">
-    <div class="card-header bg-gradient-primary text-white">
-        <div class="d-flex align-items-center justify-content-between">
-            <div class="d-flex align-items-center">
-                <i class="fa fa-route mr-2"></i>
-                <h5 class="mb-0">Lộ trình gợi ý AI</h5>
-            </div>
-            <button class="btn btn-sm btn-light" id="refresh-path-btn" title="Làm mới">
-                <i class="fa fa-refresh"></i>
-            </button>
-        </div>
+
+<div id="adaptive-drawer" class="adaptive-drawer shadow" style="width: 350px;">
+    <!-- Resize Handle -->
+    <div id="drawer-resize-handle" class="resize-handle" title="Kéo để thay đổi kích thước">
+        <i class="fa fa-ellipsis-v text-muted"></i>
     </div>
-    
-    <div class="card-body p-0">
-        <div id="adaptive-path-loading" class="text-center py-4">
-            <div class="spinner-border text-primary" role="status">
-                <span class="sr-only">Đang phân tích...</span>
+
+    <!-- Main Content Container -->
+    <div class="d-flex flex-column h-100 w-100 shadow-lg position-relative bg-white">
+        
+        <!-- Header (Custom Style to avoid Theme Conflicts) -->
+        <div class="drawer-header w-100 d-flex justify-content-between align-items-center px-3 py-2" style="background: #0f6cbf; color: white; min-height: 50px; flex-shrink: 0;">
+            <!-- Left: Actions (Added pl-2 and z-index to ensure clickable) -->
+            <div class="d-flex align-items-center position-relative" style="z-index: 10; margin-left: 5px;">
+                <button class="btn btn-sm btn-link text-white px-2 mr-2" id="close-drawer-btn" title="Thu gọn" style="font-size: 1.2rem; cursor: pointer;">
+                    <i class="fa fa-times"></i>
+                </button>
+                <button class="btn btn-sm btn-link text-white px-2" id="refresh-path-btn" title="Làm mới" style="cursor: pointer;">
+                    <i class="fa fa-refresh"></i>
+                </button>
             </div>
-            <p class="text-muted mt-2 small">Đang phân tích lộ trình học tập...</p>
+            
+            <!-- Right: Title -->
+            <div class="d-flex align-items-center">
+                <h5 class="mb-0 text-truncate font-weight-bold mr-2" style="font-size: 1rem; color: white;">Trợ thủ AI</h5>
+                <i class="fa fa-robot"></i>
+            </div>
         </div>
         
-        <div id="adaptive-path-content" class="d-none">
-            <!-- Profile Summary -->
-            <!-- Profile Summary Collapsible -->
-            <!-- Profile Summary Collapsible -->
-            <div class="skills-profile border-bottom">
-                <button id="skills-toggle-btn" class="btn btn-block text-left d-flex justify-content-between align-items-center p-3 bg-light shadow-none" 
-                        type="button" 
-                        style="border: none; border-radius: 0;">
-                    <span class="font-weight-bold text-dark" style="font-size: 0.9rem;">
-                        <i class="fa fa-chart-bar mr-2 text-primary"></i> Xem phân tích kỹ năng của tôi
-                    </span>
-                    <i class="fa fa-chevron-down transition-icon"></i>
-                </button>
+        <!-- Scrollable Body -->
+        <div class="card-body p-0 flex-grow-1 overflow-auto custom-scrollbar">
+            
+            <!-- Loading State -->
+            <div id="adaptive-path-loading" class="text-center py-5">
+                <div class="spinner-border text-primary" role="status"></div>
+                <p class="text-muted mt-2 small">Đang phân tích...</p>
+            </div>
+            
+            <!-- Content State -->
+            <div id="adaptive-path-content" class="d-none bg-light h-100 p-2"> <!-- Added bg-light and padding -->
                 
-                <div id="skills-content" style="display: none;">
-                    <div class="p-3 bg-white">
-                        <div id="skills-badges" class="skills-badges">
-                            <!-- Sẽ được populate bằng JS -->
+                <!-- 1. Skills Section (Card Style) -->
+                <div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">
+                    <button id="skills-toggle-btn" class="btn btn-block text-left d-flex justify-content-between align-items-center p-3 bg-white border-0 shadow-none" type="button" style="border-left: 4px solid #6c757d !important;">
+                        <span class="font-weight-bold text-dark small text-uppercase">
+                            <i class="fa fa-chart-pie mr-2 text-secondary"></i> Phân tích kỹ năng
+                        </span>
+                        <i class="fa fa-chevron-down text-muted" style="font-size: 0.8rem;"></i>
+                    </button>
+                    
+                    <div id="skills-content" style="display: none;">
+                        <div class="p-0 bg-white">
+                            <div id="skills-badges" class="skills-badges w-100 px-3 pb-3 pt-1"></div>
                         </div>
                     </div>
                 </div>
+                
+                <!-- Learning Path List Container -->
+                <div id="path-list">
+                    <!-- JS will render 2. System and 3. Community cards here -->
+                </div>
+                
+            </div> 
+
+            <!-- Error State -->
+            <div id="adaptive-path-error" class="alert alert-danger m-3 d-none">
+                <i class="fa fa-exclamation-triangle"></i> <span id="error-message">Error</span>
             </div>
-            
-            <!-- Recommended Path List -->
-            <div class="path-list" id="path-list">
-                <!-- Dynamic content sẽ được render bằng JS -->
+
+            <!-- Empty State -->
+             <div id="path-empty" class="text-center py-5 d-none px-3">
+                <img src="https://cdn-icons-png.flaticon.com/512/7486/7486744.png" alt="Empty" style="width: 60px; opacity: 0.5;">
+                <h6 class="text-muted mt-3">Chưa có dữ liệu</h6>
+                <p class="text-muted small mb-3">Hãy hoàn thành bài kiểm tra đầu vào để kích hoạt trợ lý AI.</p>
+                <a href="#" id="btn-take-quiz" class="btn btn-primary btn-sm rounded-pill px-4">Làm bài ngay</a>
             </div>
-            
-        </div> <!-- End adaptive-path-content -->
-        
-        <!-- Empty State (Placed OUTSIDE content div to avoid logic config) -->
-        <div id="path-empty" class="text-center py-5 d-none">
-            <i class="fa fa-clipboard-list fa-3x text-warning mb-3"></i>
-            <h6 class="text-muted mb-2">Chưa có dữ liệu lộ trình</h6>
-            <p class="text-muted small" id="empty-message">
-                Bạn cần hoàn thành bài kiểm tra đầu vào để nhận được lộ trình học tập cá nhân hóa.
-            </p>
-            <a href="#" id="btn-take-quiz" class="btn btn-primary btn-sm mt-2">
-                <i class="fa fa-play-circle"></i> Làm bài kiểm tra đầu vào
-            </a>
-        </div>
-        
-        <div id="adaptive-path-error" class="alert alert-danger m-3 d-none">
-            <i class="fa fa-exclamation-triangle"></i>
-            <span id="error-message">Không thể tải lộ trình. Vui lòng thử lại.</span>
         </div>
     </div>
 </div>
 
+<!-- Floating Toggle Button (Initially Hidden) -->
+<div id="adaptive-fab" class="adaptive-fab d-none" title="Mở trợ thủ AI">
+    <i class="fa fa-robot fa-lg text-white"></i>
+</div>
+
 <style>
-.adaptive-path-widget {
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 1.5rem;
-}
-
-.bg-gradient-primary {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-}
-
-.skills-badges {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
-
-.skill-badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.25rem 0.6rem;
-    border-radius: 12px;
-    font-size: 0.75rem;
-    font-weight: 500;
+/* Drawer Container */
+.adaptive-drawer {
+    position: fixed;
+    top: 60px; /* Position below Navbar */
+    right: 0;
+    bottom: 0;
     background: white;
-    border: 1px solid #dee2e6;
-}
-
-.skill-badge .skill-name {
-    margin-right: 0.3rem;
-}
-
-.skill-bar {
-    width: 40px;
-    height: 4px;
-    background: #e9ecef;
-    border-radius: 2px;
-    overflow: hidden;
-}
-
-.skill-bar-fill {
-    height: 100%;
-    transition: width 0.3s;
-}
-
-.path-list {
-    max-height: 500px;
-    overflow-y: auto;
-}
-
-.path-item {
+    z-index: 1040; /* Standard high z-index, lower than Modal/Tooltip */
+    transition: transform 0.3s ease-in-out; /* Smooth slide */
     display: flex;
-    align-items: center;
-    padding: 0.75rem 1rem;
-    border-bottom: 1px solid #e9ecef;
-    text-decoration: none;
-    color: inherit;
-    transition: background 0.2s;
+    border-left: 1px solid rgba(0,0,0,0.1);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1); /* Add depth shadow */
 }
 
-.path-item:hover {
-    background: #f8f9fa;
+.adaptive-drawer.closed {
+    transform: translateX(100%); /* Slide out to right */
 }
 
-.path-rank {
+/* Floating Action Button */
+.adaptive-fab {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #4e73df 0%, #224abe 100%);
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 1039;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: #e7f3ff;
-    color: #0066cc;
-    font-size: 0.8rem;
-    font-weight: 600;
-    margin-right: 0.75rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.adaptive-fab:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+.adaptive-fab.d-none {
+    display: none !important;
+}
+
+/* Resize Handle */
+.resize-handle {
+    width: 12px;
+    height: 100%;
+    cursor: col-resize;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-right: 1px solid #e9ecef;
+    transition: background 0.2s;
     flex-shrink: 0;
 }
 
-.path-rank.top-3 {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
+.resize-handle:hover, .resize-handle.active {
+    background-color: #e2e6ea;
+    width: 14px;
+}
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #c1c1c1; 
+    border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8; 
+}
+
+/* Layout Items */
+.path-item {
+    display: flex;
+    align-items: flex-start; /* Align top for better multiline support */
+    padding: 12px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    text-decoration: none !important;
+    transition: background 0.15s;
+    color: #333;
+}
+
+.path-item:hover {
+    background-color: #f8f9fa;
+    color: #0056b3;
+}
+
+.path-rank {
+    min-width: 24px;
+    height: 24px;
+    background: #e7f1ff;
+    color: #007bff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 24px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 12px;
+    margin-top: 2px;
 }
 
 .path-content {
     flex: 1;
-    min-width: 0;
+    min-width: 0; /* Enable flex text truncation */
 }
 
 .path-title {
-    font-size: 0.9rem;
-    font-weight: 500;
-    margin-bottom: 0.2rem;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    line-height: 1.4;
+    white-space: normal; /* Force wrap */
+    word-wrap: break-word; /* Ensure valid break */
+    width: 100%; /* Take full width */
 }
 
 .path-meta {
     display: flex;
+    flex-wrap: wrap; /* Allow meta items to wrap */
+    gap: 8px;
     align-items: center;
-    gap: 0.75rem;
-    font-size: 0.75rem;
-    color: #6c757d;
 }
 
-.path-score {
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
-}
-
-.match-badge {
-    padding: 0.15rem 0.5rem;
-    border-radius: 10px;
-    font-size: 0.7rem;
-    font-weight: 600;
-}
-
-.match-badge.high {
-    background: #d4edda;
-    color: #155724;
-}
-
-.match-badge.medium {
-    background: #fff3cd;
-    color: #856404;
-}
-
-.match-badge.low {
-    background: #f8d7da;
-    color: #721c24;
-}
-
-.transition-icon {
-    transition: transform 0.3s;
-}
-
-.rotate-180 {
-    transform: rotate(180deg);
+.bg-gradient-primary {
+    background: linear-gradient(45deg, #4e73df 0%, #224abe 100%);
 }
 
 .completed-item {
-    background-color: #f8fff9;
-    opacity: 0.8;
+    background-color: #f6fff8 !important; /* Very light green */
+    border-left: 4px solid #28a745;
+    opacity: 1;
 }
-
 .completed-item .path-title {
-    text-decoration: line-through;
-    color: #28a745;
+    color: #155724;
+    text-decoration: none; /* No Strike-through */
+    font-weight: bold;
+}
+.completed-item .path-rank {
+    background: #28a745;
+    color: white;
 }
 </style>
 
@@ -230,167 +242,245 @@
 require(['jquery', 'core/config'], function($, config) {
     var courseId = "{{courseid}}";
     var wwwroot = "{{wwwroot}}";
+    
+    // --- OPTIMIZED RESIZE LOGIC ---
+    var drawer = $('#adaptive-drawer');
+    var handle = $('#drawer-resize-handle');
+    var fab = $('#adaptive-fab');
+    var closeBtn = $('#close-drawer-btn');
+    var isResizing = false;
+    
+    // Create an invisible overlay to catch all mouse events during drag
+    var overlay = $('<div id="resize-overlay" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:99999; cursor:col-resize; display:none;"></div>');
+    $('body').append(overlay);
 
-    console.log('[Adaptive Path] Widget initializing...', { courseId: courseId, wwwroot: wwwroot });
+    // Load saved width
+    var savedWidth = localStorage.getItem('adaptive_drawer_width');
+    if (savedWidth) {
+        drawer.css('width', savedWidth + 'px');
+    }
+
+    // --- DRAWER TOGGLE LOGIC ---
+    function toggleDrawer(show) {
+        if (show) {
+            drawer.removeClass('closed');
+            fab.addClass('d-none');
+            localStorage.setItem('adaptive_drawer_hidden', 'false');
+        } else {
+            drawer.addClass('closed');
+            fab.removeClass('d-none');
+            localStorage.setItem('adaptive_drawer_hidden', 'true');
+        }
+    }
+
+    // Event Listeners
+    closeBtn.click(function() { toggleDrawer(false); });
+    fab.click(function() { toggleDrawer(true); });
+
+    // Auto-Run Logic
+    var isHidden = localStorage.getItem('adaptive_drawer_hidden') === 'true';
+    // CRITICAL: Auto-hide on QUIZ pages to avoid obstruction
+    if (window.location.href.indexOf('/mod/quiz/') > -1) {
+        isHidden = true;
+    }
+    toggleDrawer(!isHidden);
+
+
+    handle.on('mousedown', function(e) {
+        e.preventDefault(); // Prevent text selection start
+        isResizing = true;
+        handle.addClass('active');
+        overlay.show(); // Activate overlay block
+        $('body').addClass('user-select-none'); // Helper class if available, else style is applied by overlay cursor
+    });
+
+    $(document).on('mousemove', function(e) {
+        if (!isResizing) return;
+        e.preventDefault(); // Stop interference
+
+        // Use requestAnimationFrame for smooth 60fps rendering
+        window.requestAnimationFrame(function() {
+            var newWidth = $(window).width() - e.clientX;
+            
+            // Constraints
+            if (newWidth < 300) newWidth = 300;
+            if (newWidth > 900) newWidth = 900; // Increased max width
+            
+            drawer.css('width', newWidth + 'px');
+        });
+    });
+
+    $(document).on('mouseup', function(e) {
+        if (isResizing) {
+            isResizing = false;
+            handle.removeClass('active');
+            overlay.hide(); // Remove overlay
+            
+            // Save width preference
+            localStorage.setItem('adaptive_drawer_width', drawer.width());
+        }
+    });
+
+    // --- EXISTING APP LOGIC ---
 
     if (!courseId) {
-        console.error('[Adaptive Path] Missing Course ID');
-        $('#error-message').text('Lỗi cấu hình: Thiếu Course ID');
+        $('#error-message').text('Missing Course ID');
         $('#adaptive-path-error').removeClass('d-none');
-        $('#adaptive-path-loading').addClass('d-none');
         return;
     }
 
-    if (!wwwroot) {
-        // Fallback to Moodle config if template variable is missing
-        wwwroot = config.wwwroot;
-        console.warn('[Adaptive Path] Missing wwwroot in template, using config:', wwwroot);
-    }
+    if (!wwwroot) wwwroot = config.wwwroot;
 
     function loadAdaptivePath() {
-        console.log('[Adaptive Path] Starting request...');
-        
-        // Show loading
         $('#adaptive-path-loading').removeClass('d-none');
         $('#adaptive-path-content').addClass('d-none');
-        $('#adaptive-path-error').addClass('d-none');
-        
-        // Failsafe timeout
-        var failsafeTimer = setTimeout(function() {
-            console.error('[Adaptive Path] Failsafe timeout reached!');
-            $('#adaptive-path-loading').addClass('d-none');
-            $('#adaptive-path-error').removeClass('d-none');
-            $('#error-message').text('Request timeout. Vui lòng thử lại hoặc liên hệ quản trị viên.');
-        }, 30000);
         
         $.ajax({
             url: wwwroot + '/local/learning_analytics/ajax_adaptive_path.php',
             data: { courseid: courseId },
             method: 'GET',
             dataType: 'json',
-            timeout: 25000,
-            cache: false,
-            beforeSend: function() {
-                console.log('[Adaptive Path] Sending request...', { url: this.url });
-            },
             success: function(response) {
-                clearTimeout(failsafeTimer);
-                console.log('[Adaptive Path] Response received:', response);
-                
                 $('#adaptive-path-loading').addClass('d-none');
                 
-                // VERSION: 2026-01-31-FINAL-FIX
-                console.log('[Adaptive Path] JS Version: FINAL-FIX-LOADED');
-                console.log('[Adaptive Path] API Response:', response);
+                if (!response || (!response.system_path && !response.community_path && !response.path)) {
+                     // Empty Handling
+                     if(response.placement_status === 'pending') {
+                         $('#adaptive-path-content').addClass('d-none');
+                         $('#path-empty').removeClass('d-none');
+                         if (response.action_url) $('#btn-take-quiz').attr('href', response.action_url);
+                     } else {
+                         // Fallback for "Done everything" or "Data Mismatch"
+                         var debugMsg = '<div class="p-4 text-center text-muted">';
+                         debugMsg += '<i class="fa fa-info-circle fa-2x mb-2 text-warning"></i><br>';
+                         debugMsg += 'Không tìm thấy bài học gợi ý tiếp theo.<br>';
+                         debugMsg += '</div>';
+                         $('#path-list').html(debugMsg);
+                         $('#adaptive-path-content').removeClass('d-none');
+                     }
+                     return;
+                }
 
-                if (!response || !response.path || response.path.length === 0) {
-                    console.log('[Adaptive Path] Path is empty -> Show Empty state');
-                    $('#adaptive-path-content').addClass('d-none');
-                    $('#path-empty').removeClass('d-none');
-                    
-                    if (response.message) {
-                        $('#empty-message').text(response.message);
-                    }
-                    
-                    // Logic nút bấm (giữ nguyên)
-                    if (response.action_url) {
-                        $('#btn-take-quiz').attr('href', response.action_url);
-                        $('#btn-take-quiz').removeClass('d-none');
-                    }
-                    return;
-                }
-                
-                // CÓ DỮ LIỆU LỘ TRÌNH -> RENDER
-                console.log('[Adaptive Path] Rendering path with ' + response.path.length + ' items');
-                try {
-                    renderPath(response);
-                    $('#adaptive-path-content').removeClass('d-none');
-                    $('#path-empty').addClass('d-none'); // Ẩn màn hình empty
-                } catch (err) {
-                    console.error('[Adaptive Path] Render error:', err);
-                    showError('Lỗi hiển thị dữ liệu: ' + err.message);
-                }
+                renderPath(response);
+                $('#adaptive-path-content').removeClass('d-none');
+                $('#path-empty').addClass('d-none');
             },
-            error: function(xhr, status, error) {
-                clearTimeout(failsafeTimer);
-                console.error('[Adaptive Path] AJAX Error:', { status: status, error: error, xhr: xhr });
+            error: function() {
                 $('#adaptive-path-loading').addClass('d-none');
-                showError('Lỗi kết nối: ' + (error || status));
+                $('#adaptive-path-error').removeClass('d-none');
+                $('#error-message').text('Không thể kết nối tới máy chủ AI.');
             }
         });
     }
-    
-    function showError(message) {
-        $('#adaptive-path-error').removeClass('d-none');
-        $('#error-message').text(message);
-        $('#adaptive-path-content').addClass('d-none');
-    }
-    
-    function renderPath(data) {
-        // 1. Render Skills
-        var skillsHtml = '';
 
-        var skills = data.student_profile || {};
-        
-        // Check if skills object is empty
-        if ($.isEmptyObject(skills)) {
-             $('#skills-badges').html('<span class="text-muted small pl-2">Chưa có đánh giá kỹ năng</span>');
-        } else {
-            for (var skill in skills) {
-                 var level = parseFloat(skills[skill]);
-                 var percentage = Math.round(level * 100);
-                 var color = level > 0.7 ? '#28a745' : (level > 0.4 ? '#ffc107' : '#dc3545');
-                 
-                 // Limit to top 4 skills to save space if needed, or show all
-                 skillsHtml += '<div class="skill-badge"><span class="skill-name">' + skill + '</span><div class="skill-bar"><div class="skill-bar-fill" style="width:' + percentage + '%; background:' + color + ';"></div></div></div>';
+    function renderPath(data) {
+        // Render Skills (Keep existing logic)
+        var skillsHtml = '<div class="w-100 skill-list-container">';
+        var weakTags = [];
+        if (data.student_profile && data.student_profile.weak_tags) weakTags = data.student_profile.weak_tags;
+        else if (Array.isArray(data.student_profile)) weakTags = data.student_profile;
+
+        var CORE_COMPETENCIES = [
+            { name: 'Nhập môn & Cú pháp', tags: ['syntax', 'output', 'comments', 'history', 'intro', 'cpp_basic'] },
+            { name: 'Biến & Kiểu dữ liệu', tags: ['variables', 'data_types', 'constants', 'casting'] },
+            { name: 'Toán tử & Biểu thức', tags: ['operators', 'arithmetic', 'logic', 'bitwise', 'expressions'] },
+            { name: 'Cấu trúc điều kiện', tags: ['if_else', 'switch_case', 'conditions', 'control_flow'] },
+            { name: 'Vòng lặp (Loops)', tags: ['loops', 'for_loop', 'while_loop', 'do_while', 'break'] },
+            { name: 'Mảng (Arrays)', tags: ['arrays', '1d_array', '2d_array', 'indexing', 'searching', 'sorting'] },
+            { name: 'Hàm (Functions)', tags: ['functions', 'parameters', 'recursion', 'modular'] },
+            { name: 'Con trỏ (Pointers)', tags: ['pointers', 'memory_management', 'memory_address', 'dereferencing'] },
+            { name: 'Chuỗi ký tự (Strings)', tags: ['strings', 'char_arrays', 'string_functions'] },
+            { name: 'Struct & File I/O', tags: ['structures', 'file_io', 'struct', 'files'] }
+        ];
+
+        CORE_COMPETENCIES.forEach(function(comp) {
+            var color, icon, text, bg;
+            if (data.placement_status === 'pending') {
+                 color = '#6c757d'; icon = 'fa-circle-o'; text = 'Chưa đánh giá'; bg = 'bg-light text-secondary border';
+            } else {
+                 var isWeak = comp.tags.some(t => weakTags.includes(t));
+                 color = isWeak ? '#ffc107' : '#28a745';
+                 icon = isWeak ? 'fa-exclamation-triangle' : 'fa-check';
+                 text = isWeak ? 'Cần ôn tập' : 'Đạt yêu cầu';
+                 bg = isWeak ? 'bg-warning text-dark' : 'bg-success text-white';
             }
-            $('#skills-badges').html(skillsHtml);
+            skillsHtml += `
+                <div class="d-flex justify-content-between align-items-center mb-2 pb-1 border-bottom">
+                    <span class="text-dark font-weight-500 small">${comp.name}</span>
+                    <span class="badge ${bg} px-2 py-1" style="min-width: 85px;">
+                        <i class="fa ${icon} mr-1"></i> ${text}
+                    </span>
+                </div>`;
+        });
+        skillsHtml += '</div>';
+        $('#skills-badges').html(skillsHtml);
+
+        // Render Dual Paths
+        var html = '';
+        
+        function generateListHtml(items, startIdx, isCommunity) {
+            var listHtml = '';
+            $.each(items, function(idx, item) {
+                var rankColor = isCommunity ? '#6c757d' : '#007bff';
+                var rankBg = isCommunity ? '#e9ecef' : '#e7f1ff';
+                if(item.is_completed) { rankColor = 'white'; rankBg = '#28a745'; }
+
+                listHtml += '<a href="' + item.url + '" class="path-item ' + (item.is_completed?'completed-item':'') + '" style="display:flex; padding: 10px; text-decoration:none; border-bottom:1px solid #eee;">';
+                listHtml +=     '<div class="path-rank text-center mr-3" style="min-width:24px; height:24px; line-height:24px; border-radius:50%; background:'+rankBg+'; color:'+rankColor+'; font-weight:bold; font-size:12px;">' + (startIdx + idx) + '</div>';
+                listHtml +=     '<div class="path-content" style="flex:1;">';
+                listHtml +=         '<div class="path-title text-dark font-weight-bold mb-1" style="font-size:0.9rem;">' + item.title + '</div>';
+                listHtml +=         '<div class="path-meta d-flex align-items-center">';
+                listHtml +=             '<span class="badge badge-pill ' + (isCommunity?'badge-secondary':'badge-primary') + '" style="font-size: 0.7rem; opacity: 0.9;">' + Math.round(item.match_score) + '% phù hợp</span>';
+                if (item.reason) {
+                    listHtml +=         '<span class="text-muted small ml-2 text-truncate" style="max-width: 180px;" title="'+item.reason+'"><i class="fa fa-info-circle mr-1"></i>' + item.reason + '</span>';
+                }
+                listHtml +=         '</div>';
+                listHtml +=     '</div>';
+                listHtml += '</a>';
+            });
+            return listHtml;
+        }
+
+        // 1. System Path Section (Card Style)
+        if (data.system_path && data.system_path.length > 0) {
+            html += '<div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">';
+            html += '   <div class="card-header bg-white py-2 px-3 d-flex align-items-center" style="border-bottom: 1px solid #f0f0f0; border-left: 4px solid #ffc107;">'; // Yellow Border
+            html += '       <i class="fa fa-star text-warning mr-2"></i>';
+            html += '       <h6 class="mb-0 font-weight-bold text-dark small text-uppercase">Hệ thống đề xuất</h6>';
+            html += '   </div>';
+            // Added max-height and scrollbar
+            html += '   <div class="list-group list-group-flush custom-scrollbar" style="max-height: 300px; overflow-y: auto;">';
+            html +=         generateListHtml(data.system_path, 1, false);
+            html += '   </div>';
+            html += '</div>';
+        }
+
+        // 2. Community Path Section (Card Style)
+        if (data.community_path && data.community_path.length > 0) {
+            html += '<div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">';
+            html += '   <div class="card-header bg-white py-2 px-3 d-flex align-items-center" style="border-bottom: 1px solid #f0f0f0; border-left: 4px solid #1890ff;">'; // Blue Border
+            html += '       <i class="fa fa-users text-primary mr-2"></i>';
+            html += '       <h6 class="mb-0 font-weight-bold text-dark small text-uppercase">Cộng đồng học gì</h6>';
+            html += '   </div>';
+            html += '   <div class="list-group list-group-flush custom-scrollbar" style="max-height: 250px; overflow-y: auto;">';
+            html +=         generateListHtml(data.community_path, 1, true);
+            html += '   </div>';
+            html += '</div>';
         }
         
-        // 2. Render Path List
-        var pathHtml = '';
-        if (data.path && data.path.length > 0) {
-            $.each(data.path, function(idx, item) {
-                var rank = idx + 1;
-                // Nếu API ko trả về URL, tạo link search trong course hoặc link tới bài học (nếu biết rule)
-                var itemUrl = item.url ? item.url : '#';
-                
-                var activeClass = item.is_completed ? 'completed-item' : '';
-                var checkIcon = item.is_completed ? '<i class="fa fa-check-circle text-success mr-2"></i>' : '';
-                
-                pathHtml += '<a href="' + itemUrl + '" class="path-item ' + activeClass + '">';
-                pathHtml += '<div class="path-rank">' + rank + '</div>';
-                pathHtml += '<div class="path-content">';
-                pathHtml += '<div class="path-title">' + checkIcon + (item.title || 'Bài học') + '</div>';
-                
-                var score = item.match_score ? Math.round(item.match_score) : 0;
-                pathHtml += '<div class="path-meta"><span class="match-badge">' + score + '% phù hợp</span>';
-                
-                if (item.reason) {
-                    pathHtml += '<span class="text-secondary ml-1 small">• ' + item.reason + '</span>';
-                }
-                pathHtml += '</div></div></a>';
-            });
-        } else {
-             pathHtml = '<div class="p-3 text-muted text-center">Không có bài học đề xuất tiếp theo.</div>';
+        // Fallback
+        if (!data.system_path && data.path && data.path.length > 0) {
+              html += '<div class="card border-0 shadow-sm mb-3 rounded">';
+              html += generateListHtml(data.path, 1, false);
+              html += '</div>';
         }
-        $('#path-list').html(pathHtml);
+
+        $('#path-list').html(html);
     }
-    
-    // Initial Load
+
+    // Initialize
     loadAdaptivePath();
-    
-    $('#refresh-path-btn').on('click', function(e) {
-        e.preventDefault();
-        loadAdaptivePath();
-    });
-    
-    // Toggle handler for skills section using jQuery slideToggle
-    // This is more robust than Bootstrap's collapse in some Moodle themes
-    $('#skills-toggle-btn').on('click', function(e) {
-        e.preventDefault();
-        $('#skills-content').slideToggle(300);
-        $(this).find('.transition-icon').toggleClass('rotate-180');
-    });
+    $('#refresh-path-btn').click(function(e){ e.preventDefault(); loadAdaptivePath(); });
+    $('#skills-toggle-btn').click(function(e){ e.preventDefault(); $('#skills-content').slideToggle(); });
 });
 {{/js}}
