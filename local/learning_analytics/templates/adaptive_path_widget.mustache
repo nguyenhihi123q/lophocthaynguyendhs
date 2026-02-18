@@ -10,29 +10,29 @@
     </div>
 
     <!-- Main Content Container -->
-    <div class="d-flex flex-column h-100 w-100 shadow-lg position-relative bg-white">
+    <div class="d-flex flex-column w-100 shadow-lg position-relative bg-white" style="height: 100%; min-height: 0;">
         
-        <!-- Header (Custom Style to avoid Theme Conflicts) -->
-        <div class="drawer-header w-100 d-flex justify-content-between align-items-center px-3 py-2" style="background: #0f6cbf; color: white; min-height: 50px; flex-shrink: 0;">
-            <!-- Left: Actions (Added pl-2 and z-index to ensure clickable) -->
-            <div class="d-flex align-items-center position-relative" style="z-index: 10; margin-left: 5px;">
-                <button class="btn btn-sm btn-link text-white px-2 mr-2" id="close-drawer-btn" title="Thu gọn" style="font-size: 1.2rem; cursor: pointer;">
+        <!-- Header (Sky Blue - Đồng bộ với sidebar trái) -->
+        <div class="drawer-header w-100 d-flex align-items-center px-3 py-2" style="background: #BAE6FD; color: #1E3A8A; min-height: 50px; flex-shrink: 0; position: relative; border-bottom: 1px solid #7DD3FC;">
+            <!-- Left: Actions -->
+            <div class="d-flex align-items-center" style="position: absolute; left: 12px; z-index: 10;">
+                <button class="btn btn-sm btn-link px-2 mr-2" id="close-drawer-btn" title="Thu gọn" style="font-size: 1.2rem; cursor: pointer; color: #0369A1;">
                     <i class="fa fa-times"></i>
                 </button>
-                <button class="btn btn-sm btn-link text-white px-2" id="refresh-path-btn" title="Làm mới" style="cursor: pointer;">
+                <button class="btn btn-sm btn-link px-2" id="refresh-path-btn" title="Làm mới" style="cursor: pointer; color: #0369A1;">
                     <i class="fa fa-refresh"></i>
                 </button>
             </div>
             
-            <!-- Right: Title -->
-            <div class="d-flex align-items-center">
-                <h5 class="mb-0 text-truncate font-weight-bold mr-2" style="font-size: 1rem; color: white;">Trợ thủ AI</h5>
-                <i class="fa fa-robot"></i>
+            <!-- Center: Title -->
+            <div class="d-flex align-items-center justify-content-center w-100">
+                <h5 class="mb-0 text-truncate font-weight-bold mr-2" style="font-size: 1rem; color: #1E3A8A;">Trợ thủ AI</h5>
+                <i class="fa fa-robot" style="color: #0369A1;"></i>
             </div>
         </div>
         
         <!-- Scrollable Body -->
-        <div class="card-body p-0 flex-grow-1 overflow-auto custom-scrollbar">
+        <div class="card-body p-0 flex-grow-1 custom-scrollbar" style="overflow-y: auto; overflow-x: hidden; min-height: 0;">
             
             <!-- Loading State -->
             <div id="adaptive-path-loading" class="text-center py-5">
@@ -41,7 +41,7 @@
             </div>
             
             <!-- Content State -->
-            <div id="adaptive-path-content" class="d-none bg-light h-100 p-2"> <!-- Added bg-light and padding -->
+            <div id="adaptive-path-content" class="d-none p-2" style="height: auto; background: #F8FAFC;">
                 
                 <!-- 1. Skills Section (Card Style) -->
                 <div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">
@@ -88,153 +88,543 @@
 </div>
 
 <style>
-/* Drawer Container */
+/* ============================================================
+   🤖 AI ASSISTANT SIDEBAR - Modern Redesign
+   Style: Card-based, Sky Blue Accent, Premium UX
+   ============================================================ */
+
+/* ── DRAWER CONTAINER ─────────────────────────────────────── */
 .adaptive-drawer {
     position: fixed;
-    top: 60px; /* Position below Navbar */
+    top: 110px;
     right: 0;
     bottom: 0;
-    background: white;
-    z-index: 1040; /* Standard high z-index, lower than Modal/Tooltip */
-    transition: transform 0.3s ease-in-out; /* Smooth slide */
+    background: #F8FAFC;
+    z-index: 1040;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
     display: flex;
-    border-left: 1px solid rgba(0,0,0,0.1);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    box-shadow: -5px 0 15px rgba(0,0,0,0.1); /* Add depth shadow */
+    border-left: none;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.08);
 }
 
 .adaptive-drawer.closed {
-    transform: translateX(100%); /* Slide out to right */
+    transform: translateX(100%);
 }
 
-/* Floating Action Button */
+/* ── FLOATING ACTION BUTTON (Sky Blue) ────────────────────── */
 .adaptive-fab {
     position: fixed;
     bottom: 30px;
     right: 30px;
-    width: 60px;
-    height: 60px;
-    background: linear-gradient(45deg, #4e73df 0%, #224abe 100%);
-    border-radius: 50%;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    width: 58px;
+    height: 58px;
+    background: linear-gradient(135deg, #0284C7, #0EA5E9);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(2, 132, 199, 0.35);
     z-index: 1039;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
+
 .adaptive-fab:hover {
-    transform: scale(1.1);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 35px rgba(2, 132, 199, 0.45);
 }
+
+.adaptive-fab:active {
+    transform: translateY(-1px) scale(1.02);
+}
+
 .adaptive-fab.d-none {
     display: none !important;
 }
 
-/* Resize Handle */
+/* ── RESIZE HANDLE ────────────────────────────────────────── */
 .resize-handle {
-    width: 12px;
+    width: 10px;
     height: 100%;
     cursor: col-resize;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #f8f9fa;
-    border-right: 1px solid #e9ecef;
-    transition: background 0.2s;
+    background-color: #F1F5F9;
+    border-right: 1px solid #E2E8F0;
+    transition: all 0.2s ease;
     flex-shrink: 0;
 }
 
-.resize-handle:hover, .resize-handle.active {
-    background-color: #e2e6ea;
-    width: 14px;
+.resize-handle:hover,
+.resize-handle.active {
+    background-color: #E2E8F0;
+    width: 12px;
 }
 
-/* Scrollbar */
+.resize-handle .text-muted {
+    color: #94A3B8 !important;
+    font-size: 10px;
+}
+
+/* ── INVISIBLE / ULTRA-THIN SCROLLBAR ─────────────────────── */
 .custom-scrollbar::-webkit-scrollbar {
-    width: 6px;
-}
-.custom-scrollbar::-webkit-scrollbar-track {
-    background: #f1f1f1; 
-}
-.custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #c1c1c1; 
-    border-radius: 3px;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #a8a8a8; 
+    width: 3px;
 }
 
-/* Layout Items */
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.08) transparent;
+}
+
+/* Hide scrollbar by default, show on hover */
+.card-body.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: transparent;
+}
+
+.card-body.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Inner list scrollbars also ultra-thin */
+.list-group.custom-scrollbar::-webkit-scrollbar {
+    width: 2px;
+}
+
+.list-group.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: transparent;
+}
+
+.list-group.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ── PATH ITEMS - Card Style (Overlap Fixed) ──────────────── */
 .path-item {
-    display: flex;
-    align-items: flex-start; /* Align top for better multiline support */
-    padding: 12px 15px;
-    border-bottom: 1px solid #f0f0f0;
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    padding: 15px !important;
+    margin: 0 8px 12px 8px !important;
+    background: #FFFFFF;
+    border: 1px solid #EDF2F7;
+    border-radius: 12px;
     text-decoration: none !important;
-    transition: background 0.15s;
-    color: #333;
+    color: #1A202C;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: visible !important;
+    box-sizing: border-box;
+    width: auto;
+    height: auto;
 }
 
 .path-item:hover {
-    background-color: #f8f9fa;
-    color: #0056b3;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+    border-color: #E2E8F0;
+    color: #1A202C;
+    text-decoration: none !important;
 }
 
+.path-item:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* ── RANK BADGE ───────────────────────────────────────────── */
 .path-rank {
-    min-width: 24px;
-    height: 24px;
-    background: #e7f1ff;
-    color: #007bff;
-    border-radius: 50%;
+    min-width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #EEF2FF, #E0E7FF);
+    color: #4F46E5;
+    border-radius: 8px;
     text-align: center;
-    line-height: 24px;
+    line-height: 28px;
     font-size: 12px;
-    font-weight: bold;
+    font-weight: 700;
     margin-right: 12px;
+    margin-top: 1px;
+    flex-shrink: 0;
+}
+
+/* ── PATH CONTENT ─────────────────────────────────────────── */
+.path-content {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: visible !important;
+}
+
+/* Lesson title - 14px, 600 weight, NO clipping */
+.path-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1A202C;
+    margin-bottom: 6px;
+    line-height: 1.45;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word;
+    overflow: visible !important;
+    width: 100%;
+}
+
+/* ── MATCH SCORE PROGRESS BAR ─────────────────────────────── */
+.match-progress {
+    width: 100%;
+    height: 3px;
+    background: #F1F5F9;
+    border-radius: 3px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    overflow: hidden;
+}
+
+.match-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #4F46E5, #818CF8);
+    border-radius: 3px;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── META INFO ────────────────────────────────────────────── */
+.path-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
     margin-top: 2px;
 }
 
-.path-content {
-    flex: 1;
-    min-width: 0; /* Enable flex text truncation */
+/* Match score % - Indigo highlight */
+.match-score-badge {
+    font-size: 12px;
+    font-weight: 700;
+    color: #4F46E5;
+    background: #EEF2FF;
+    border: none;
+    border-radius: 6px;
+    padding: 2px 8px;
+    line-height: 1.5;
 }
 
-.path-title {
-    font-weight: 600;
-    font-size: 0.95rem;
-    margin-bottom: 4px;
-    line-height: 1.4;
-    white-space: normal; /* Force wrap */
-    word-wrap: break-word; /* Ensure valid break */
-    width: 100%; /* Take full width */
+/* Subtitle / Reason text - 12px, gray */
+.path-reason {
+    font-size: 12px;
+    color: #718096;
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.5;
 }
 
-.path-meta {
+.path-reason i {
+    color: #A0AEC0;
+    margin-right: 3px;
+}
+
+/* ── SECTION HEADERS (Collapsible) ───────────────────────── */
+.ai-section-header {
     display: flex;
-    flex-wrap: wrap; /* Allow meta items to wrap */
-    gap: 8px;
     align-items: center;
+    padding: 12px 14px 8px 14px;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+    transition: opacity 0.2s ease;
+    border-radius: 8px;
+    margin: 0 4px;
 }
 
-.bg-gradient-primary {
-    background: linear-gradient(45deg, #4e73df 0%, #224abe 100%);
+.ai-section-header:hover {
+    opacity: 0.8;
+    background: rgba(0, 0, 0, 0.02);
 }
 
+.ai-section-header h6 {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    color: #64748B !important;
+    margin: 0 !important;
+    white-space: nowrap;
+}
+
+.ai-section-header .section-line {
+    flex: 1;
+    height: 1px;
+    background: #E2E8F0;
+}
+
+.ai-section-header .section-icon {
+    font-size: 12px;
+    color: #94A3B8;
+}
+
+/* Chevron cho collapsible */
+.ai-section-header .section-chevron {
+    font-size: 10px;
+    color: #94A3B8;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-left: 4px;
+}
+
+.ai-section-header.collapsed .section-chevron {
+    transform: rotate(-90deg);
+}
+
+/* Section count badge */
+.ai-section-header .section-count {
+    font-size: 10px;
+    font-weight: 600;
+    color: #94A3B8;
+    background: #F1F5F9;
+    border-radius: 10px;
+    padding: 1px 7px;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ── SECTION CARDS (Container) ───────────────────────────── */
+.ai-section-card {
+    background: transparent;
+    border: none;
+    margin-bottom: 12px;
+    border-radius: 0;
+    overflow: visible !important;
+    box-shadow: none;
+}
+
+.ai-section-card .list-group {
+    background: transparent;
+    border: none;
+    padding: 0 4px 4px 4px;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+}
+
+.ai-section-card .list-group.section-collapsed {
+    max-height: 0 !important;
+    opacity: 0;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+/* #path-list container */
+#path-list {
+    height: auto !important;
+    overflow: visible !important;
+}
+
+
+/* ── SHOW MORE BUTTON ─────────────────────────────────────── */
+.show-more-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 16px;
+    margin: 4px 12px 8px 12px;
+    background: transparent;
+    border: 1px dashed #CBD5E1;
+    border-radius: 10px;
+    color: #4F46E5;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none !important;
+}
+
+.show-more-btn:hover {
+    background: #EEF2FF;
+    border-color: #A5B4FC;
+    color: #4338CA;
+    transform: translateY(-1px);
+}
+
+.show-more-btn .more-count {
+    font-size: 10px;
+    font-weight: 700;
+    background: #EEF2FF;
+    color: #4F46E5;
+    border-radius: 8px;
+    padding: 1px 6px;
+}
+
+.show-more-btn i {
+    font-size: 10px;
+    transition: transform 0.3s ease;
+}
+
+.show-more-btn.expanded i {
+    transform: rotate(180deg);
+}
+
+/* Hidden items (initially) */
+.path-item.hidden-item {
+    display: none !important;
+}
+
+.path-item.hidden-item.revealed {
+    display: flex !important;
+    animation: cardSlideIn 0.3s ease-out backwards;
+}
+
+
+/* ── COMPACT VIEW (>5 items) ─────────────────────────────── */
+.compact-list .path-item {
+    padding: 10px 12px !important;
+    margin-bottom: 8px !important;
+    gap: 10px;
+}
+
+.compact-list .path-title {
+    font-size: 13px;
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+.compact-list .path-rank {
+    min-width: 24px;
+    height: 24px;
+    line-height: 24px;
+    font-size: 11px;
+    border-radius: 6px;
+}
+
+.compact-list .match-progress {
+    height: 2px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.compact-list .match-score-badge {
+    font-size: 11px;
+    padding: 1px 6px;
+}
+
+.compact-list .path-reason {
+    font-size: 11px;
+}
+
+/* ── COMPLETED ITEMS (Green accent) ───────────────────────── */
 .completed-item {
-    background-color: #f6fff8 !important; /* Very light green */
-    border-left: 4px solid #28a745;
-    opacity: 1;
+    background: linear-gradient(135deg, #F0FDF4, #ECFDF5) !important;
+    border-color: #BBF7D0 !important;
+    border-left: 3px solid #22C55E !important;
 }
+
 .completed-item .path-title {
-    color: #155724;
-    text-decoration: none; /* No Strike-through */
-    font-weight: bold;
+    color: #166534;
+    font-weight: 700;
 }
+
 .completed-item .path-rank {
-    background: #28a745;
+    background: linear-gradient(135deg, #22C55E, #16A34A);
     color: white;
+    border-radius: 8px;
+}
+
+.completed-item .match-progress-bar {
+    background: linear-gradient(90deg, #22C55E, #4ADE80);
+}
+
+.completed-item .match-score-badge {
+    color: #166534;
+    background: #DCFCE7;
+}
+
+/* ── SKILLS SECTION ───────────────────────────────────────── */
+.skill-list-container .d-flex {
+    padding: 6px 0;
+}
+
+.skill-list-container .badge {
+    font-size: 11px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* ── DRAWER HEADER OVERRIDE (Sky Blue - đồng bộ sidebar) ─── */
+.drawer-header {
+    background: #BAE6FD !important;
+    color: #1E3A8A !important;
+    border-bottom: 1px solid #7DD3FC;
+}
+
+.drawer-header .btn-link,
+.drawer-header i,
+.drawer-header h5 {
+    color: #0369A1 !important;
+}
+
+/* ── BG GRADIENT PRIMARY (Sky Blue) ──────────────────────── */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #0EA5E9, #0284C7) !important;
+}
+
+/* ── ANIMATION ────────────────────────────────────────────── */
+@keyframes cardSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.path-item:nth-child(1) { animation-delay: 0.03s; }
+.path-item:nth-child(2) { animation-delay: 0.06s; }
+.path-item:nth-child(3) { animation-delay: 0.09s; }
+.path-item:nth-child(4) { animation-delay: 0.12s; }
+.path-item:nth-child(5) { animation-delay: 0.15s; }
+.path-item:nth-child(6) { animation-delay: 0.18s; }
+.path-item:nth-child(7) { animation-delay: 0.21s; }
+.path-item:nth-child(8) { animation-delay: 0.24s; }
+
+/* ── ANIMATION (applied via separate rule to avoid specificity conflict) ── */
+.list-group .path-item {
+    animation: cardSlideIn 0.3s ease-out backwards;
+}
+
+/* ── RESPONSIVE ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .path-item {
+        padding: 12px !important;
+        margin: 0 6px 10px 6px !important;
+        border-radius: 10px;
+    }
+
+    .path-title {
+        font-size: 13px;
+    }
+
+    .ai-section-header h6 {
+        font-size: 10px !important;
+    }
 }
 </style>
 
@@ -249,6 +639,32 @@ require(['jquery', 'core/config'], function($, config) {
     var fab = $('#adaptive-fab');
     var closeBtn = $('#close-drawer-btn');
     var isResizing = false;
+
+    // --- AUTO-DETECT HEADER HEIGHT ---
+    function adjustDrawerTop() {
+        var headerHeight = 0;
+        // Moodle 4.x: navbar (.navbar) + secondary-navigation (.secondary-navigation)
+        var navbar = document.querySelector('nav.navbar, header#page-header, .navbar.fixed-top');
+        var secondaryNav = document.querySelector('.secondary-navigation, #page-navbar');
+        
+        if (navbar) {
+            headerHeight += navbar.getBoundingClientRect().bottom;
+        }
+        // Secondary nav is positioned BELOW navbar, get its bottom edge
+        if (secondaryNav) {
+            var secBottom = secondaryNav.getBoundingClientRect().bottom;
+            if (secBottom > headerHeight) {
+                headerHeight = secBottom;
+            }
+        }
+        // Fallback minimum
+        if (headerHeight < 50) headerHeight = 110;
+        
+        drawer.css('top', headerHeight + 'px');
+    }
+    // Run on load and on window resize
+    adjustDrawerTop();
+    $(window).on('resize', adjustDrawerTop);
     
     // Create an invisible overlay to catch all mouse events during drag
     var overlay = $('<div id="resize-overlay" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:99999; cursor:col-resize; display:none;"></div>');
@@ -418,64 +834,126 @@ require(['jquery', 'core/config'], function($, config) {
         // Render Dual Paths
         var html = '';
         
-        function generateListHtml(items, startIdx, isCommunity) {
-            var listHtml = '';
-            $.each(items, function(idx, item) {
-                var rankColor = isCommunity ? '#6c757d' : '#007bff';
-                var rankBg = isCommunity ? '#e9ecef' : '#e7f1ff';
-                if(item.is_completed) { rankColor = 'white'; rankBg = '#28a745'; }
+        var VISIBLE_LIMIT = 3; // Số items hiển thị mặc định
 
-                listHtml += '<a href="' + item.url + '" class="path-item ' + (item.is_completed?'completed-item':'') + '" style="display:flex; padding: 10px; text-decoration:none; border-bottom:1px solid #eee;">';
-                listHtml +=     '<div class="path-rank text-center mr-3" style="min-width:24px; height:24px; line-height:24px; border-radius:50%; background:'+rankBg+'; color:'+rankColor+'; font-weight:bold; font-size:12px;">' + (startIdx + idx) + '</div>';
-                listHtml +=     '<div class="path-content" style="flex:1;">';
-                listHtml +=         '<div class="path-title text-dark font-weight-bold mb-1" style="font-size:0.9rem;">' + item.title + '</div>';
-                listHtml +=         '<div class="path-meta d-flex align-items-center">';
-                listHtml +=             '<span class="badge badge-pill ' + (isCommunity?'badge-secondary':'badge-primary') + '" style="font-size: 0.7rem; opacity: 0.9;">' + Math.round(item.match_score) + '% phù hợp</span>';
+        function generateListHtml(items, startIdx, sectionId) {
+            var listHtml = '';
+            var isCompact = items.length > 5;
+
+            $.each(items, function(idx, item) {
+                var matchScore = Math.round(item.match_score);
+                var isHidden = idx >= VISIBLE_LIMIT;
+                var hiddenClass = isHidden ? ' hidden-item' : '';
+                var completedClass = item.is_completed ? ' completed-item' : '';
+
+                listHtml += '<a href="' + item.url + '" class="path-item' + completedClass + hiddenClass + '" data-section="' + sectionId + '">';
+                listHtml +=     '<div class="path-rank">' + (startIdx + idx) + '</div>';
+                listHtml +=     '<div class="path-content">';
+                listHtml +=         '<div class="path-title">' + item.title + '</div>';
+                listHtml +=         '<div class="match-progress"><div class="match-progress-bar" style="width: ' + matchScore + '%"></div></div>';
+                listHtml +=         '<div class="path-meta">';
+                listHtml +=             '<span class="match-score-badge">' + matchScore + '% phù hợp</span>';
                 if (item.reason) {
-                    listHtml +=         '<span class="text-muted small ml-2 text-truncate" style="max-width: 180px;" title="'+item.reason+'"><i class="fa fa-info-circle mr-1"></i>' + item.reason + '</span>';
+                    listHtml +=         '<span class="path-reason" title="' + item.reason + '"><i class="fa fa-info-circle"></i>' + item.reason + '</span>';
                 }
                 listHtml +=         '</div>';
                 listHtml +=     '</div>';
                 listHtml += '</a>';
             });
-            return listHtml;
+
+            // Nút "Xem thêm" nếu có nhiều hơn VISIBLE_LIMIT
+            if (items.length > VISIBLE_LIMIT) {
+                var remaining = items.length - VISIBLE_LIMIT;
+                listHtml += '<div class="show-more-btn" data-section="' + sectionId + '" data-expanded="false">';
+                listHtml +=     '<i class="fa fa-chevron-down"></i>';
+                listHtml +=     '<span>Xem thêm</span>';
+                listHtml +=     '<span class="more-count">' + remaining + '</span>';
+                listHtml += '</div>';
+            }
+
+            return { html: listHtml, isCompact: isCompact };
         }
 
-        // 1. System Path Section (Card Style)
-        if (data.system_path && data.system_path.length > 0) {
-            html += '<div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">';
-            html += '   <div class="card-header bg-white py-2 px-3 d-flex align-items-center" style="border-bottom: 1px solid #f0f0f0; border-left: 4px solid #ffc107;">'; // Yellow Border
-            html += '       <i class="fa fa-star text-warning mr-2"></i>';
-            html += '       <h6 class="mb-0 font-weight-bold text-dark small text-uppercase">Hệ thống đề xuất</h6>';
-            html += '   </div>';
-            // Added max-height and scrollbar
-            html += '   <div class="list-group list-group-flush custom-scrollbar" style="max-height: 300px; overflow-y: auto;">';
-            html +=         generateListHtml(data.system_path, 1, false);
-            html += '   </div>';
-            html += '</div>';
+        // --- SECTION BUILDER ---
+        function buildSection(items, sectionId, icon, iconColor, title) {
+            if (!items || items.length === 0) return '';
+
+            var result = generateListHtml(items, 1, sectionId);
+            var compactClass = result.isCompact ? ' compact-list' : '';
+            var s = '';
+            s += '<div class="ai-section-card" data-section-id="' + sectionId + '">';
+            s += '  <div class="ai-section-header" data-toggle-section="' + sectionId + '">';
+            s += '      <i class="fa ' + icon + ' section-icon" style="color: ' + iconColor + ';"></i>';
+            s += '      <h6>' + title + '</h6>';
+            s += '      <span class="section-count">' + items.length + '</span>';
+            s += '      <div class="section-line"></div>';
+            s += '      <i class="fa fa-chevron-down section-chevron"></i>';
+            s += '  </div>';
+            s += '  <div class="list-group' + compactClass + '" id="section-body-' + sectionId + '">';
+            s +=        result.html;
+            s += '  </div>';
+            s += '</div>';
+            return s;
         }
 
-        // 2. Community Path Section (Card Style)
-        if (data.community_path && data.community_path.length > 0) {
-            html += '<div class="card border-0 shadow-sm mb-3 rounded overflow-hidden">';
-            html += '   <div class="card-header bg-white py-2 px-3 d-flex align-items-center" style="border-bottom: 1px solid #f0f0f0; border-left: 4px solid #1890ff;">'; // Blue Border
-            html += '       <i class="fa fa-users text-primary mr-2"></i>';
-            html += '       <h6 class="mb-0 font-weight-bold text-dark small text-uppercase">Cộng đồng học gì</h6>';
-            html += '   </div>';
-            html += '   <div class="list-group list-group-flush custom-scrollbar" style="max-height: 250px; overflow-y: auto;">';
-            html +=         generateListHtml(data.community_path, 1, true);
-            html += '   </div>';
-            html += '</div>';
-        }
-        
-        // Fallback
+        // 1. System Path
+        html += buildSection(data.system_path, 'system', 'fa-star', '#EAB308', 'Hệ thống đề xuất');
+
+        // 2. Community Path
+        html += buildSection(data.community_path, 'community', 'fa-users', '#6366F1', 'Cộng đồng học gì');
+
+        // 3. Fallback
         if (!data.system_path && data.path && data.path.length > 0) {
-              html += '<div class="card border-0 shadow-sm mb-3 rounded">';
-              html += generateListHtml(data.path, 1, false);
-              html += '</div>';
+            html += buildSection(data.path, 'fallback', 'fa-lightbulb', '#F59E0B', 'Gợi ý cho bạn');
         }
 
         $('#path-list').html(html);
+
+        // --- COLLAPSIBLE SECTION HEADERS ---
+        $('#path-list').off('click', '.ai-section-header').on('click', '.ai-section-header', function() {
+            var secId = $(this).data('toggle-section');
+            var body = $('#section-body-' + secId);
+            var header = $(this);
+
+            if (header.hasClass('collapsed')) {
+                // Expand
+                header.removeClass('collapsed');
+                body.removeClass('section-collapsed');
+                body.css('max-height', body[0].scrollHeight + 'px');
+                setTimeout(function() { body.css('max-height', 'none'); }, 400);
+            } else {
+                // Collapse
+                body.css('max-height', body[0].scrollHeight + 'px');
+                setTimeout(function() {
+                    body.addClass('section-collapsed');
+                    body.css('max-height', '0');
+                }, 10);
+                header.addClass('collapsed');
+            }
+        });
+
+        // --- SHOW MORE / SHOW LESS ---
+        $('#path-list').off('click', '.show-more-btn').on('click', '.show-more-btn', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            var btn = $(this);
+            var secId = btn.data('section');
+            var isExpanded = btn.data('expanded') === true || btn.data('expanded') === 'true';
+
+            if (isExpanded) {
+                // Collapse: hide extra items
+                btn.closest('.list-group').find('.path-item.hidden-item').removeClass('revealed');
+                btn.find('span:not(.more-count)').text('Xem thêm');
+                btn.data('expanded', false);
+                btn.removeClass('expanded');
+            } else {
+                // Expand: reveal all hidden items
+                btn.closest('.list-group').find('.path-item.hidden-item').addClass('revealed');
+                btn.find('span:not(.more-count)').text('Thu gọn');
+                btn.data('expanded', true);
+                btn.addClass('expanded');
+            }
+        });
     }
 
     // Initialize

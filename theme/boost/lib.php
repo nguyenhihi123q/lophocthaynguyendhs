@@ -44,6 +44,7 @@ function theme_boost_css_tree_post_processor($tree, $theme) {
  * @return string
  */
 function theme_boost_get_extra_scss($theme) {
+    global $CFG;
     $content = '';
     $imageurl = $theme->setting_file_url('backgroundimage', 'backgroundimage');
 
@@ -61,6 +62,13 @@ function theme_boost_get_extra_scss($theme) {
         $content .= 'body.pagelayout-login #page { ';
         $content .= "background-image: url('$loginbackgroundimageurl'); background-size: cover;";
         $content .= ' }';
+    }
+
+    // Custom Sidebar CSS - Auto-inject from custom_sidebar.css file.
+    $customsidebarfile = $CFG->dirroot . '/theme/boost/scss/custom_sidebar.css';
+    if (file_exists($customsidebarfile)) {
+        $content .= "\n/* === Custom Sidebar Styles === */\n";
+        $content .= file_get_contents($customsidebarfile);
     }
 
     // Always return the background image with the scss when we have it.

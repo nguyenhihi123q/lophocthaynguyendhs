@@ -1,0 +1,1322 @@
+/* ============================================================
+   🎨 MOODLE UI OVERHAUL - Color System + Sky Blue Sidebar
+   Style: Modern EdTech, Airy & Professional Sidebar
+   Author: AI Assistant
+   Target: Moodle 4.x Boost Theme
+   ============================================================ */
+
+/* ── 🔧 CSS Custom Properties ─────────────────────────────── */
+:root {
+    /* 🎨 Sidebar Brand - Sky Blue */
+    --sidebar-primary: #0284C7;
+    --sidebar-primary-light: #38BDF8;
+    --sidebar-primary-dark: #0369A1;
+    --sidebar-primary-ultra-light: rgba(2, 132, 199, 0.08);
+
+    /* ☁️ Sidebar Background - Sky Blue Light */
+    --sidebar-bg: #E0F2FE;
+    --sidebar-bg-secondary: #BAE6FD;
+    --sidebar-text: #1E3A8A;
+    --sidebar-text-secondary: #3B82F6;
+    --sidebar-border: #7DD3FC;
+
+    /* Hover & Interactive */
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.55);
+    --sidebar-hover-text: #1E3A8A;
+
+    /* Active State - White card + Blue border accent */
+    --sidebar-active-bg: #FFFFFF;
+    --sidebar-active-text: #1E3A8A;
+    --sidebar-active-border: #0284C7;
+
+    /* Section Headers - Darker blue for hierarchy */
+    --sidebar-section-text: #1E40AF;
+
+    /* Misc */
+    --sidebar-radius: 8px;
+    --sidebar-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --sidebar-shadow-hover: 0 2px 8px rgba(14, 165, 233, 0.12);
+    --sidebar-shadow-active: 0 3px 12px rgba(2, 132, 199, 0.15);
+
+    /* 🎨 Page-Level Colors - Soft Light Blue */
+    --page-bg: #EFF6FF;
+    --page-bg-secondary: #E0F2FE;
+    --content-card-bg: #FFFFFF;
+    --content-card-radius: 16px;
+    --content-card-shadow: 0 4px 12px rgba(59, 130, 246, 0.06), 0 1px 4px rgba(0, 0, 0, 0.04);
+    --content-border: rgba(59, 130, 246, 0.1);
+    --brand-indigo: #6366F1;
+    --brand-indigo-dark: #4F46E5;
+    --brand-indigo-light: #818CF8;
+}
+
+
+/* ── 🏗️ DRAWER CONTAINER (Sky Blue Sidebar) ──────────────── */
+.drawer.drawer-left {
+    background-color: var(--sidebar-bg) !important;
+    border-right: 1.5px solid var(--sidebar-border) !important;
+    box-shadow: 2px 0 16px rgba(14, 165, 233, 0.08) !important;
+}
+
+.drawercontent {
+    padding: 8px 10px !important;
+    background-color: var(--sidebar-bg) !important;
+}
+
+
+/* ── 📚 COURSE INDEX - General Reset ─────────────────────── */
+.courseindex {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13.5px;
+    color: var(--sidebar-text);
+    letter-spacing: 0.01em;
+}
+
+
+/* ── 📦 COURSE INDEX ITEM (Mỗi mục bài học) ──────────────── */
+.courseindex .courseindex-item {
+    padding: 10px 15px !important;
+    border-radius: var(--sidebar-radius) !important;
+    border: 1px solid transparent !important;
+    margin-bottom: 2px;
+    transition: var(--sidebar-transition) !important;
+    position: relative;
+}
+
+/* Hover Effect - Trắng mờ trên nền xanh nhạt */
+.courseindex .courseindex-item:hover {
+    background-color: var(--sidebar-hover-bg) !important;
+    border-color: rgba(125, 211, 252, 0.4) !important;
+    box-shadow: var(--sidebar-shadow-hover);
+    transform: translateX(2px);
+}
+
+.courseindex .courseindex-item:hover .courseindex-link,
+.courseindex .courseindex-item:hover .courseindex-chevron {
+    color: var(--sidebar-hover-text) !important;
+}
+
+.courseindex .courseindex-item:focus-within {
+    background-color: var(--sidebar-hover-bg) !important;
+    outline: 2px solid rgba(2, 132, 199, 0.3);
+    outline-offset: -2px;
+}
+
+
+/* ── ✅ ACTIVE / CURRENT PAGE ITEM (Mục đang chọn) ───────── */
+.courseindex .courseindex-item.pageitem {
+    background-color: var(--sidebar-active-bg) !important;
+    color: var(--sidebar-active-text) !important;
+    border-color: rgba(125, 211, 252, 0.5) !important;
+    border-left: 4px solid var(--sidebar-active-border) !important;
+    border-radius: 0 var(--sidebar-radius) var(--sidebar-radius) 0 !important;
+    box-shadow: var(--sidebar-shadow-active);
+    padding-left: 12px !important;
+    font-weight: 600;
+}
+
+.courseindex .courseindex-item.pageitem a,
+.courseindex .courseindex-item.pageitem .courseindex-link,
+.courseindex .courseindex-item.pageitem .courseindex-chevron,
+.courseindex .courseindex-item.pageitem .completioninfo {
+    color: var(--sidebar-active-text) !important;
+}
+
+.courseindex .courseindex-item.pageitem .icon {
+    color: var(--sidebar-primary) !important;
+}
+
+/* Hover trên item đang active */
+.courseindex .courseindex-item.pageitem:hover {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    border-left-color: var(--sidebar-primary-dark) !important;
+    transform: translateX(2px);
+    box-shadow: 0 3px 14px rgba(2, 132, 199, 0.18);
+}
+
+.courseindex .courseindex-item.pageitem:hover a,
+.courseindex .courseindex-item.pageitem:hover .courseindex-link,
+.courseindex .courseindex-item.pageitem:hover .courseindex-chevron {
+    color: #1E3A8A !important;
+}
+
+
+/* ── 🏷️ SECTION HEADERS (Phần 1, Phần 2...) ──────────────── */
+.courseindex .courseindex-section>.courseindex-item.courseindex-section-title {
+    margin-top: 16px !important;
+    margin-bottom: 4px !important;
+    padding: 12px 15px !important;
+    background: transparent !important;
+    border-bottom: 2px solid rgba(125, 211, 252, 0.5) !important;
+    border-radius: 0 !important;
+    position: relative;
+}
+
+.courseindex .courseindex-section:first-child>.courseindex-item.courseindex-section-title {
+    margin-top: 4px !important;
+}
+
+.courseindex .courseindex-section>.courseindex-item.courseindex-section-title a {
+    font-weight: 800 !important;
+    font-size: 1.1em !important;
+    color: var(--sidebar-section-text) !important;
+    text-transform: none;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+}
+
+.courseindex .courseindex-section>.courseindex-item.courseindex-section-title:hover {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+.courseindex .courseindex-section>.courseindex-item.courseindex-section-title:hover a {
+    color: var(--sidebar-primary-dark) !important;
+}
+
+/* "Current" section indicator */
+.courseindex .courseindex-section.current {
+    border-left: 3px solid var(--sidebar-primary) !important;
+    border-radius: 0 !important;
+    background-color: rgba(2, 132, 199, 0.05);
+}
+
+.courseindex .courseindex-section.current>.courseindex-item.courseindex-section-title a {
+    color: var(--sidebar-primary) !important;
+}
+
+/* Current badge styling */
+.courseindex .courseindex-section .current-badge {
+    background-color: var(--sidebar-primary) !important;
+    color: #FFFFFF !important;
+    font-size: 10px !important;
+    padding: 2px 8px !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin-left: 8px;
+}
+
+
+/* ── 🔗 LINKS & TEXT ──────────────────────────────────────── */
+.courseindex .courseindex-link {
+    color: var(--sidebar-text) !important;
+    text-decoration: none !important;
+    font-size: 13.5px;
+    line-height: 1.5;
+    transition: color 0.2s ease !important;
+    word-break: break-word;
+}
+
+.courseindex .courseindex-link:hover {
+    color: var(--sidebar-hover-text) !important;
+    text-decoration: none !important;
+}
+
+.courseindex .courseindex-chevron {
+    color: var(--sidebar-text-secondary) !important;
+    transition: color 0.2s ease, transform 0.3s ease !important;
+}
+
+
+/* ── 🎯 ICON ALIGNMENT (Căn chỉnh icon & text) ───────────── */
+.courseindex .courseindex-item .d-flex,
+.courseindex .courseindex-item [class*="d-flex"] {
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.courseindex .icon {
+    font-size: 12px !important;
+    width: 18px !important;
+    height: 18px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    color: var(--sidebar-text-secondary);
+    transition: color 0.2s ease;
+}
+
+.courseindex .icons-collapse-expand {
+    padding-right: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+/* Completion icons (ticks, etc.) */
+.courseindex .completioninfo {
+    min-width: 20px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+}
+
+.courseindex .completioninfo.completion_complete {
+    color: #43A047 !important;
+}
+
+.courseindex .completioninfo.completion_fail {
+    color: #E53935 !important;
+}
+
+
+/* ── 📜 MINIMALIST SCROLLBAR ─────────────────────────────── */
+/* Drawer scrollbar */
+.drawercontent::-webkit-scrollbar {
+    width: 5px;
+}
+
+.drawercontent::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.drawercontent::-webkit-scrollbar-thumb {
+    background-color: rgba(2, 132, 199, 0.15);
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-clip: padding-box;
+}
+
+.drawercontent::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(2, 132, 199, 0.3);
+}
+
+/* Auto-hide scrollbar (only show on hover) */
+.drawercontent {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(2, 132, 199, 0.12) transparent;
+}
+
+.drawercontent:hover {
+    scrollbar-color: rgba(2, 132, 199, 0.25) transparent;
+}
+
+/* Course Index inner scroll areas */
+.courseindex::-webkit-scrollbar {
+    width: 4px;
+}
+
+.courseindex::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.courseindex::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.courseindex::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+
+/* ── 🔽 COLLAPSIBLE SECTIONS (Mở/Đóng section) ──────────── */
+.courseindex .courseindex-section .courseindex-sectioncontent {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+/* Smooth collapse animation */
+.courseindex .courseindex-section .collapse,
+.courseindex .courseindex-section .collapsing {
+    transition: height 0.35s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Chevron rotation animation for open/close */
+.courseindex .courseindex-section-title .icons-collapse-expand .icon {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.courseindex .courseindex-section-title[aria-expanded="true"] .icons-collapse-expand .icon {
+    transform: rotate(0deg);
+}
+
+.courseindex .courseindex-section-title[aria-expanded="false"] .icons-collapse-expand .icon {
+    transform: rotate(-90deg);
+}
+
+
+/* ── 🎭 DIMMED / HIDDEN ITEMS ─────────────────────────────── */
+.courseindex .courseindex-item.dimmed {
+    opacity: 0.55;
+}
+
+.courseindex .courseindex-item.dimmed .courseindex-link,
+.courseindex .courseindex-item.dimmed .courseindex-chevron {
+    color: var(--sidebar-text-secondary) !important;
+}
+
+.courseindex .courseindex-item.dimmed:hover {
+    opacity: 0.8;
+}
+
+
+/* ── 🔝 DRAWER HEADER (Header thanh sidebar) ─────────────── */
+.drawerheader {
+    padding: 0 8px !important;
+    border-bottom: 1px solid var(--sidebar-border);
+    margin-bottom: 8px;
+    background: transparent;
+}
+
+.drawerheader .drawertoggle {
+    color: var(--sidebar-text-secondary);
+    transition: color 0.2s ease;
+    border-radius: 6px;
+    padding: 6px !important;
+}
+
+.drawerheader .drawertoggle:hover {
+    color: var(--sidebar-primary);
+    background-color: var(--sidebar-hover-bg);
+}
+
+
+/* ── 📱 RESPONSIVE ADJUSTMENTS ────────────────────────────── */
+@media (max-width: 991.98px) {
+    .drawer.drawer-left {
+        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.12) !important;
+    }
+
+    .courseindex .courseindex-item {
+        padding: 9px 12px !important;
+    }
+
+    .courseindex .courseindex-section>.courseindex-item.courseindex-section-title a {
+        font-size: 1.05em !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .courseindex .courseindex-item {
+        padding: 8px 10px !important;
+    }
+
+    .courseindex .courseindex-item .d-flex,
+    .courseindex .courseindex-item [class*="d-flex"] {
+        gap: 8px !important;
+    }
+}
+
+
+/* ── ✨ MICRO-ANIMATIONS & POLISH ─────────────────────────── */
+
+/* Subtle entrance animation for items when section expands */
+.courseindex .courseindex-sectioncontent .courseindex-item {
+    animation: slideInItem 0.25s ease-out backwards;
+}
+
+@keyframes slideInItem {
+    from {
+        opacity: 0;
+        transform: translateX(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Stagger animation delays for visible items (first 15 items) */
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(1) {
+    animation-delay: 0.02s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(2) {
+    animation-delay: 0.04s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(3) {
+    animation-delay: 0.06s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(4) {
+    animation-delay: 0.08s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(5) {
+    animation-delay: 0.10s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(6) {
+    animation-delay: 0.12s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(7) {
+    animation-delay: 0.14s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(8) {
+    animation-delay: 0.16s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(9) {
+    animation-delay: 0.18s;
+}
+
+.courseindex .courseindex-sectioncontent .courseindex-item:nth-child(10) {
+    animation-delay: 0.20s;
+}
+
+
+/* ============================================================
+   🌐 PAGE-LEVEL COLOR SYSTEM
+   Nền trang, Content Card, Header, Buttons
+   ============================================================ */
+
+/* ── 🖼️ PAGE BACKGROUND (Light Slate) ────────────────────── */
+
+body,
+body.path-mod,
+body.path-course {
+    background-color: var(--page-bg, #F1F5F9) !important;
+}
+
+/* Page container */
+#page.drawers {
+    background-color: transparent !important;
+}
+
+
+/* ── 📋 MAIN CONTENT CARD (White Card) ───────────────────── */
+
+/* Khối nội dung chính - White card nổi bật */
+#page.drawers .main-inner {
+    background-color: var(--content-card-bg, #FFFFFF) !important;
+    border-radius: var(--content-card-radius, 16px) !important;
+    box-shadow: var(--content-card-shadow, 0 10px 15px -3px rgba(0, 0, 0, 0.1)) !important;
+    padding: 2rem 1.5rem !important;
+    margin-top: 1.5rem !important;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+@media (min-width: 768px) {
+    #page.drawers .main-inner {
+        padding: 2.5rem 2rem !important;
+    }
+}
+
+
+/* ── 🔝 HEADER REFINEMENT (Transparent Header) ───────────── */
+
+/* Page header - loại bỏ nền trắng, đồng bộ với page background */
+#page-header {
+    background-color: transparent !important;
+}
+
+#page-header .card {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#page-header .card .card-body {
+    background-color: transparent !important;
+    padding-top: 0 !important;
+}
+
+/* Header maxwidth container */
+.header-maxwidth {
+    background-color: transparent !important;
+}
+
+
+/* ── 🔘 PRIMARY BUTTONS - Indigo Gradient ─────────────────── */
+
+/* Tất cả nút primary (Mark as done, Submit, etc.) */
+.btn-primary {
+    background: linear-gradient(135deg, #4F46E5, #6366F1) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    padding: 10px 24px !important;
+    letter-spacing: 0.02em;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, #4338CA, #4F46E5) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4) !important;
+    transform: translateY(-1px);
+    color: #FFFFFF !important;
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3) !important;
+}
+
+/* Secondary buttons - outline style matching */
+.btn-secondary,
+.btn-outline-secondary {
+    border-radius: 10px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Completion toggle (Mark as done) */
+.togglecompletion .btn {
+    background: linear-gradient(135deg, #4F46E5, #6366F1) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.togglecompletion .btn:hover {
+    background: linear-gradient(135deg, #4338CA, #4F46E5) !important;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4) !important;
+    transform: translateY(-1px);
+}
+
+
+/* ── 🧩 SIDEBAR DARK-MODE SPECIFIC OVERRIDES ─────────────── */
+
+/* Drawer header trong dark mode */
+.drawer.drawer-left .drawerheader {
+    border-bottom-color: var(--sidebar-border) !important;
+}
+
+/* Drawer toggle button trên dark bg */
+.drawer.drawer-left .drawertoggle {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.drawer.drawer-left .drawertoggle:hover {
+    color: rgba(255, 255, 255, 0.9) !important;
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Scrollbar trong dark sidebar */
+.drawer.drawer-left .drawercontent::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.drawer.drawer-left .drawercontent::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.drawer.drawer-left .drawercontent {
+    scrollbar-color: rgba(255, 255, 255, 0.1) transparent !important;
+}
+
+/* Section border trong dark mode */
+.courseindex .courseindex-section {
+    border-left-color: transparent !important;
+}
+
+.courseindex .courseindex-section.current {
+    border-left-color: var(--sidebar-primary) !important;
+    background-color: rgba(99, 102, 241, 0.04) !important;
+}
+
+/* Section header border-bottom trong dark mode */
+.courseindex .courseindex-section>.courseindex-item.courseindex-section-title {
+    border-bottom-color: var(--sidebar-border) !important;
+}
+
+/* Completion icons sáng hơn trên nền tối */
+.courseindex .completioninfo.completion_complete {
+    color: #34D399 !important;
+}
+
+.courseindex .completioninfo.completion_fail {
+    color: #F87171 !important;
+}
+
+
+/* ── 🔲 NAVIGATION TABS (Secondary Nav) ──────────────────── */
+
+/* Secondary navigation (tabs: Khóa học, Trang, Cài đặt...) */
+.secondary-navigation {
+    background-color: var(--content-card-bg, #FFFFFF) !important;
+    border-radius: var(--content-card-radius, 16px) var(--content-card-radius, 16px) 0 0 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+    margin-bottom: 0 !important;
+}
+
+.secondary-navigation .nav-tabs .nav-link.active {
+    color: var(--brand-indigo) !important;
+    border-bottom-color: var(--brand-indigo) !important;
+    font-weight: 600;
+}
+
+
+/* ── 📱 RESPONSIVE COLOR ADJUSTMENTS ─────────────────────── */
+
+@media (max-width: 991.98px) {
+    .drawer.drawer-left {
+        box-shadow: 6px 0 32px rgba(0, 0, 0, 0.35) !important;
+    }
+
+    #page.drawers .main-inner {
+        border-radius: 12px !important;
+        margin-left: 8px !important;
+        margin-right: 8px !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    #page.drawers .main-inner {
+        border-radius: 10px !important;
+        padding: 1.25rem 1rem !important;
+    }
+
+    .btn-primary,
+    .togglecompletion .btn {
+        border-radius: 8px !important;
+        padding: 8px 18px !important;
+    }
+}
+
+
+/* ============================================================
+   🧭 HIDE BREADCRUMBS & ADJUST PAGE TITLE
+   Ẩn đường dẫn điều hướng nhỏ trên trang bài học
+   và căn chỉnh lại tiêu đề cho đẹp mắt
+   ============================================================ */
+
+/* ── 🚫 ẨN BREADCRUMBS HOÀN TOÀN ─────────────────────────── */
+
+/* Breadcrumb container chính */
+.breadcrumb {
+    display: none !important;
+}
+
+/* Page navbar chứa breadcrumb (vùng chứa trên tiêu đề) */
+#page-navbar {
+    display: none !important;
+}
+
+/* Breadcrumb button (nút liên quan đến breadcrumb) */
+.breadcrumb-button {
+    display: none !important;
+}
+
+/* Page header navigation (đường dẫn phụ ở header) */
+#page-header .page-header-navigation,
+.page-header-headings .page-header-navigation {
+    display: none !important;
+}
+
+/* Breadcrumb trong context-header (phần header activity) */
+.page-context-header .page-header-navigation {
+    display: none !important;
+}
+
+/* Secondary navigation breadcrumb trail */
+.secondary-navigation .breadcrumb,
+.secondary-navigation .breadcrumb-item {
+    display: none !important;
+}
+
+/* Header bar area (vùng chứa breadcrumb phía trên nội dung) */
+#page-header .card {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#page-header .card .card-body {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+
+/* ── 🎯 LESSON HEADER REDESIGN ─────────────────────────────── */
+/* Redesign: Ẩn icon → Tiêu đề Extra Bold → Accent Divider → Fade-in */
+
+/* ── 🚫 ẨN HOÀN TOÀN ACTIVITY ICON ───────────────────────── */
+
+/* Icon bài học mặc định (thường là img hoặc svg) */
+.activityiconcontainer,
+.activity-icon,
+.activityicon,
+.page-context-header .page-header-image,
+.page-context-header .activityiconcontainer {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Icon img bên trong activity header */
+.activity-header img.activityicon,
+.activity-header .activityiconcontainer,
+.page-header-headings img.icon,
+#page-header .activityiconcontainer {
+    display: none !important;
+}
+
+/* Loại bỏ flex space mà icon để lại */
+.page-context-header {
+    gap: 0 !important;
+}
+
+.page-context-header .page-header-headings {
+    flex: 1 !important;
+    padding-left: 0 !important;
+}
+
+
+/* ── ✨ FADE-IN ANIMATION KEYFRAMES ───────────────────────── */
+
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes accentGrow {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+
+    to {
+        width: 60px;
+        opacity: 1;
+    }
+}
+
+
+/* ── 🏗️ PAGE HEADER CONTAINER ─────────────────────────────── */
+
+/* Page header tổng thể */
+#page-header {
+    padding-top: 16px !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 0 !important;
+}
+
+/* Activity header (vùng chứa tiêu đề) */
+.activity-header {
+    padding-top: 20px !important;
+    padding-bottom: 8px !important;
+    margin-bottom: 40px !important;
+    animation: fadeInSlideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: 0.1s;
+}
+
+
+/* ── 📝 TIÊU ĐỀ BÀI HỌC - REDESIGNED ────────────────────── */
+
+/* Tiêu đề chính - Extra Bold, Sans-serif hiện đại */
+#page-header h1,
+.page-header-headings h1,
+.page-context-header h2,
+.activity-header h2 {
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 2rem !important;
+    color: #1a1a1a !important;
+    line-height: 1.25 !important;
+    letter-spacing: -1px !important;
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+    text-align: left !important;
+    position: relative;
+    padding-bottom: 0;
+
+    /* Fade-in animation */
+    animation: fadeInSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: 0.15s;
+}
+
+/* Đường Accent Divider dưới tiêu đề */
+.activity-header h2::after,
+.page-header-headings h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #007bff;
+    border-radius: 4px;
+    margin-top: 14px;
+    margin-bottom: 0;
+
+    /* Accent grow animation */
+    animation: accentGrow 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: 0.4s;
+}
+
+
+/* ── 📄 ACTIVITY DESCRIPTION & CONTENT ────────────────────── */
+
+/* Mô tả bài học */
+.activity-header .no-overflow {
+    margin-top: 16px;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    animation: fadeInSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: 0.3s;
+}
+
+/* ============================================================
+   🌊 LIGHT BLUE PAGE BACKGROUND + CARD SYSTEM
+   ============================================================ */
+
+/* ── PAGE BACKGROUND - Soft Light Blue ────────────────────── */
+body,
+#page,
+#page-wrapper {
+    background-color: var(--page-bg) !important;
+}
+
+/* Page content area */
+#page-content {
+    padding-top: 0 !important;
+}
+
+div[role="main"] {
+    padding-top: 0 !important;
+}
+
+/* Main inner area */
+.main-inner {
+    padding-top: 1rem !important;
+}
+
+/* ── CONTENT CARDS - White on Blue ────────────────────────── */
+#region-main {
+    background-color: var(--content-card-bg) !important;
+    border-radius: var(--content-card-radius) !important;
+    box-shadow: var(--content-card-shadow) !important;
+    border: 1px solid var(--content-border) !important;
+    padding: 24px 28px !important;
+    margin-bottom: 24px;
+}
+
+/* Course content section */
+.course-content {
+    background-color: var(--content-card-bg) !important;
+    border-radius: var(--content-card-radius) !important;
+    box-shadow: var(--content-card-shadow) !important;
+    border: 1px solid var(--content-border) !important;
+}
+
+/* Secondary content cards */
+.card {
+    border-radius: 12px !important;
+    border-color: var(--content-border) !important;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.04) !important;
+}
+
+/* ── TEXT READABILITY ON BLUE BG ──────────────────────────── */
+#region-main,
+.main-inner,
+div[role="main"] {
+    color: #1e293b;
+    font-weight: 450;
+    line-height: 1.65;
+}
+
+#region-main h1,
+#region-main h2,
+#region-main h3,
+#region-main h4,
+#region-main h5 {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+#region-main p,
+#region-main li,
+#region-main td {
+    font-weight: 450;
+}
+
+/* ── BORDERS - Blue tinted ────────────────────────────────── */
+#region-main hr {
+    border-color: var(--content-border) !important;
+}
+
+#region-main .border,
+#region-main .border-bottom,
+#region-main .border-top {
+    border-color: var(--content-border) !important;
+}
+
+.generalbox,
+.activity-description {
+    border-color: var(--content-border) !important;
+    border-radius: 12px;
+}
+
+/* Table borders */
+#region-main table,
+#region-main table td,
+#region-main table th {
+    border-color: var(--content-border) !important;
+}
+
+/* ── SIDEBAR-TO-CONTENT TRANSITION ────────────────────────── */
+/* Smooth gradient overlay between sky blue sidebar and light blue content */
+.drawer.drawer-left::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -12px;
+    width: 12px;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(125, 211, 252, 0.15), transparent);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ============================================================
+   🧭 TOP NAVBAR - Professional Blue
+   ============================================================ */
+
+/* ── MAIN NAVBAR ──────────────────────────────────────────── */
+.navbar,
+nav.navbar,
+.navbar.fixed-top {
+    background-color: #0369A1 !important;
+    border-bottom: none !important;
+    box-shadow: 0 2px 8px rgba(3, 105, 161, 0.25) !important;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ── TEXT & LINKS - All White ─────────────────────────────── */
+.navbar .navbar-brand,
+.navbar .navbar-brand *,
+.navbar a,
+.navbar .nav-link,
+.navbar .navbar-nav .nav-link {
+    color: #FFFFFF !important;
+    transition: all 0.25s ease;
+}
+
+/* Site name / Logo */
+.navbar .navbar-brand {
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+    letter-spacing: 0.02em;
+}
+
+/* ── LOGO ICON (Graduation Cap / Brand Icon) ──────────────── */
+/* Font Awesome icon (graduation cap, etc.) */
+.navbar .navbar-brand .fa,
+.navbar .navbar-brand .fa-graduation-cap,
+.navbar .navbar-brand i,
+.navbar .navbar-brand .icon {
+    color: #FFD700 !important;
+    font-size: 1.3em;
+    margin-right: 6px;
+    text-shadow: 0 1px 4px rgba(255, 215, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.navbar .navbar-brand:hover .fa,
+.navbar .navbar-brand:hover .fa-graduation-cap,
+.navbar .navbar-brand:hover i,
+.navbar .navbar-brand:hover .icon {
+    color: #FDE68A !important;
+    text-shadow: 0 2px 8px rgba(255, 215, 0, 0.5);
+    transform: scale(1.1);
+}
+
+/* Image-based logo (if using img tag) */
+.navbar .navbar-brand img,
+.navbar .navbar-brand .logo,
+.navbar .logo img {
+    filter: brightness(0) invert(1) !important;
+    max-height: 32px;
+    transition: all 0.3s ease;
+}
+
+.navbar .navbar-brand:hover img,
+.navbar .navbar-brand:hover .logo {
+    filter: brightness(0) invert(1) drop-shadow(0 1px 4px rgba(255, 255, 255, 0.4)) !important;
+}
+
+/* ── HOVER EFFECTS ────────────────────────────────────────── */
+.navbar .nav-link:hover,
+.navbar .navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px !important;
+    color: #FFFFFF !important;
+}
+
+.navbar .nav-link:focus,
+.navbar .navbar-nav .nav-link:focus {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-radius: 8px !important;
+    outline: none !important;
+}
+
+/* Active nav item */
+.navbar .nav-link.active,
+.navbar .navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.18) !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+}
+
+/* ── ICONS ────────────────────────────────────────────────── */
+.navbar .icon,
+.navbar .fa,
+.navbar i,
+.navbar .btn .icon,
+.navbar .popover-region-toggle .icon {
+    color: #FFFFFF !important;
+}
+
+.navbar .btn:hover .icon,
+.navbar .popover-region-toggle:hover .icon {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ── BUTTONS ON NAVBAR ────────────────────────────────────── */
+.navbar .btn,
+.navbar .btn-outline-secondary,
+.navbar .btn-icon {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+    transition: all 0.25s ease;
+}
+
+.navbar .btn:hover,
+.navbar .btn-outline-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    border-radius: 8px;
+}
+
+/* ── USER MENU (Profile area) ─────────────────────────────── */
+.navbar .usermenu,
+.navbar .usermenu .dropdown-toggle,
+.navbar .usermenu a {
+    color: #FFFFFF !important;
+}
+
+.navbar .usermenu .dropdown-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px;
+}
+
+/* User avatar ring */
+.navbar .usermenu .userpicture {
+    border: 2px solid rgba(255, 255, 255, 0.4) !important;
+    border-radius: 50%;
+    transition: border-color 0.3s ease;
+}
+
+.navbar .usermenu:hover .userpicture {
+    border-color: #FFFFFF !important;
+}
+
+/* ── SEARCH BOX ───────────────────────────────────────────── */
+.navbar .simplesearchform input,
+.navbar .search-input-area input {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease;
+}
+
+.navbar .simplesearchform input::placeholder,
+.navbar .search-input-area input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.navbar .simplesearchform input:focus,
+.navbar .search-input-area input:focus {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ── DROPDOWN MENUS ───────────────────────────────────────── */
+.navbar .dropdown-menu {
+    background-color: #FFFFFF !important;
+    border: 1px solid rgba(59, 130, 246, 0.1) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+    margin-top: 8px !important;
+    overflow: hidden;
+}
+
+.navbar .dropdown-menu .dropdown-item {
+    color: #1E293B !important;
+    padding: 10px 16px;
+    transition: all 0.2s ease;
+    font-size: 14px;
+}
+
+.navbar .dropdown-menu .dropdown-item:hover {
+    background-color: #EFF6FF !important;
+    color: #0369A1 !important;
+}
+
+.navbar .dropdown-menu .dropdown-item.active,
+.navbar .dropdown-menu .dropdown-item:active {
+    background-color: #DBEAFE !important;
+    color: #1E40AF !important;
+}
+
+.navbar .dropdown-menu .dropdown-divider {
+    border-color: rgba(59, 130, 246, 0.1) !important;
+}
+
+/* ── NOTIFICATION BADGES ──────────────────────────────────── */
+.navbar .badge,
+.navbar .count-container {
+    background-color: #EF4444 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #0369A1;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* ── DRAWER TOGGLE BUTTONS ────────────────────────────────── */
+.navbar .drawertoggle,
+.navbar [data-toggler="drawers"] {
+    color: #FFFFFF !important;
+}
+
+.navbar .drawertoggle:hover,
+.navbar [data-toggler="drawers"]:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px;
+}
+
+
+/* ── HEADER AREA (Page header below navbar) ───────────────── */
+#page-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--content-border);
+    margin-bottom: 16px;
+}
+
+/* ── SECONDARY NAVIGATION ─────────────────────────────────── */
+.secondary-navigation {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--content-border) !important;
+    box-shadow: 0 1px 4px rgba(3, 105, 161, 0.06);
+}
+
+.secondary-navigation .nav-link {
+    color: #334155 !important;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.secondary-navigation .nav-link:hover {
+    color: #0369A1 !important;
+    background-color: rgba(3, 105, 161, 0.06) !important;
+}
+
+.secondary-navigation .nav-link.active {
+    color: #0369A1 !important;
+    font-weight: 600;
+    border-bottom: 2px solid #0369A1;
+}
+
+/* ── BUTTONS ON BLUE BG ───────────────────────────────────── */
+.btn-primary {
+    background: linear-gradient(135deg, var(--brand-indigo), var(--brand-indigo-dark)) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.25) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35) !important;
+    transform: translateY(-1px);
+}
+
+/* ── COMPLETION & NAVIGATION ──────────────────────────────── */
+.completion-region {
+    margin-top: 12px !important;
+    animation: fadeInSlideUp 0.4s ease both;
+    animation-delay: 0.35s;
+}
+
+.activity-navigation {
+    margin-top: 12px !important;
+    border-top: 1px solid var(--content-border) !important;
+    padding-top: 12px;
+}
+
+
+/* ── 🎬 VIDEO/CONTENT AREA SPACING ────────────────────────── */
+
+/* Khoảng cách giữa header và nội dung video */
+.activity-header+div,
+.activity-header~.no-overflow,
+.activity-header~[role="main"] {
+    animation: fadeInSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: 0.25s;
+}
+
+
+/* ── 📱 RESPONSIVE - LESSON HEADER ────────────────────────── */
+
+@media (max-width: 991.98px) {
+
+    #page-header h1,
+    .page-header-headings h1,
+    .page-context-header h2,
+    .activity-header h2 {
+        font-size: 1.7rem !important;
+        letter-spacing: -0.5px !important;
+    }
+
+    .activity-header {
+        margin-bottom: 30px !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    #page-header h1,
+    .page-header-headings h1,
+    .page-context-header h2,
+    .activity-header h2 {
+        font-size: 1.45rem !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.3px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .activity-header h2::after,
+    .page-header-headings h1::after {
+        width: 45px;
+        height: 3px;
+        margin-top: 10px;
+    }
+
+    .activity-header {
+        padding-top: 14px !important;
+        margin-bottom: 24px !important;
+    }
+}

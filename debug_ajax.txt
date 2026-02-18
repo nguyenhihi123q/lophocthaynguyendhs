@@ -1,0 +1,354 @@
+[2026-02-15 12:19:43] User 2: Found 1 attempts.
+[2026-02-15 12:19:43] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:19:43] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:19:43] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:19:45] Python Response Code: 0
+[2026-02-15 12:19:45] Python Response Body: ...
+[2026-02-15 12:20:58] User 2: Found 1 attempts.
+[2026-02-15 12:20:58] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:20:58] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:20:58] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:20:58] Python Response Code: 200
+[2026-02-15 12:20:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:21:09] User 2: Found 1 attempts.
+[2026-02-15 12:21:09] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:21:09] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:21:09] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:21:09] Python Response Code: 200
+[2026-02-15 12:21:09] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:21:32] User 2: Found 1 attempts.
+[2026-02-15 12:21:32] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:21:32] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:21:32] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:21:32] Python Response Code: 200
+[2026-02-15 12:21:32] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:21:40] User 2: Found 1 attempts.
+[2026-02-15 12:21:40] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:21:40] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:21:40] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:21:40] Python Response Code: 200
+[2026-02-15 12:21:40] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:27:21] User 2: Found 1 attempts.
+[2026-02-15 12:27:21] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:27:22] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:27:22] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:27:22] Python Response Code: 200
+[2026-02-15 12:27:22] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:32:55] User 2: Found 1 attempts.
+[2026-02-15 12:32:55] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:32:55] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:32:55] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:32:56] Python Response Code: 200
+[2026-02-15 12:32:56] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:33:19] User 2: Found 1 attempts.
+[2026-02-15 12:33:19] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:33:19] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:33:19] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:33:19] Python Response Code: 200
+[2026-02-15 12:33:19] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 12:34:38] User 2: Found 1 attempts.
+[2026-02-15 12:34:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 12:34:38] Sending to Python: 25 incorrect tags.
+[2026-02-15 12:34:38] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 12:34:38] Python Response Code: 200
+[2026-02-15 12:34:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":["pointers","libraries","structs","for_loop","nullptr","operators","indexing","file_io","control_flow","ternary","do_while","c_strings","access","dereference","arithmetic","loops","reference","functions","comparison","arrays","user_defined_types","switch_case","strings","scope","files"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 15:53:40] User 2: Found 1 attempts.
+[2026-02-15 15:53:40] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 15:53:40] Sending to Python: 25 incorrect tags.
+[2026-02-15 15:53:40] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 15:53:42] Python Response Code: 0
+[2026-02-15 15:53:42] Python Response Body: ...
+[2026-02-15 15:54:08] User 2: Found 1 attempts.
+[2026-02-15 15:54:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 15:54:08] Sending to Python: 25 incorrect tags.
+[2026-02-15 15:54:08] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 15:54:10] Python Response Code: 0
+[2026-02-15 15:54:10] Python Response Body: ...
+[2026-02-15 15:54:18] User 2: Found 1 attempts.
+[2026-02-15 15:54:18] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 15:54:18] Sending to Python: 25 incorrect tags.
+[2026-02-15 15:54:18] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 15:54:18] Python Response Code: 200
+[2026-02-15 15:54:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:11:48] User 2: Found 1 attempts.
+[2026-02-15 16:11:48] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:11:49] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:11:49] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:11:49] Python Response Code: 200
+[2026-02-15 16:11:49] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:11:55] User 2: Found 1 attempts.
+[2026-02-15 16:11:55] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:11:55] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:11:55] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:11:55] Python Response Code: 200
+[2026-02-15 16:11:55] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:12:08] User 2: Found 1 attempts.
+[2026-02-15 16:12:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:12:08] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:12:08] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:12:09] Python Response Code: 200
+[2026-02-15 16:12:09] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:12:14] User 2: Found 1 attempts.
+[2026-02-15 16:12:14] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:12:14] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:12:14] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:12:14] Python Response Code: 200
+[2026-02-15 16:12:14] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:12:22] User 2: Found 1 attempts.
+[2026-02-15 16:12:22] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:12:22] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:12:22] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:12:22] Python Response Code: 200
+[2026-02-15 16:12:22] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:12:36] User 2: Found 1 attempts.
+[2026-02-15 16:12:36] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:12:36] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:12:36] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:12:37] Python Response Code: 200
+[2026-02-15 16:12:37] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:14:31] User 2: Found 1 attempts.
+[2026-02-15 16:14:31] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:14:31] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:14:31] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:14:32] Python Response Code: 200
+[2026-02-15 16:14:32] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:16:22] User 2: Found 1 attempts.
+[2026-02-15 16:16:22] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:16:22] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:16:22] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:16:22] Python Response Code: 200
+[2026-02-15 16:16:22] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:16:46] User 2: Found 1 attempts.
+[2026-02-15 16:16:46] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:16:46] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:16:46] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:16:46] Python Response Code: 200
+[2026-02-15 16:16:46] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:22:53] User 2: Found 1 attempts.
+[2026-02-15 16:22:53] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:22:53] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:22:53] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:22:53] Python Response Code: 200
+[2026-02-15 16:22:53] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa ...
+[2026-02-15 16:23:17] User 2: Found 1 attempts.
+[2026-02-15 16:23:17] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:23:17] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:23:17] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:23:18] Python Response Code: 200
+[2026-02-15 16:23:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:23:20] User 2: Found 1 attempts.
+[2026-02-15 16:23:20] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:23:20] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:23:20] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:23:21] Python Response Code: 200
+[2026-02-15 16:23:21] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:27:36] User 2: Found 1 attempts.
+[2026-02-15 16:27:36] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:27:36] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:27:36] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:27:36] Python Response Code: 200
+[2026-02-15 16:27:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:27:49] User 2: Found 1 attempts.
+[2026-02-15 16:27:49] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:27:49] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:27:49] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:27:49] Python Response Code: 200
+[2026-02-15 16:27:49] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:27:58] User 2: Found 1 attempts.
+[2026-02-15 16:27:58] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:27:58] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:27:58] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:27:58] Python Response Code: 200
+[2026-02-15 16:27:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:28:01] User 2: Found 1 attempts.
+[2026-02-15 16:28:01] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:28:01] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:28:01] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:28:01] Python Response Code: 200
+[2026-02-15 16:28:01] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:32:20] User 2: Found 1 attempts.
+[2026-02-15 16:32:20] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:32:20] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:32:20] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:32:20] Python Response Code: 200
+[2026-02-15 16:32:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:32:59] User 2: Found 1 attempts.
+[2026-02-15 16:32:59] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:32:59] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:32:59] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:32:59] Python Response Code: 200
+[2026-02-15 16:32:59] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:33:08] User 2: Found 1 attempts.
+[2026-02-15 16:33:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:33:08] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:33:08] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:33:09] Python Response Code: 200
+[2026-02-15 16:33:09] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:33:15] User 2: Found 1 attempts.
+[2026-02-15 16:33:15] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:33:15] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:33:15] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:33:15] Python Response Code: 200
+[2026-02-15 16:33:15] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:33:21] User 2: Found 1 attempts.
+[2026-02-15 16:33:21] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:33:21] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:33:21] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:33:21] Python Response Code: 200
+[2026-02-15 16:33:21] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:33:31] User 2: Found 1 attempts.
+[2026-02-15 16:33:31] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:33:31] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:33:31] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:33:31] Python Response Code: 200
+[2026-02-15 16:33:31] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:35:19] User 2: Found 1 attempts.
+[2026-02-15 16:35:19] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:35:19] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:35:19] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:35:20] Python Response Code: 200
+[2026-02-15 16:35:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:35:40] User 2: Found 1 attempts.
+[2026-02-15 16:35:40] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:35:40] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:35:40] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:35:40] Python Response Code: 200
+[2026-02-15 16:35:40] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:37:34] User 2: Found 1 attempts.
+[2026-02-15 16:37:34] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:37:34] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:37:34] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:37:34] Python Response Code: 200
+[2026-02-15 16:37:34] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:42:08] User 2: Found 1 attempts.
+[2026-02-15 16:42:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:42:08] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:42:08] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:42:08] Python Response Code: 200
+[2026-02-15 16:42:08] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","strings","files","dereference","control_flow","access","switch_case","ternary","functions","for_loop","comparison","do_while","reference","scope","arithmetic","pointers","c_strings","file_io","operators","loops","user_defined_types","indexing","nullptr","arrays","structs"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:49:24] User 2: Found 1 attempts.
+[2026-02-15 16:49:24] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:49:24] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:49:24] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:49:26] Python Response Code: 0
+[2026-02-15 16:49:26] Python Response Body: ...
+[2026-02-15 16:50:21] User 2: Found 1 attempts.
+[2026-02-15 16:50:21] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:50:21] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:50:21] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:50:22] Python Response Code: 200
+[2026-02-15 16:50:22] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:55:37] User 2: Found 1 attempts.
+[2026-02-15 16:55:37] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:55:37] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:55:37] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:55:37] Python Response Code: 200
+[2026-02-15 16:55:37] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:56:18] User 2: Found 1 attempts.
+[2026-02-15 16:56:18] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:56:18] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:56:18] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:56:18] Python Response Code: 200
+[2026-02-15 16:56:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 16:59:29] User 2: Found 1 attempts.
+[2026-02-15 16:59:29] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 16:59:29] Sending to Python: 25 incorrect tags.
+[2026-02-15 16:59:29] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 16:59:29] Python Response Code: 200
+[2026-02-15 16:59:29] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:00:01] User 2: Found 1 attempts.
+[2026-02-15 17:00:01] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:00:01] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:00:01] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:00:01] Python Response Code: 200
+[2026-02-15 17:00:01] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:07:50] User 2: Found 1 attempts.
+[2026-02-15 17:07:50] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:07:50] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:07:50] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:07:50] Python Response Code: 200
+[2026-02-15 17:07:50] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:08:57] User 119: Found 3 attempts.
+[2026-02-15 17:08:57] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:08:57] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:08:57] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:08:58] Python Response Code: 200
+[2026-02-15 17:08:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:09:06] User 119: Found 3 attempts.
+[2026-02-15 17:09:06] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:09:06] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:09:06] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:09:06] Python Response Code: 200
+[2026-02-15 17:09:06] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:11:31] User 119: Found 3 attempts.
+[2026-02-15 17:11:31] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:11:31] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:11:31] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:11:31] Python Response Code: 200
+[2026-02-15 17:11:31] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:11:38] User 119: Found 3 attempts.
+[2026-02-15 17:11:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:11:38] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:11:38] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:11:38] Python Response Code: 200
+[2026-02-15 17:11:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:11:41] User 119: Found 3 attempts.
+[2026-02-15 17:11:41] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:11:41] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:11:41] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:11:41] Python Response Code: 200
+[2026-02-15 17:11:41] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:11:43] User 119: Found 3 attempts.
+[2026-02-15 17:11:43] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:11:43] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:11:43] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:11:43] Python Response Code: 200
+[2026-02-15 17:11:43] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:13:38] User 2: Found 1 attempts.
+[2026-02-15 17:13:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:13:39] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:13:39] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:13:39] Python Response Code: 200
+[2026-02-15 17:13:39] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:13:59] User 119: Found 3 attempts.
+[2026-02-15 17:13:59] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:13:59] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:13:59] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:13:59] Python Response Code: 200
+[2026-02-15 17:13:59] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","writing","operators","strings","reference","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-15 17:15:55] User 2: Found 1 attempts.
+[2026-02-15 17:15:55] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:15:55] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:15:55] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:15:56] Python Response Code: 200
+[2026-02-15 17:15:56] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","do_while","for_loop","scope","structs","functions","loops","pointers","arrays","nullptr","comparison","ternary","arithmetic","control_flow","switch_case","c_strings","dereference","user_defined_types","file_io","indexing","operators","strings","reference","files","access"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:28:29] User 2: Found 1 attempts.
+[2026-02-15 17:28:29] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:28:29] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:28:29] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:28:31] Python Response Code: 0
+[2026-02-15 17:28:31] Python Response Body: ...
+[2026-02-15 17:28:53] User 2: Found 1 attempts.
+[2026-02-15 17:28:53] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:28:53] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:28:53] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:28:53] Python Response Code: 200
+[2026-02-15 17:28:53] Python Response Body: {"success":true,"student_profile":{"weak_tags":["operators","arrays","structs","comparison","reference","loops","nullptr","access","scope","pointers","strings","files","functions","switch_case","do_while","dereference","libraries","for_loop","arithmetic","control_flow","user_defined_types","file_io","c_strings","ternary","indexing"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:29:22] User 2: Found 1 attempts.
+[2026-02-15 17:29:22] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:29:22] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:29:22] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:29:22] Python Response Code: 200
+[2026-02-15 17:29:22] Python Response Body: {"success":true,"student_profile":{"weak_tags":["operators","arrays","structs","comparison","reference","loops","nullptr","access","scope","pointers","strings","files","functions","switch_case","do_while","dereference","libraries","for_loop","arithmetic","control_flow","user_defined_types","file_io","c_strings","ternary","indexing"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:29:38] User 2: Found 1 attempts.
+[2026-02-15 17:29:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:29:38] Sending to Python: 25 incorrect tags.
+[2026-02-15 17:29:38] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-15 17:29:38] Python Response Code: 200
+[2026-02-15 17:29:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":["operators","arrays","structs","comparison","reference","loops","nullptr","access","scope","pointers","strings","files","functions","switch_case","do_while","dereference","libraries","for_loop","arithmetic","control_flow","user_defined_types","file_io","c_strings","ternary","indexing"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chươ...
+[2026-02-15 17:32:19] User 119: Found 3 attempts.
+[2026-02-15 17:32:19] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-15 17:32:19] Sending to Python: 24 incorrect tags.
+[2026-02-15 17:32:19] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
+[2026-02-15 17:32:19] Python Response Code: 200
+[2026-02-15 17:32:19] Python Response Body: {"success":true,"student_profile":{"weak_tags":["operators","arrays","structs","comparison","writing","reference","loops","nullptr","access","scope","pointers","strings","functions","switch_case","do_while","dereference","libraries","for_loop","control_flow","user_defined_types","file_io","c_strings","ternary","indexing"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
