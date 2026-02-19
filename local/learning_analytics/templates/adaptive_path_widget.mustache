@@ -554,6 +554,184 @@
     background: #DCFCE7;
 }
 
+/* ── LEARNING PAIR CARD ──────────────────────────────────── */
+.learning-pair {
+    margin: 0 8px 14px 8px;
+    background: #FFFFFF;
+    border: 1px solid #EDF2F7;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.learning-pair:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+    border-color: #C7D2FE;
+}
+
+.learning-pair.rescue-pair {
+    border-left: 3px solid #F59E0B;
+    background: linear-gradient(135deg, #FFFBEB, #FFF);
+}
+
+.learning-pair.in-progress-pair {
+    border-left: 3px solid #3B82F6;
+}
+
+.pair-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px 6px 14px;
+    gap: 8px;
+}
+
+.pair-rank {
+    min-width: 26px;
+    height: 26px;
+    background: linear-gradient(135deg, #EEF2FF, #E0E7FF);
+    color: #4F46E5;
+    border-radius: 8px;
+    text-align: center;
+    line-height: 26px;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.pair-score-badge {
+    font-size: 11px;
+    font-weight: 700;
+    color: #4F46E5;
+    background: #EEF2FF;
+    border-radius: 6px;
+    padding: 2px 8px;
+}
+
+.pair-status-badge {
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 2px 8px;
+}
+
+.pair-status-badge.status-pending {
+    color: #92400E;
+    background: #FEF3C7;
+}
+
+.pair-status-badge.status-in_progress {
+    color: #1E40AF;
+    background: #DBEAFE;
+}
+
+.pair-items {
+    padding: 4px 14px 10px 14px;
+}
+
+.pair-item-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    border-radius: 10px;
+    text-decoration: none !important;
+    color: #1A202C;
+    transition: all 0.2s ease;
+    background: #F8FAFC;
+    border: 1px solid transparent;
+}
+
+.pair-item-link:hover {
+    background: #EEF2FF;
+    color: #4338CA;
+    border-color: #C7D2FE;
+    text-decoration: none !important;
+}
+
+.pair-item-link.item-completed {
+    background: #F0FDF4;
+    border-color: #BBF7D0;
+}
+
+.pair-item-link.item-completed .pair-item-title {
+    color: #166534;
+    text-decoration: line-through;
+}
+
+.pair-item-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.pair-item-icon.theory-icon {
+    background: #DBEAFE;
+    color: #2563EB;
+}
+
+.pair-item-icon.practice-icon {
+    background: #FEF3C7;
+    color: #D97706;
+}
+
+.pair-item-title {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+    word-wrap: break-word;
+    flex: 1;
+    min-width: 0;
+}
+
+.pair-item-status {
+    font-size: 11px;
+    flex-shrink: 0;
+}
+
+.pair-connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 0 38px;
+    margin: 2px 0;
+    color: #94A3B8;
+    font-size: 10px;
+}
+
+.pair-connector i {
+    margin-right: 4px;
+}
+
+.pair-reason {
+    padding: 0 14px 8px 14px;
+    font-size: 11px;
+    color: #718096;
+}
+
+.pair-reason i {
+    color: #A0AEC0;
+    margin-right: 3px;
+}
+
+/* Hidden pairs */
+.learning-pair.hidden-item {
+    display: none !important;
+}
+
+.learning-pair.hidden-item.revealed {
+    display: block !important;
+    animation: cardSlideIn 0.3s ease-out backwards;
+}
+
 /* ── SKILLS SECTION ───────────────────────────────────────── */
 .skill-list-container .d-flex {
     padding: 6px 0;
@@ -789,12 +967,22 @@ require(['jquery', 'core/config'], function($, config) {
         });
     }
 
+    // ★ TITLE CLEANING: strip redundant prefixes
+    function cleanTitle(title) {
+        if (!title) return '(Chưa có tên)';
+        var cleaned = title.replace(/^bài\s+test\s+bài\s*/i, '');
+        cleaned = cleaned.replace(/^Bài\s+\d+\s*:\s*/i, '');
+        return cleaned.trim() || title;
+    }
+
     function renderPath(data) {
         // Render Skills (Keep existing logic)
         var skillsHtml = '<div class="w-100 skill-list-container">';
         var weakTags = [];
         if (data.student_profile && data.student_profile.weak_tags) weakTags = data.student_profile.weak_tags;
         else if (Array.isArray(data.student_profile)) weakTags = data.student_profile;
+        // ★ FIX: lowercase weakTags for consistent matching
+        weakTags = weakTags.map(function(t) { return t.toLowerCase(); });
 
         var CORE_COMPETENCIES = [
             { name: 'Nhập môn & Cú pháp', tags: ['syntax', 'output', 'comments', 'history', 'intro', 'cpp_basic'] },
@@ -836,6 +1024,108 @@ require(['jquery', 'core/config'], function($, config) {
         
         var VISIBLE_LIMIT = 3; // Số items hiển thị mặc định
 
+        // ==== PAIR HTML GENERATOR (for system_path) ====
+        function generatePairListHtml(pairs, sectionId) {
+            var listHtml = '';
+
+            // ★ GUARD: If data is flat (old v2.0 format), convert to pseudo-pairs
+            if (pairs.length > 0 && !pairs[0].hasOwnProperty('pair_score') && pairs[0].hasOwnProperty('match_score')) {
+                // Old format: flat items → wrap each as a pseudo-pair
+                var converted = [];
+                pairs.forEach(function(item, i) {
+                    converted.push({
+                        pair_id: i + 1,
+                        pair_score: item.match_score || 0,
+                        pair_reason: item.reason || '',
+                        is_rescue: item.is_rescue || false,
+                        status: 'pending',
+                        theory: null,
+                        practice: { title: item.title, url: item.url, is_completed: item.is_completed, type: item.type }
+                    });
+                });
+                pairs = converted;
+            }
+
+            $.each(pairs, function(idx, pair) {
+                var pairScore = Math.round(pair.pair_score || 0);
+                var isHidden = idx >= VISIBLE_LIMIT;
+                var hiddenClass = isHidden ? ' hidden-item' : '';
+                var rescueClass = pair.is_rescue ? ' rescue-pair' : '';
+                var progressClass = pair.status === 'in_progress' ? ' in-progress-pair' : '';
+
+                listHtml += '<div class="learning-pair' + rescueClass + progressClass + hiddenClass + '" data-section="' + sectionId + '">';
+
+                // -- Pair Header --
+                listHtml += '<div class="pair-header">';
+                listHtml +=     '<div class="pair-rank">' + (idx + 1) + '</div>';
+                listHtml +=     '<span class="pair-score-badge">' + pairScore + '% phù hợp</span>';
+                if (pair.status === 'in_progress') {
+                    listHtml += '<span class="pair-status-badge status-in_progress">Đang học</span>';
+                } else if (pair.is_rescue) {
+                    listHtml += '<span class="pair-status-badge status-pending">Cần ôn tập</span>';
+                }
+                listHtml += '</div>';
+
+                // -- Pair Items --
+                listHtml += '<div class="pair-items">';
+
+                // Theory item
+                if (pair.theory && pair.theory.title) {
+                    var tDone = pair.theory.is_completed ? ' item-completed' : '';
+                    var tUrl = pair.theory.url || '#';
+                    var tCheck = pair.theory.is_completed
+                        ? '<span class="pair-item-status text-success"><i class="fa fa-check-circle"></i></span>'
+                        : '<span class="pair-item-status text-primary" style="font-size:10px;">Xem ngay</span>';
+                    listHtml += '<a href="' + tUrl + '" class="pair-item-link' + tDone + '">';
+                    listHtml +=     '<div class="pair-item-icon theory-icon"><i class="fa fa-book"></i></div>';
+                    listHtml +=     '<span class="pair-item-title">' + cleanTitle(pair.theory.title) + '</span>';
+                    listHtml +=     tCheck;
+                    listHtml += '</a>';
+                }
+
+                // Connector
+                if (pair.theory && pair.practice) {
+                    listHtml += '<div class="pair-connector"><i class="fa fa-arrow-down"></i> rồi kiểm tra</div>';
+                }
+
+                // Practice item
+                if (pair.practice && pair.practice.title) {
+                    var pDone = pair.practice.is_completed ? ' item-completed' : '';
+                    var pUrl = pair.practice.url || '#';
+                    var pCheck = pair.practice.is_completed
+                        ? '<span class="pair-item-status text-success"><i class="fa fa-check-circle"></i></span>'
+                        : '<span class="pair-item-status text-warning" style="font-size:10px;">Kiểm tra</span>';
+                    listHtml += '<a href="' + pUrl + '" class="pair-item-link' + pDone + '">';
+                    listHtml +=     '<div class="pair-item-icon practice-icon"><i class="fa fa-pencil"></i></div>';
+                    listHtml +=     '<span class="pair-item-title">' + cleanTitle(pair.practice.title) + '</span>';
+                    listHtml +=     pCheck;
+                    listHtml += '</a>';
+                }
+
+                listHtml += '</div>'; // .pair-items
+
+                // Reason
+                if (pair.pair_reason) {
+                    listHtml += '<div class="pair-reason"><i class="fa fa-info-circle"></i> ' + pair.pair_reason + '</div>';
+                }
+
+                listHtml += '</div>'; // .learning-pair
+            });
+
+            // Show more
+            if (pairs.length > VISIBLE_LIMIT) {
+                var remaining = pairs.length - VISIBLE_LIMIT;
+                listHtml += '<div class="show-more-btn" data-section="' + sectionId + '" data-expanded="false">';
+                listHtml +=     '<i class="fa fa-chevron-down"></i>';
+                listHtml +=     '<span>Xem thêm</span>';
+                listHtml +=     '<span class="more-count">' + remaining + '</span>';
+                listHtml += '</div>';
+            }
+
+            return { html: listHtml, isCompact: pairs.length > 5 };
+        }
+
+        // ==== FLAT LIST HTML GENERATOR (for community_path) ====
         function generateListHtml(items, startIdx, sectionId) {
             var listHtml = '';
             var isCompact = items.length > 5;
@@ -854,14 +1144,13 @@ require(['jquery', 'core/config'], function($, config) {
                 listHtml +=         '<div class="path-meta">';
                 listHtml +=             '<span class="match-score-badge">' + matchScore + '% phù hợp</span>';
                 if (item.reason) {
-                    listHtml +=         '<span class="path-reason" title="' + item.reason + '"><i class="fa fa-info-circle"></i>' + item.reason + '</span>';
+                    listHtml += '<span class="path-reason" title="' + item.reason + '"><i class="fa fa-info-circle"></i>' + item.reason + '</span>';
                 }
                 listHtml +=         '</div>';
                 listHtml +=     '</div>';
                 listHtml += '</a>';
             });
 
-            // Nút "Xem thêm" nếu có nhiều hơn VISIBLE_LIMIT
             if (items.length > VISIBLE_LIMIT) {
                 var remaining = items.length - VISIBLE_LIMIT;
                 listHtml += '<div class="show-more-btn" data-section="' + sectionId + '" data-expanded="false">';
@@ -875,10 +1164,10 @@ require(['jquery', 'core/config'], function($, config) {
         }
 
         // --- SECTION BUILDER ---
-        function buildSection(items, sectionId, icon, iconColor, title) {
+        function buildSection(items, sectionId, icon, iconColor, title, isPairs) {
             if (!items || items.length === 0) return '';
 
-            var result = generateListHtml(items, 1, sectionId);
+            var result = isPairs ? generatePairListHtml(items, sectionId) : generateListHtml(items, 1, sectionId);
             var compactClass = result.isCompact ? ' compact-list' : '';
             var s = '';
             s += '<div class="ai-section-card" data-section-id="' + sectionId + '">';
@@ -896,15 +1185,15 @@ require(['jquery', 'core/config'], function($, config) {
             return s;
         }
 
-        // 1. System Path
-        html += buildSection(data.system_path, 'system', 'fa-star', '#EAB308', 'Hệ thống đề xuất');
+        // 1. System Path (Learning Pairs)
+        html += buildSection(data.system_path, 'system', 'fa-star', '#EAB308', 'Lộ trình gợi ý AI', true);
 
-        // 2. Community Path
-        html += buildSection(data.community_path, 'community', 'fa-users', '#6366F1', 'Cộng đồng học gì');
+        // 2. Community Path (Flat items)
+        html += buildSection(data.community_path, 'community', 'fa-users', '#6366F1', 'Cộng đồng học gì', false);
 
         // 3. Fallback
         if (!data.system_path && data.path && data.path.length > 0) {
-            html += buildSection(data.path, 'fallback', 'fa-lightbulb', '#F59E0B', 'Gợi ý cho bạn');
+            html += buildSection(data.path, 'fallback', 'fa-lightbulb', '#F59E0B', 'Gợi ý cho bạn', false);
         }
 
         $('#path-list').html(html);
@@ -941,14 +1230,14 @@ require(['jquery', 'core/config'], function($, config) {
             var isExpanded = btn.data('expanded') === true || btn.data('expanded') === 'true';
 
             if (isExpanded) {
-                // Collapse: hide extra items
-                btn.closest('.list-group').find('.path-item.hidden-item').removeClass('revealed');
+                // Collapse: hide extra items (both pairs and flat items)
+                btn.closest('.list-group').find('.hidden-item').removeClass('revealed');
                 btn.find('span:not(.more-count)').text('Xem thêm');
                 btn.data('expanded', false);
                 btn.removeClass('expanded');
             } else {
                 // Expand: reveal all hidden items
-                btn.closest('.list-group').find('.path-item.hidden-item').addClass('revealed');
+                btn.closest('.list-group').find('.hidden-item').addClass('revealed');
                 btn.find('span:not(.more-count)').text('Thu gọn');
                 btn.data('expanded', true);
                 btn.addClass('expanded');
@@ -960,5 +1249,24 @@ require(['jquery', 'core/config'], function($, config) {
     loadAdaptivePath();
     $('#refresh-path-btn').click(function(e){ e.preventDefault(); loadAdaptivePath(); });
     $('#skills-toggle-btn').click(function(e){ e.preventDefault(); $('#skills-content').slideToggle(); });
+
+    // ★ AUTO-REFRESH: When tab becomes visible again (after quiz submission)
+    var _lastAutoRefresh = Date.now();
+    var _autoRefreshCooldown = 30000; // 30 seconds cooldown
+
+    document.addEventListener('visibilitychange', function() {
+        if (!document.hidden && (Date.now() - _lastAutoRefresh) > _autoRefreshCooldown) {
+            _lastAutoRefresh = Date.now();
+            loadAdaptivePath();
+        }
+    });
+
+    // Also refresh when window regains focus (covers switching tabs)
+    $(window).on('focus', function() {
+        if ((Date.now() - _lastAutoRefresh) > _autoRefreshCooldown) {
+            _lastAutoRefresh = Date.now();
+            loadAdaptivePath();
+        }
+    });
 });
 {{/js}}

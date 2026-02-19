@@ -352,3 +352,1095 @@
 [2026-02-15 17:32:19] Payload Tags: switch_case, control_flow, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, file_io, libraries, writing
 [2026-02-15 17:32:19] Python Response Code: 200
 [2026-02-15 17:32:19] Python Response Body: {"success":true,"student_profile":{"weak_tags":["operators","arrays","structs","comparison","writing","reference","loops","nullptr","access","scope","pointers","strings","functions","switch_case","do_while","dereference","libraries","for_loop","control_flow","user_defined_types","file_io","c_strings","ternary","indexing"]},"system_path":[{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":98.0,"reason":"Ôn tập theo lộ trình sách giáo khoa (Chương yếu)",...
+[2026-02-18 03:57:50] User 2: Found 1 attempts.
+[2026-02-18 03:57:50] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 03:57:50] Sending to Python: 25 incorrect tags.
+[2026-02-18 03:57:50] Payload Tags: switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries
+[2026-02-18 03:57:50] Python Response Code: 200
+[2026-02-18 03:57:50] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","ternary"]},"system_path":[{"lesson_id":750,"title":"bài test bài Các toán tử trong C++","type":"quiz","match_score":92.0,"reason":"Luyện tập lại (Chương cần c�...
+[2026-02-18 04:05:16] User 2: Found 0 attempts.
+[2026-02-18 04:05:16] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:05:16] Payload Tags: 
+[2026-02-18 04:05:16] Python Response Code: 200
+[2026-02-18 04:05:16] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:05:38] User 2: Found 0 attempts.
+[2026-02-18 04:05:38] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:05:38] Payload Tags: 
+[2026-02-18 04:05:38] Python Response Code: 200
+[2026-02-18 04:05:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:05:46] User 2: Found 0 attempts.
+[2026-02-18 04:05:46] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:05:46] Payload Tags: 
+[2026-02-18 04:05:46] Python Response Code: 200
+[2026-02-18 04:05:46] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:05:57] User 2: Found 0 attempts.
+[2026-02-18 04:05:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:05:57] Payload Tags: 
+[2026-02-18 04:05:57] Python Response Code: 200
+[2026-02-18 04:05:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:07] User 2: Found 0 attempts.
+[2026-02-18 04:06:07] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:07] Payload Tags: 
+[2026-02-18 04:06:07] Python Response Code: 200
+[2026-02-18 04:06:07] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:21] User 2: Found 0 attempts.
+[2026-02-18 04:06:21] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:21] Payload Tags: 
+[2026-02-18 04:06:21] Python Response Code: 200
+[2026-02-18 04:06:21] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:26] User 2: Found 0 attempts.
+[2026-02-18 04:06:27] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:27] Payload Tags: 
+[2026-02-18 04:06:27] Python Response Code: 200
+[2026-02-18 04:06:27] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:38] User 2: Found 0 attempts.
+[2026-02-18 04:06:38] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:38] Payload Tags: 
+[2026-02-18 04:06:38] Python Response Code: 200
+[2026-02-18 04:06:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:46] User 2: Found 0 attempts.
+[2026-02-18 04:06:46] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:46] Payload Tags: 
+[2026-02-18 04:06:46] Python Response Code: 200
+[2026-02-18 04:06:46] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:54] User 2: Found 0 attempts.
+[2026-02-18 04:06:54] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:54] Payload Tags: 
+[2026-02-18 04:06:54] Python Response Code: 200
+[2026-02-18 04:06:54] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:06:59] User 2: Found 0 attempts.
+[2026-02-18 04:06:59] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:06:59] Payload Tags: 
+[2026-02-18 04:07:00] Python Response Code: 200
+[2026-02-18 04:07:00] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:07:05] User 2: Found 0 attempts.
+[2026-02-18 04:07:05] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:07:05] Payload Tags: 
+[2026-02-18 04:07:05] Python Response Code: 200
+[2026-02-18 04:07:05] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:07:20] User 2: Found 0 attempts.
+[2026-02-18 04:07:20] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:07:20] Payload Tags: 
+[2026-02-18 04:07:20] Python Response Code: 200
+[2026-02-18 04:07:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:07:28] User 2: Found 0 attempts.
+[2026-02-18 04:07:28] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:07:28] Payload Tags: 
+[2026-02-18 04:07:28] Python Response Code: 200
+[2026-02-18 04:07:28] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:07:32] User 2: Found 0 attempts.
+[2026-02-18 04:07:32] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:07:32] Payload Tags: 
+[2026-02-18 04:07:32] Python Response Code: 200
+[2026-02-18 04:07:32] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:07:41] User 2: Found 0 attempts.
+[2026-02-18 04:07:41] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:07:41] Payload Tags: 
+[2026-02-18 04:07:41] Python Response Code: 200
+[2026-02-18 04:07:41] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:09] User 2: Found 0 attempts.
+[2026-02-18 04:08:09] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:09] Payload Tags: 
+[2026-02-18 04:08:09] Python Response Code: 200
+[2026-02-18 04:08:09] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:14] User 2: Found 0 attempts.
+[2026-02-18 04:08:14] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:14] Payload Tags: 
+[2026-02-18 04:08:14] Python Response Code: 200
+[2026-02-18 04:08:14] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:20] User 2: Found 0 attempts.
+[2026-02-18 04:08:20] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:20] Payload Tags: 
+[2026-02-18 04:08:21] Python Response Code: 200
+[2026-02-18 04:08:21] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:25] User 2: Found 0 attempts.
+[2026-02-18 04:08:25] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:25] Payload Tags: 
+[2026-02-18 04:08:26] Python Response Code: 200
+[2026-02-18 04:08:26] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:32] User 2: Found 0 attempts.
+[2026-02-18 04:08:32] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:32] Payload Tags: 
+[2026-02-18 04:08:32] Python Response Code: 200
+[2026-02-18 04:08:32] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:37] User 2: Found 0 attempts.
+[2026-02-18 04:08:37] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:37] Payload Tags: 
+[2026-02-18 04:08:37] Python Response Code: 200
+[2026-02-18 04:08:37] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:40] User 2: Found 0 attempts.
+[2026-02-18 04:08:40] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:40] Payload Tags: 
+[2026-02-18 04:08:41] Python Response Code: 200
+[2026-02-18 04:08:41] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:45] User 2: Found 0 attempts.
+[2026-02-18 04:08:45] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:45] Payload Tags: 
+[2026-02-18 04:08:45] Python Response Code: 200
+[2026-02-18 04:08:45] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:49] User 2: Found 0 attempts.
+[2026-02-18 04:08:49] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:49] Payload Tags: 
+[2026-02-18 04:08:49] Python Response Code: 200
+[2026-02-18 04:08:49] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:53] User 2: Found 0 attempts.
+[2026-02-18 04:08:53] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:53] Payload Tags: 
+[2026-02-18 04:08:53] Python Response Code: 200
+[2026-02-18 04:08:53] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:08:57] User 2: Found 0 attempts.
+[2026-02-18 04:08:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 04:08:57] Payload Tags: 
+[2026-02-18 04:08:57] Python Response Code: 200
+[2026-02-18 04:08:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"lesson_id":7,"title":"Bài 1: Đề Cương - Thành Thạo Cpp qua 108 bài học","type":"page","match_score":10.0,"reason":"Bài tiếp theo trong lộ trình chuẩn","tags":[],"url":"http://localhost/lophocthaynguyendhs/mod/page/view.php?id=7","is_rescue":false,"is_completed":false,"group":"system","difficulty_level":0.5,"cbf_score":null,"cf_score":null,"skills_required":null},{"lesson_id":8,"title":"Bài 2 : Giới thiệu...
+[2026-02-18 04:09:08] User 2: Found 1 attempts.
+[2026-02-18 04:09:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:09:08] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:09:08] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:09:09] Python Response Code: 200
+[2026-02-18 04:09:09] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:09:12] User 2: Found 1 attempts.
+[2026-02-18 04:09:12] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:09:12] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:09:12] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:09:12] Python Response Code: 200
+[2026-02-18 04:09:12] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:12:26] User 2: Found 1 attempts.
+[2026-02-18 04:12:26] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:12:26] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:12:26] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:12:26] Python Response Code: 200
+[2026-02-18 04:12:26] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:12:45] User 2: Found 1 attempts.
+[2026-02-18 04:12:45] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:12:45] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:12:45] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:12:46] Python Response Code: 200
+[2026-02-18 04:12:46] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:16:57] User 2: Found 1 attempts.
+[2026-02-18 04:16:57] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:16:57] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:16:57] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:16:57] Python Response Code: 200
+[2026-02-18 04:16:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:47:43] User 2: Found 1 attempts.
+[2026-02-18 04:47:43] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:47:43] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:47:43] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:47:43] Python Response Code: 200
+[2026-02-18 04:47:43] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 04:47:46] User 2: Found 1 attempts.
+[2026-02-18 04:47:46] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 04:47:46] Sending to Python: 28 incorrect tags.
+[2026-02-18 04:47:46] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 04:47:47] Python Response Code: 200
+[2026-02-18 04:47:47] Python Response Body: {"success":true,"student_profile":{"weak_tags":["libraries","data_types","operators","switch_case","c_strings","arithmetic","user_defined_types","file_io","strings","nullptr","structs","writing","pointers","access","arrays","scope","control_flow","do_while","dereference","functions","for_loop","reference","loops","files","comparison","indexing","variables","ternary"]},"system_path":[{"lesson_id":747,"title":"bài test bài Kiểu dữ liệu, định danh và khai báo biến","type":"quiz","mat...
+[2026-02-18 05:00:58] User 2: Found 1 attempts.
+[2026-02-18 05:00:58] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 05:00:58] Sending to Python: 28 incorrect tags.
+[2026-02-18 05:00:58] Payload Tags: variables, data_types, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-02-18 05:00:58] Python Response Code: 200
+[2026-02-18 05:00:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":["ternary","operators","access","nullptr","functions","data_types","arithmetic","file_io","libraries","comparison","scope","dereference","indexing","variables","strings","structs","for_loop","reference","arrays","files","switch_case","pointers","writing","do_while","control_flow","loops","user_defined_types","c_strings"]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":99...
+[2026-02-18 05:01:39] User 2: Found 0 attempts.
+[2026-02-18 05:01:39] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:01:39] Payload Tags: 
+[2026-02-18 05:01:39] Python Response Code: 200
+[2026-02-18 05:01:39] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 05:01:42] User 2: Found 0 attempts.
+[2026-02-18 05:01:42] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:01:42] Payload Tags: 
+[2026-02-18 05:01:42] Python Response Code: 200
+[2026-02-18 05:01:42] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 05:03:23] User 2: Found 0 attempts.
+[2026-02-18 05:03:23] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:03:23] Payload Tags: 
+[2026-02-18 05:03:23] Python Response Code: 200
+[2026-02-18 05:03:23] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 05:03:36] User 2: Found 0 attempts.
+[2026-02-18 05:03:36] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:03:36] Payload Tags: 
+[2026-02-18 05:03:36] Python Response Code: 200
+[2026-02-18 05:03:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 05:03:45] User 2: Found 0 attempts.
+[2026-02-18 05:03:45] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:03:45] Payload Tags: 
+[2026-02-18 05:03:45] Python Response Code: 200
+[2026-02-18 05:03:45] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 05:56:42] User 2: Found 0 attempts.
+[2026-02-18 05:56:42] Sending to Python: 0 incorrect tags.
+[2026-02-18 05:56:42] Payload Tags: 
+[2026-02-18 05:56:42] Python Response Code: 200
+[2026-02-18 05:56:42] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 06:03:07] User 2: Found 0 attempts.
+[2026-02-18 06:03:07] Sending to Python: 0 incorrect tags.
+[2026-02-18 06:03:07] Payload Tags: 
+[2026-02-18 06:03:07] Python Response Code: 200
+[2026-02-18 06:03:07] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:22:57] User 2: Found 0 attempts.
+[2026-02-18 08:22:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:22:57] Payload Tags: 
+[2026-02-18 08:22:57] Python Response Code: 200
+[2026-02-18 08:22:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:23:24] User 2: Found 0 attempts.
+[2026-02-18 08:23:24] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:23:24] Payload Tags: 
+[2026-02-18 08:23:24] Python Response Code: 200
+[2026-02-18 08:23:24] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:24:35] User 2: Found 0 attempts.
+[2026-02-18 08:24:35] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:24:35] Payload Tags: 
+[2026-02-18 08:24:36] Python Response Code: 200
+[2026-02-18 08:24:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:18] User 2: Found 0 attempts.
+[2026-02-18 08:28:18] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:18] Payload Tags: 
+[2026-02-18 08:28:19] Python Response Code: 200
+[2026-02-18 08:28:19] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:29] User 2: Found 0 attempts.
+[2026-02-18 08:28:29] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:29] Payload Tags: 
+[2026-02-18 08:28:29] Python Response Code: 200
+[2026-02-18 08:28:29] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:35] User 2: Found 0 attempts.
+[2026-02-18 08:28:35] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:35] Payload Tags: 
+[2026-02-18 08:28:35] Python Response Code: 200
+[2026-02-18 08:28:35] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:41] User 2: Found 0 attempts.
+[2026-02-18 08:28:41] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:41] Payload Tags: 
+[2026-02-18 08:28:41] Python Response Code: 200
+[2026-02-18 08:28:41] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:48] User 2: Found 0 attempts.
+[2026-02-18 08:28:48] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:48] Payload Tags: 
+[2026-02-18 08:28:48] Python Response Code: 200
+[2026-02-18 08:28:48] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:52] User 2: Found 0 attempts.
+[2026-02-18 08:28:52] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:52] Payload Tags: 
+[2026-02-18 08:28:53] Python Response Code: 200
+[2026-02-18 08:28:53] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:28:57] User 2: Found 0 attempts.
+[2026-02-18 08:28:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:28:57] Payload Tags: 
+[2026-02-18 08:28:58] Python Response Code: 200
+[2026-02-18 08:28:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:03] User 2: Found 0 attempts.
+[2026-02-18 08:29:03] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:03] Payload Tags: 
+[2026-02-18 08:29:03] Python Response Code: 200
+[2026-02-18 08:29:03] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:08] User 2: Found 0 attempts.
+[2026-02-18 08:29:08] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:08] Payload Tags: 
+[2026-02-18 08:29:08] Python Response Code: 200
+[2026-02-18 08:29:08] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:22] User 2: Found 0 attempts.
+[2026-02-18 08:29:22] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:22] Payload Tags: 
+[2026-02-18 08:29:23] Python Response Code: 200
+[2026-02-18 08:29:23] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:27] User 2: Found 0 attempts.
+[2026-02-18 08:29:27] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:27] Payload Tags: 
+[2026-02-18 08:29:27] Python Response Code: 200
+[2026-02-18 08:29:27] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:31] User 2: Found 0 attempts.
+[2026-02-18 08:29:31] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:31] Payload Tags: 
+[2026-02-18 08:29:31] Python Response Code: 200
+[2026-02-18 08:29:31] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:37] User 2: Found 0 attempts.
+[2026-02-18 08:29:37] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:37] Payload Tags: 
+[2026-02-18 08:29:38] Python Response Code: 200
+[2026-02-18 08:29:38] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:42] User 2: Found 0 attempts.
+[2026-02-18 08:29:42] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:42] Payload Tags: 
+[2026-02-18 08:29:42] Python Response Code: 200
+[2026-02-18 08:29:42] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:52] User 2: Found 0 attempts.
+[2026-02-18 08:29:52] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:52] Payload Tags: 
+[2026-02-18 08:29:52] Python Response Code: 200
+[2026-02-18 08:29:52] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:57] User 2: Found 0 attempts.
+[2026-02-18 08:29:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:57] Payload Tags: 
+[2026-02-18 08:29:57] Python Response Code: 200
+[2026-02-18 08:29:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:29:59] User 2: Found 0 attempts.
+[2026-02-18 08:29:59] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:29:59] Payload Tags: 
+[2026-02-18 08:30:00] Python Response Code: 200
+[2026-02-18 08:30:00] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:03] User 2: Found 0 attempts.
+[2026-02-18 08:30:03] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:03] Payload Tags: 
+[2026-02-18 08:30:04] Python Response Code: 200
+[2026-02-18 08:30:04] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:10] User 2: Found 0 attempts.
+[2026-02-18 08:30:10] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:10] Payload Tags: 
+[2026-02-18 08:30:11] Python Response Code: 200
+[2026-02-18 08:30:11] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:18] User 2: Found 0 attempts.
+[2026-02-18 08:30:18] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:18] Payload Tags: 
+[2026-02-18 08:30:18] Python Response Code: 200
+[2026-02-18 08:30:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:24] User 2: Found 0 attempts.
+[2026-02-18 08:30:24] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:24] Payload Tags: 
+[2026-02-18 08:30:24] Python Response Code: 200
+[2026-02-18 08:30:24] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:32] User 2: Found 0 attempts.
+[2026-02-18 08:30:32] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:32] Payload Tags: 
+[2026-02-18 08:30:32] Python Response Code: 200
+[2026-02-18 08:30:32] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:33] User 2: Found 0 attempts.
+[2026-02-18 08:30:33] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:33] Payload Tags: 
+[2026-02-18 08:30:34] Python Response Code: 200
+[2026-02-18 08:30:34] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:40] User 2: Found 0 attempts.
+[2026-02-18 08:30:40] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:40] Payload Tags: 
+[2026-02-18 08:30:40] Python Response Code: 200
+[2026-02-18 08:30:40] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:48] User 2: Found 0 attempts.
+[2026-02-18 08:30:48] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:48] Payload Tags: 
+[2026-02-18 08:30:48] Python Response Code: 200
+[2026-02-18 08:30:48] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:30:57] User 2: Found 0 attempts.
+[2026-02-18 08:30:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:30:57] Payload Tags: 
+[2026-02-18 08:30:57] Python Response Code: 200
+[2026-02-18 08:30:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:08] User 2: Found 0 attempts.
+[2026-02-18 08:31:08] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:31:08] Payload Tags: 
+[2026-02-18 08:31:08] Python Response Code: 200
+[2026-02-18 08:31:08] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:13] User 2: Found 0 attempts.
+[2026-02-18 08:31:13] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:31:13] Payload Tags: 
+[2026-02-18 08:31:13] Python Response Code: 200
+[2026-02-18 08:31:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:17] User 2: Found 0 attempts.
+[2026-02-18 08:31:17] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:31:17] Payload Tags: 
+[2026-02-18 08:31:18] Python Response Code: 200
+[2026-02-18 08:31:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:23] User 2: Found 0 attempts.
+[2026-02-18 08:31:23] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:31:23] Payload Tags: 
+[2026-02-18 08:31:23] Python Response Code: 200
+[2026-02-18 08:31:23] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:27] User 2: Found 0 attempts.
+[2026-02-18 08:31:27] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:31:27] Payload Tags: 
+[2026-02-18 08:31:27] Python Response Code: 200
+[2026-02-18 08:31:27] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:31:38] User 2: Found 1 attempts.
+[2026-02-18 08:31:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:31:39] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:31:39] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:31:39] Python Response Code: 200
+[2026-02-18 08:31:39] Python Response Body: {"success":true,"student_profile":{"weak_tags":["do_while","arrays","file_io","files","c_strings","writing","strings","pointers","loops","nullptr","control_flow","for_loop"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:31:42] User 2: Found 1 attempts.
+[2026-02-18 08:31:42] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:31:42] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:31:42] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:31:42] Python Response Code: 200
+[2026-02-18 08:31:42] Python Response Body: {"success":true,"student_profile":{"weak_tags":["do_while","arrays","file_io","files","c_strings","writing","strings","pointers","loops","nullptr","control_flow","for_loop"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:31:55] User 2: Found 1 attempts.
+[2026-02-18 08:31:55] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:31:55] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:31:55] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:31:55] Python Response Code: 200
+[2026-02-18 08:31:55] Python Response Body: {"success":true,"student_profile":{"weak_tags":["do_while","arrays","file_io","files","c_strings","writing","strings","pointers","loops","nullptr","control_flow","for_loop"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:33:52] User 2: Found 1 attempts.
+[2026-02-18 08:33:52] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:33:52] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:33:52] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:33:54] Python Response Code: 0
+[2026-02-18 08:33:54] Python Response Body: ...
+[2026-02-18 08:34:13] User 2: Found 1 attempts.
+[2026-02-18 08:34:13] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:34:13] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:34:13] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:34:14] Python Response Code: 200
+[2026-02-18 08:34:14] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","strings","writing","pointers","files","file_io","nullptr","c_strings","arrays","loops","do_while","control_flow"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:34:46] User 2: Found 1 attempts.
+[2026-02-18 08:34:46] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:34:46] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:34:46] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:34:46] Python Response Code: 200
+[2026-02-18 08:34:46] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","strings","writing","pointers","files","file_io","nullptr","c_strings","arrays","loops","do_while","control_flow"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:36:02] User 2: Found 1 attempts.
+[2026-02-18 08:36:02] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:36:02] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:36:02] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:36:03] Python Response Code: 200
+[2026-02-18 08:36:03] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","strings","writing","pointers","files","file_io","nullptr","c_strings","arrays","loops","do_while","control_flow"]},"system_path":[{"pair_id":13,"theory":{"lesson_id":29,"title":"Bài 22 : Câu lệnh switch","type":"page","match_score":93.0,"reason":"Ôn tập chương cần cải thiện","tags":["control_flow","switch_case"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":756,"title":"Câu lệ...
+[2026-02-18 08:39:17] User 2: Found 1 attempts.
+[2026-02-18 08:39:17] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:39:17] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:39:17] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:39:18] Python Response Code: 200
+[2026-02-18 08:39:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:39:20] User 2: Found 1 attempts.
+[2026-02-18 08:39:20] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:39:20] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:39:20] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:39:20] Python Response Code: 200
+[2026-02-18 08:39:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:39:36] User 2: Found 1 attempts.
+[2026-02-18 08:39:36] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:39:36] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:39:36] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:39:36] Python Response Code: 200
+[2026-02-18 08:39:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:39:47] User 2: Found 1 attempts.
+[2026-02-18 08:39:47] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:39:47] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:39:47] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:39:47] Python Response Code: 200
+[2026-02-18 08:39:47] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":99.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":true,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type"...
+[2026-02-18 08:40:04] User 2: Found 1 attempts.
+[2026-02-18 08:40:04] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:40:04] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:40:04] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:40:04] Python Response Code: 200
+[2026-02-18 08:40:04] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:40:08] User 2: Found 1 attempts.
+[2026-02-18 08:40:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:40:08] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:40:08] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:40:08] Python Response Code: 200
+[2026-02-18 08:40:08] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:40:34] User 2: Found 1 attempts.
+[2026-02-18 08:40:34] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:40:34] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:40:34] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:40:34] Python Response Code: 200
+[2026-02-18 08:40:34] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:40:50] User 2: Found 1 attempts.
+[2026-02-18 08:40:50] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:40:50] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:40:50] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:40:50] Python Response Code: 200
+[2026-02-18 08:40:50] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:41:05] User 2: Found 1 attempts.
+[2026-02-18 08:41:05] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:41:06] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:41:06] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:41:06] Python Response Code: 200
+[2026-02-18 08:41:06] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:41:23] User 2: Found 1 attempts.
+[2026-02-18 08:41:23] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:41:23] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:41:23] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:41:23] Python Response Code: 200
+[2026-02-18 08:41:23] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:41:38] User 2: Found 1 attempts.
+[2026-02-18 08:41:38] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:41:39] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:41:39] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:41:39] Python Response Code: 200
+[2026-02-18 08:41:39] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:41:53] User 2: Found 1 attempts.
+[2026-02-18 08:41:53] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:41:53] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:41:53] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:41:53] Python Response Code: 200
+[2026-02-18 08:41:53] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:42:06] User 2: Found 1 attempts.
+[2026-02-18 08:42:06] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:42:06] Sending to Python: 12 incorrect tags.
+[2026-02-18 08:42:06] Payload Tags: loops, for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:42:07] Python Response Code: 200
+[2026-02-18 08:42:07] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","loops","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":92.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type...
+[2026-02-18 08:42:25] User 2: Found 2 attempts.
+[2026-02-18 08:42:25] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:42:25] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:42:25] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:42:25] Python Response Code: 200
+[2026-02-18 08:42:25] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:44:11] User 2: Found 2 attempts.
+[2026-02-18 08:44:11] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:44:11] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:44:11] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:44:11] Python Response Code: 200
+[2026-02-18 08:44:11] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:45:08] User 2: Found 2 attempts.
+[2026-02-18 08:45:08] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:45:08] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:45:08] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:45:08] Python Response Code: 200
+[2026-02-18 08:45:08] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","writing","c_strings","pointers","nullptr","do_while","files","arrays","for_loop","strings","control_flow"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:51:12] User 2: Found 2 attempts.
+[2026-02-18 08:51:12] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:51:12] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 08:51:12] Final incorrect tags (11): for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:51:12] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:51:12] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:51:12] Payload Completed: 1 lessons.
+[2026-02-18 08:51:13] Python Response Code: 200
+[2026-02-18 08:51:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":["writing","strings","nullptr","control_flow","c_strings","pointers","file_io","for_loop","do_while","arrays","files"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:52:16] User 2: Found 2 attempts.
+[2026-02-18 08:52:16] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:52:16] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 08:52:16] Final incorrect tags (11): for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:52:16] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:52:16] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:52:16] Payload Completed: 1 lessons.
+[2026-02-18 08:52:16] Python Response Code: 200
+[2026-02-18 08:52:16] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","c_strings","arrays","nullptr","pointers","for_loop","files","control_flow","strings","do_while","writing"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:52:19] User 2: Found 2 attempts.
+[2026-02-18 08:52:19] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:52:19] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 08:52:19] Final incorrect tags (11): for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:52:19] Sending to Python: 11 incorrect tags.
+[2026-02-18 08:52:19] Payload Tags: for_loop, do_while, control_flow, pointers, nullptr, arrays, strings, c_strings, files, file_io, writing
+[2026-02-18 08:52:19] Payload Completed: 1 lessons.
+[2026-02-18 08:52:19] Python Response Code: 200
+[2026-02-18 08:52:19] Python Response Body: {"success":true,"student_profile":{"weak_tags":["file_io","c_strings","arrays","nullptr","pointers","for_loop","files","control_flow","strings","do_while","writing"]},"system_path":[{"pair_id":54,"theory":{"lesson_id":111,"title":"Bài 103 : Cách ghi cấu trúc xuống tập tin","type":"page","match_score":86.0,"reason":"Ôn tập chương cần cải thiện","tags":["file_io","serialization"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":805,"title...
+[2026-02-18 08:52:55] User 2: Found 0 attempts.
+[2026-02-18 08:52:55] Final incorrect tags (0): 
+[2026-02-18 08:52:55] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:52:55] Payload Tags: 
+[2026-02-18 08:52:55] Payload Completed: 1 lessons.
+[2026-02-18 08:52:55] Python Response Code: 200
+[2026-02-18 08:52:55] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:11] User 2: Found 0 attempts.
+[2026-02-18 08:53:11] Final incorrect tags (0): 
+[2026-02-18 08:53:11] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:11] Payload Tags: 
+[2026-02-18 08:53:11] Payload Completed: 1 lessons.
+[2026-02-18 08:53:11] Python Response Code: 200
+[2026-02-18 08:53:11] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:29] User 2: Found 0 attempts.
+[2026-02-18 08:53:29] Final incorrect tags (0): 
+[2026-02-18 08:53:29] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:29] Payload Tags: 
+[2026-02-18 08:53:29] Payload Completed: 1 lessons.
+[2026-02-18 08:53:29] Python Response Code: 200
+[2026-02-18 08:53:29] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:35] User 2: Found 0 attempts.
+[2026-02-18 08:53:35] Final incorrect tags (0): 
+[2026-02-18 08:53:35] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:35] Payload Tags: 
+[2026-02-18 08:53:35] Payload Completed: 1 lessons.
+[2026-02-18 08:53:35] Python Response Code: 200
+[2026-02-18 08:53:35] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:45] User 2: Found 0 attempts.
+[2026-02-18 08:53:45] Final incorrect tags (0): 
+[2026-02-18 08:53:45] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:45] Payload Tags: 
+[2026-02-18 08:53:45] Payload Completed: 1 lessons.
+[2026-02-18 08:53:45] Python Response Code: 200
+[2026-02-18 08:53:45] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:49] User 2: Found 0 attempts.
+[2026-02-18 08:53:49] Final incorrect tags (0): 
+[2026-02-18 08:53:49] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:49] Payload Tags: 
+[2026-02-18 08:53:49] Payload Completed: 1 lessons.
+[2026-02-18 08:53:49] Python Response Code: 200
+[2026-02-18 08:53:49] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:54] User 2: Found 0 attempts.
+[2026-02-18 08:53:54] Final incorrect tags (0): 
+[2026-02-18 08:53:54] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:54] Payload Tags: 
+[2026-02-18 08:53:54] Payload Completed: 1 lessons.
+[2026-02-18 08:53:54] Python Response Code: 200
+[2026-02-18 08:53:54] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:53:57] User 2: Found 0 attempts.
+[2026-02-18 08:53:57] Final incorrect tags (0): 
+[2026-02-18 08:53:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:53:57] Payload Tags: 
+[2026-02-18 08:53:57] Payload Completed: 1 lessons.
+[2026-02-18 08:53:57] Python Response Code: 200
+[2026-02-18 08:53:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:02] User 2: Found 0 attempts.
+[2026-02-18 08:54:02] Final incorrect tags (0): 
+[2026-02-18 08:54:02] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:02] Payload Tags: 
+[2026-02-18 08:54:02] Payload Completed: 1 lessons.
+[2026-02-18 08:54:02] Python Response Code: 200
+[2026-02-18 08:54:02] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:07] User 2: Found 0 attempts.
+[2026-02-18 08:54:07] Final incorrect tags (0): 
+[2026-02-18 08:54:07] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:07] Payload Tags: 
+[2026-02-18 08:54:07] Payload Completed: 1 lessons.
+[2026-02-18 08:54:07] Python Response Code: 200
+[2026-02-18 08:54:07] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:13] User 2: Found 0 attempts.
+[2026-02-18 08:54:13] Final incorrect tags (0): 
+[2026-02-18 08:54:13] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:13] Payload Tags: 
+[2026-02-18 08:54:13] Payload Completed: 1 lessons.
+[2026-02-18 08:54:13] Python Response Code: 200
+[2026-02-18 08:54:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:17] User 2: Found 0 attempts.
+[2026-02-18 08:54:17] Final incorrect tags (0): 
+[2026-02-18 08:54:17] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:17] Payload Tags: 
+[2026-02-18 08:54:17] Payload Completed: 1 lessons.
+[2026-02-18 08:54:18] Python Response Code: 200
+[2026-02-18 08:54:18] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:20] User 2: Found 0 attempts.
+[2026-02-18 08:54:20] Final incorrect tags (0): 
+[2026-02-18 08:54:20] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:20] Payload Tags: 
+[2026-02-18 08:54:20] Payload Completed: 1 lessons.
+[2026-02-18 08:54:20] Python Response Code: 200
+[2026-02-18 08:54:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:24] User 2: Found 0 attempts.
+[2026-02-18 08:54:24] Final incorrect tags (0): 
+[2026-02-18 08:54:24] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:24] Payload Tags: 
+[2026-02-18 08:54:24] Payload Completed: 1 lessons.
+[2026-02-18 08:54:24] Python Response Code: 200
+[2026-02-18 08:54:24] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:29] User 2: Found 0 attempts.
+[2026-02-18 08:54:29] Final incorrect tags (0): 
+[2026-02-18 08:54:29] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:29] Payload Tags: 
+[2026-02-18 08:54:29] Payload Completed: 1 lessons.
+[2026-02-18 08:54:30] Python Response Code: 200
+[2026-02-18 08:54:30] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:36] User 2: Found 0 attempts.
+[2026-02-18 08:54:36] Final incorrect tags (0): 
+[2026-02-18 08:54:36] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:36] Payload Tags: 
+[2026-02-18 08:54:36] Payload Completed: 1 lessons.
+[2026-02-18 08:54:36] Python Response Code: 200
+[2026-02-18 08:54:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:40] User 2: Found 0 attempts.
+[2026-02-18 08:54:40] Final incorrect tags (0): 
+[2026-02-18 08:54:40] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:40] Payload Tags: 
+[2026-02-18 08:54:40] Payload Completed: 1 lessons.
+[2026-02-18 08:54:40] Python Response Code: 200
+[2026-02-18 08:54:40] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:54:57] User 2: Found 0 attempts.
+[2026-02-18 08:54:57] Final incorrect tags (0): 
+[2026-02-18 08:54:57] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:54:57] Payload Tags: 
+[2026-02-18 08:54:57] Payload Completed: 1 lessons.
+[2026-02-18 08:54:57] Python Response Code: 200
+[2026-02-18 08:54:57] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:55:13] User 2: Found 0 attempts.
+[2026-02-18 08:55:13] Final incorrect tags (0): 
+[2026-02-18 08:55:13] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:55:13] Payload Tags: 
+[2026-02-18 08:55:13] Payload Completed: 1 lessons.
+[2026-02-18 08:55:13] Python Response Code: 200
+[2026-02-18 08:55:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:55:28] User 2: Found 0 attempts.
+[2026-02-18 08:55:28] Final incorrect tags (0): 
+[2026-02-18 08:55:28] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:55:28] Payload Tags: 
+[2026-02-18 08:55:28] Payload Completed: 1 lessons.
+[2026-02-18 08:55:29] Python Response Code: 200
+[2026-02-18 08:55:29] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:55:51] User 2: Found 0 attempts.
+[2026-02-18 08:55:51] Final incorrect tags (0): 
+[2026-02-18 08:55:52] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:55:52] Payload Tags: 
+[2026-02-18 08:55:52] Payload Completed: 1 lessons.
+[2026-02-18 08:55:52] Python Response Code: 200
+[2026-02-18 08:55:52] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:56:06] User 2: Found 0 attempts.
+[2026-02-18 08:56:06] Final incorrect tags (0): 
+[2026-02-18 08:56:06] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:56:06] Payload Tags: 
+[2026-02-18 08:56:06] Payload Completed: 1 lessons.
+[2026-02-18 08:56:06] Python Response Code: 200
+[2026-02-18 08:56:06] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:56:20] User 2: Found 0 attempts.
+[2026-02-18 08:56:20] Final incorrect tags (0): 
+[2026-02-18 08:56:20] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:56:20] Payload Tags: 
+[2026-02-18 08:56:20] Payload Completed: 1 lessons.
+[2026-02-18 08:56:20] Python Response Code: 200
+[2026-02-18 08:56:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:56:36] User 2: Found 0 attempts.
+[2026-02-18 08:56:36] Final incorrect tags (0): 
+[2026-02-18 08:56:36] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:56:36] Payload Tags: 
+[2026-02-18 08:56:36] Payload Completed: 1 lessons.
+[2026-02-18 08:56:37] Python Response Code: 200
+[2026-02-18 08:56:37] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:56:51] User 2: Found 0 attempts.
+[2026-02-18 08:56:51] Final incorrect tags (0): 
+[2026-02-18 08:56:51] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:56:51] Payload Tags: 
+[2026-02-18 08:56:51] Payload Completed: 1 lessons.
+[2026-02-18 08:56:51] Python Response Code: 200
+[2026-02-18 08:56:51] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:57:15] User 2: Found 0 attempts.
+[2026-02-18 08:57:15] Final incorrect tags (0): 
+[2026-02-18 08:57:15] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:57:15] Payload Tags: 
+[2026-02-18 08:57:15] Payload Completed: 1 lessons.
+[2026-02-18 08:57:16] Python Response Code: 200
+[2026-02-18 08:57:16] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:57:23] User 2: Found 0 attempts.
+[2026-02-18 08:57:23] Final incorrect tags (0): 
+[2026-02-18 08:57:23] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:57:23] Payload Tags: 
+[2026-02-18 08:57:23] Payload Completed: 1 lessons.
+[2026-02-18 08:57:23] Python Response Code: 200
+[2026-02-18 08:57:23] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:57:37] User 2: Found 0 attempts.
+[2026-02-18 08:57:37] Final incorrect tags (0): 
+[2026-02-18 08:57:37] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:57:37] Payload Tags: 
+[2026-02-18 08:57:37] Payload Completed: 1 lessons.
+[2026-02-18 08:57:37] Python Response Code: 200
+[2026-02-18 08:57:37] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:57:58] User 2: Found 0 attempts.
+[2026-02-18 08:57:58] Final incorrect tags (0): 
+[2026-02-18 08:57:58] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:57:58] Payload Tags: 
+[2026-02-18 08:57:58] Payload Completed: 1 lessons.
+[2026-02-18 08:57:58] Python Response Code: 200
+[2026-02-18 08:57:58] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:58:13] User 2: Found 0 attempts.
+[2026-02-18 08:58:13] Final incorrect tags (0): 
+[2026-02-18 08:58:13] Sending to Python: 0 incorrect tags.
+[2026-02-18 08:58:13] Payload Tags: 
+[2026-02-18 08:58:13] Payload Completed: 1 lessons.
+[2026-02-18 08:58:14] Python Response Code: 200
+[2026-02-18 08:58:14] Python Response Body: {"success":true,"student_profile":{"weak_tags":[]},"system_path":[{"pair_id":8,"theory":{"lesson_id":18,"title":"Bài 11 : Các toán tử trong C++","type":"page","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","arithmetic"],"url":"","is_rescue":false,"is_completed":true,"group":"system"},"practice":{"lesson_id":750,"title":"Các toán tử trong C++","type":"quiz","match_score":30.0,"reason":"Được nhiều bạn khác quan tâm","tags":["operators","...
+[2026-02-18 08:58:33] User 2: Found 1 attempts.
+[2026-02-18 08:58:33] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:58:33] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:58:33] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:58:33] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:58:33] Payload Completed: 1 lessons.
+[2026-02-18 08:58:33] Python Response Code: 200
+[2026-02-18 08:58:33] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 08:59:04] User 2: Found 1 attempts.
+[2026-02-18 08:59:04] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:59:04] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:04] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:59:04] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:04] Payload Completed: 1 lessons.
+[2026-02-18 08:59:04] Python Response Code: 200
+[2026-02-18 08:59:04] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 08:59:12] User 2: Found 1 attempts.
+[2026-02-18 08:59:12] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:59:12] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:12] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:59:12] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:12] Payload Completed: 1 lessons.
+[2026-02-18 08:59:13] Python Response Code: 200
+[2026-02-18 08:59:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 08:59:16] User 2: Found 1 attempts.
+[2026-02-18 08:59:16] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:59:16] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:16] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:59:16] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:16] Payload Completed: 1 lessons.
+[2026-02-18 08:59:16] Python Response Code: 200
+[2026-02-18 08:59:16] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 08:59:30] User 2: Found 1 attempts.
+[2026-02-18 08:59:30] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:59:30] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:30] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:59:30] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:30] Payload Completed: 1 lessons.
+[2026-02-18 08:59:30] Python Response Code: 200
+[2026-02-18 08:59:30] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 08:59:47] User 2: Found 1 attempts.
+[2026-02-18 08:59:47] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 08:59:47] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:47] Sending to Python: 4 incorrect tags.
+[2026-02-18 08:59:47] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 08:59:47] Payload Completed: 1 lessons.
+[2026-02-18 08:59:47] Python Response Code: 200
+[2026-02-18 08:59:47] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:00:28] User 2: Found 1 attempts.
+[2026-02-18 09:00:28] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:00:28] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:28] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:00:28] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:28] Payload Completed: 1 lessons.
+[2026-02-18 09:00:28] Python Response Code: 200
+[2026-02-18 09:00:28] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:00:31] User 2: Found 1 attempts.
+[2026-02-18 09:00:31] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:00:31] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:31] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:00:31] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:31] Payload Completed: 1 lessons.
+[2026-02-18 09:00:31] Python Response Code: 200
+[2026-02-18 09:00:31] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:00:48] User 2: Found 1 attempts.
+[2026-02-18 09:00:48] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:00:48] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:48] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:00:48] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:00:48] Payload Completed: 1 lessons.
+[2026-02-18 09:00:48] Python Response Code: 200
+[2026-02-18 09:00:48] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:01:13] User 2: Found 1 attempts.
+[2026-02-18 09:01:13] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:01:13] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:01:13] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:01:13] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:01:13] Payload Completed: 1 lessons.
+[2026-02-18 09:01:13] Python Response Code: 200
+[2026-02-18 09:01:13] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:02:36] User 2: Found 1 attempts.
+[2026-02-18 09:02:36] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:02:36] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:02:36] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:02:36] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:02:36] Payload Completed: 1 lessons.
+[2026-02-18 09:02:36] Python Response Code: 200
+[2026-02-18 09:02:36] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:02:39] User 2: Found 1 attempts.
+[2026-02-18 09:02:39] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:02:39] Final incorrect tags (4): loops, for_loop, do_while, control_flow
+[2026-02-18 09:02:39] Sending to Python: 4 incorrect tags.
+[2026-02-18 09:02:39] Payload Tags: loops, for_loop, do_while, control_flow
+[2026-02-18 09:02:39] Payload Completed: 1 lessons.
+[2026-02-18 09:02:40] Python Response Code: 200
+[2026-02-18 09:02:40] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","loops","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":98.0,"reason":"Ôn tập chương cần cải thiện","t...
+[2026-02-18 09:02:47] User 2: Found 2 attempts.
+[2026-02-18 09:02:47] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:02:47] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 09:02:47] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:02:47] Sending to Python: 3 incorrect tags.
+[2026-02-18 09:02:47] Payload Tags: for_loop, do_while, control_flow
+[2026-02-18 09:02:47] Payload Completed: 1 lessons.
+[2026-02-18 09:02:47] Python Response Code: 200
+[2026-02-18 09:02:47] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["l...
+[2026-02-18 09:02:50] User 2: Found 2 attempts.
+[2026-02-18 09:02:50] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:02:50] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 09:02:50] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:02:50] Sending to Python: 3 incorrect tags.
+[2026-02-18 09:02:50] Payload Tags: for_loop, do_while, control_flow
+[2026-02-18 09:02:50] Payload Completed: 1 lessons.
+[2026-02-18 09:02:50] Python Response Code: 200
+[2026-02-18 09:02:50] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["l...
+[2026-02-18 09:03:20] User 2: Found 2 attempts.
+[2026-02-18 09:03:20] Detected Placement Test: Kiểm Tra Năng Lực đầu vào (Quiz 71)
+[2026-02-18 09:03:20] PASSED quiz 'bài test bài Vòng lặp While': tags to remove = if_else, loops, variables, data_types
+[2026-02-18 09:03:20] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:03:20] Sending to Python: 3 incorrect tags.
+[2026-02-18 09:03:20] Payload Tags: for_loop, do_while, control_flow
+[2026-02-18 09:03:20] Payload Completed: 1 lessons.
+[2026-02-18 09:03:20] Python Response Code: 200
+[2026-02-18 09:03:20] Python Response Body: {"success":true,"student_profile":{"weak_tags":["for_loop","do_while","control_flow"]},"system_path":[{"pair_id":14,"theory":{"lesson_id":36,"title":"Bài 29 : Vòng while","type":"page","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["loops","while_loop"],"url":"","is_rescue":true,"is_completed":false,"group":"system"},"practice":{"lesson_id":758,"title":"Vòng lặp While","type":"quiz","match_score":96.0,"reason":"Ôn tập chương cần cải thiện","tags":["l...
+[2026-02-18 09:14:04] User 2: Found 2 quiz attempts.
+[2026-02-18 09:14:04] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 09:14:04] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 09:14:04] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 09:14:04] Completed lessons (2): 18, 758
+[2026-02-18 09:14:04] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:14:05] Python API response: HTTP 200
+[2026-02-18 09:14:08] User 2: Found 2 quiz attempts.
+[2026-02-18 09:14:08] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 09:14:08] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 09:14:08] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 09:14:08] Completed lessons (2): 18, 758
+[2026-02-18 09:14:08] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:14:08] Python API response: HTTP 200
+[2026-02-18 09:14:27] User 2: Found 2 quiz attempts.
+[2026-02-18 09:14:27] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 09:14:27] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 09:14:27] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 09:14:27] Completed lessons (2): 18, 758
+[2026-02-18 09:14:27] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:14:28] Python API response: HTTP 200
+[2026-02-18 09:14:50] User 2: Found 2 quiz attempts.
+[2026-02-18 09:14:50] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 09:14:50] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 09:14:50] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 09:14:50] Completed lessons (2): 18, 758
+[2026-02-18 09:14:50] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:14:51] Python API response: HTTP 200
+[2026-02-18 09:21:26] User 2: Found 2 quiz attempts.
+[2026-02-18 09:21:26] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 09:21:26] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 09:21:26] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 09:21:26] Completed lessons (2): 18, 758
+[2026-02-18 09:21:26] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 09:21:26] Python API response: HTTP 200
+[2026-02-18 10:08:07] User 2: Found 2 quiz attempts.
+[2026-02-18 10:08:07] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:08:07] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:08:07] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:08:07] Completed lessons (2): 18, 758
+[2026-02-18 10:08:07] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:08:07] Python API response: HTTP 200
+[2026-02-18 10:09:09] User 2: Found 2 quiz attempts.
+[2026-02-18 10:09:09] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:09:09] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:09:09] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:09:09] Completed lessons (2): 18, 758
+[2026-02-18 10:09:09] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:09:09] Python API response: HTTP 200
+[2026-02-18 10:09:17] User 2: Found 2 quiz attempts.
+[2026-02-18 10:09:17] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:09:17] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:09:17] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:09:17] Completed lessons (2): 18, 758
+[2026-02-18 10:09:17] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:09:18] Python API response: HTTP 200
+[2026-02-18 10:09:21] User 2: Found 2 quiz attempts.
+[2026-02-18 10:09:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:09:21] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:09:21] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:09:21] Completed lessons (2): 18, 758
+[2026-02-18 10:09:21] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:09:21] Python API response: HTTP 200
+[2026-02-18 10:09:39] User 2: Found 2 quiz attempts.
+[2026-02-18 10:09:39] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:09:39] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:09:39] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:09:39] Completed lessons (2): 18, 758
+[2026-02-18 10:09:39] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:09:40] Python API response: HTTP 200
+[2026-02-18 10:09:48] User 2: Found 3 quiz attempts.
+[2026-02-18 10:09:48] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:09:48] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:09:48] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:09:48] Quiz 'bài test bài Vòng do...While': score=1.00000/8.00000 = 13% → FAILED
+[2026-02-18 10:09:48] Completed lessons (2): 18, 758
+[2026-02-18 10:09:48] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:09:48] Python API response: HTTP 200
+[2026-02-18 10:10:03] User 2: Found 3 quiz attempts.
+[2026-02-18 10:10:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:10:03] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:10:03] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:10:03] Quiz 'bài test bài Vòng do...While': score=1.00000/8.00000 = 13% → FAILED
+[2026-02-18 10:10:03] Completed lessons (2): 18, 758
+[2026-02-18 10:10:03] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:10:03] Python API response: HTTP 200
+[2026-02-18 10:10:08] User 2: Found 2 quiz attempts.
+[2026-02-18 10:10:08] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:10:08] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:10:08] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:10:08] Completed lessons (2): 18, 758
+[2026-02-18 10:10:08] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:10:09] Python API response: HTTP 200
+[2026-02-18 10:10:21] User 2: Found 2 quiz attempts.
+[2026-02-18 10:10:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:10:21] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:10:21] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:10:21] Completed lessons (2): 18, 758
+[2026-02-18 10:10:21] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:10:21] Python API response: HTTP 200
+[2026-02-18 10:10:46] User 2: Found 2 quiz attempts.
+[2026-02-18 10:10:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:10:46] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:10:46] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:10:46] Completed lessons (2): 18, 758
+[2026-02-18 10:10:46] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:10:46] Python API response: HTTP 200
+[2026-02-18 10:10:59] User 2: Found 2 quiz attempts.
+[2026-02-18 10:10:59] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:10:59] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:10:59] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:10:59] Completed lessons (2): 18, 758
+[2026-02-18 10:10:59] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:10:59] Python API response: HTTP 200
+[2026-02-18 10:11:12] User 2: Found 2 quiz attempts.
+[2026-02-18 10:11:12] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:11:13] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:11:13] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:11:13] Completed lessons (2): 18, 758
+[2026-02-18 10:11:13] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:11:13] Python API response: HTTP 200
+[2026-02-18 10:11:27] User 2: Found 2 quiz attempts.
+[2026-02-18 10:11:27] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:11:27] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:11:27] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:11:27] Completed lessons (2): 18, 758
+[2026-02-18 10:11:27] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:11:27] Python API response: HTTP 200
+[2026-02-18 10:11:35] User 2: Found 3 quiz attempts.
+[2026-02-18 10:11:35] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:11:35] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:11:35] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:11:35] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 10:11:35] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 10:11:35] Completed lessons (3): 18, 758, 759
+[2026-02-18 10:11:35] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:11:35] Python API response: HTTP 200
+[2026-02-18 10:11:46] User 2: Found 3 quiz attempts.
+[2026-02-18 10:11:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:11:46] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:11:46] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:11:46] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 10:11:46] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 10:11:46] Completed lessons (3): 18, 758, 759
+[2026-02-18 10:11:46] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:11:46] Python API response: HTTP 200
+[2026-02-18 10:54:24] User 2: Found 3 quiz attempts.
+[2026-02-18 10:54:24] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 10:54:24] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 10:54:24] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 10:54:24] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 10:54:24] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 10:54:24] Completed lessons (3): 18, 758, 759
+[2026-02-18 10:54:24] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 10:54:24] Python API response: HTTP 200
+[2026-02-18 11:44:24] User 2: Found 3 quiz attempts.
+[2026-02-18 11:44:24] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 11:44:24] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 11:44:24] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 11:44:24] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 11:44:24] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 11:44:24] Completed lessons (3): 18, 758, 759
+[2026-02-18 11:44:24] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 11:44:24] Python API response: HTTP 200
+[2026-02-18 12:10:35] User 2: Found 3 quiz attempts.
+[2026-02-18 12:10:35] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 12:10:35] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 12:10:35] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 12:10:35] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 12:10:35] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 12:10:35] Completed lessons (3): 18, 758, 759
+[2026-02-18 12:10:35] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 12:10:35] Python API response: HTTP 200
+[2026-02-18 12:18:23] User 2: Found 3 quiz attempts.
+[2026-02-18 12:18:23] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 12:18:23] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 12:18:23] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 12:18:23] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 12:18:23] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 12:18:23] Completed lessons (3): 18, 758, 759
+[2026-02-18 12:18:23] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 12:18:23] Python API response: HTTP 200
+[2026-02-18 12:23:03] User 2: Found 3 quiz attempts.
+[2026-02-18 12:23:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 12:23:03] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 12:23:03] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 12:23:03] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 12:23:03] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 12:23:03] Completed lessons (3): 18, 758, 759
+[2026-02-18 12:23:03] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 12:23:03] Python API response: HTTP 200
+[2026-02-18 12:23:37] User 2: Found 3 quiz attempts.
+[2026-02-18 12:23:37] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-18 12:23:37] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-18 12:23:37] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-18 12:23:37] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-18 12:23:37] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-18 12:23:37] Completed lessons (3): 18, 758, 759
+[2026-02-18 12:23:37] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-18 12:23:37] Python API response: HTTP 200
