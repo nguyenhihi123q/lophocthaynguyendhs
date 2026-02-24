@@ -1124,3 +1124,343 @@
 [2026-02-22 12:29:24] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
 [2026-02-22 12:29:24] Final incorrect tags (3): for_loop, do_while, control_flow
 [2026-02-22 12:29:24] Python API response: HTTP 200
+[2026-02-24 03:42:15] User 2: Found 3 quiz attempts.
+[2026-02-24 03:42:15] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 03:42:15] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 03:42:15] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 03:42:15] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 03:42:15] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 03:42:15] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 03:42:15] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 03:42:17] Python API response: HTTP 0
+[2026-02-24 03:43:55] User 2: Found 3 quiz attempts.
+[2026-02-24 03:43:55] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 03:43:55] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 03:43:55] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 03:43:55] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 03:43:55] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 03:43:55] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 03:43:55] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 03:43:56] Python API response: HTTP 200
+[2026-02-24 04:15:50] User 2: Found 3 quiz attempts.
+[2026-02-24 04:15:50] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:15:50] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:15:50] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:15:50] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:15:50] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:15:50] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:15:50] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:15:51] Python API response: HTTP 200
+[2026-02-24 04:24:14] User 2: Found 3 quiz attempts.
+[2026-02-24 04:24:14] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:24:14] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:24:14] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:24:14] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:24:14] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:24:14] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:24:14] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:24:14] Python API response: HTTP 200
+[2026-02-24 04:24:23] User 2: Found 3 quiz attempts.
+[2026-02-24 04:24:23] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:24:23] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:24:23] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:24:23] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:24:23] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:24:23] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:24:23] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:24:23] Python API response: HTTP 200
+[2026-02-24 04:36:45] User 2: Found 3 quiz attempts.
+[2026-02-24 04:36:45] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:36:45] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:36:45] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:36:45] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:36:45] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:36:45] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:36:45] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:36:45] Python API response: HTTP 200
+[2026-02-24 04:44:30] User 2: Found 3 quiz attempts.
+[2026-02-24 04:44:30] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:44:30] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:44:30] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:44:30] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:44:30] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:44:30] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:44:30] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:44:30] Python API response: HTTP 200
+[2026-02-24 04:46:05] User 2: Found 3 quiz attempts.
+[2026-02-24 04:46:05] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:46:05] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:46:05] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:46:05] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:46:05] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:46:05] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:46:05] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:46:05] Python API response: HTTP 200
+[2026-02-24 04:46:36] User 2: Found 3 quiz attempts.
+[2026-02-24 04:46:36] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 04:46:36] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 04:46:36] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 04:46:36] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 04:46:36] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 04:46:36] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 04:46:36] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 04:46:36] Python API response: HTTP 200
+[2026-02-24 05:00:58] User 2: Found 3 quiz attempts.
+[2026-02-24 05:00:58] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 05:00:58] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 05:00:58] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 05:00:58] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 05:00:58] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 05:00:58] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 05:00:58] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 05:00:58] Python API response: HTTP 200
+[2026-02-24 05:04:59] User 2: Found 3 quiz attempts.
+[2026-02-24 05:04:59] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 05:04:59] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 05:04:59] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 05:04:59] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 05:04:59] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 05:04:59] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 05:04:59] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 05:04:59] Python API response: HTTP 200
+[2026-02-24 11:05:05] User 2: Found 3 quiz attempts.
+[2026-02-24 11:05:05] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:05:05] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:05:05] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:05:05] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:05:05] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:05:05] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:05:05] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:05:05] Python API response: HTTP 200
+[2026-02-24 11:05:30] User 2: Found 3 quiz attempts.
+[2026-02-24 11:05:30] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:05:30] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:05:30] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:05:30] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:05:30] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:05:30] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:05:30] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:05:31] Python API response: HTTP 200
+[2026-02-24 11:06:03] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:03] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:03] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:03] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:03] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:03] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:03] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:03] Python API response: HTTP 200
+[2026-02-24 11:06:13] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:13] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:13] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:13] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:13] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:13] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:13] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:13] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:14] Python API response: HTTP 200
+[2026-02-24 11:06:23] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:23] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:23] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:23] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:23] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:23] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:23] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:23] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:23] Python API response: HTTP 200
+[2026-02-24 11:06:25] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:25] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:25] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:25] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:25] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:25] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:25] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:25] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:25] Python API response: HTTP 200
+[2026-02-24 11:06:30] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:30] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:30] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:30] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:30] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:30] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:30] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:30] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:30] Python API response: HTTP 200
+[2026-02-24 11:06:34] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:34] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:34] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:34] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:34] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:34] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:34] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:34] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:35] Python API response: HTTP 200
+[2026-02-24 11:06:50] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:50] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:50] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:50] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:50] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:50] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:50] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:50] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:50] Python API response: HTTP 200
+[2026-02-24 11:06:52] User 2: Found 3 quiz attempts.
+[2026-02-24 11:06:52] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:06:52] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:06:52] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:06:52] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:06:52] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:06:52] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:06:52] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:06:52] Python API response: HTTP 200
+[2026-02-24 11:07:47] User 2: Found 3 quiz attempts.
+[2026-02-24 11:07:47] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:07:47] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:07:47] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:07:47] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:07:47] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:07:47] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:07:47] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:07:47] Python API response: HTTP 200
+[2026-02-24 11:07:54] User 2: Found 3 quiz attempts.
+[2026-02-24 11:07:54] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:07:54] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:07:54] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:07:54] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:07:54] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:07:54] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:07:54] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:07:55] Python API response: HTTP 200
+[2026-02-24 11:07:57] User 2: Found 3 quiz attempts.
+[2026-02-24 11:07:57] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:07:57] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:07:57] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:07:57] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:07:57] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:07:57] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:07:57] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:07:57] Python API response: HTTP 200
+[2026-02-24 11:22:43] User 2: Found 3 quiz attempts.
+[2026-02-24 11:22:43] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:22:43] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:22:43] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:22:43] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:22:43] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:22:43] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:22:43] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:22:43] Python API response: HTTP 200
+[2026-02-24 11:22:46] User 2: Found 3 quiz attempts.
+[2026-02-24 11:22:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:22:46] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:22:46] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:22:46] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:22:46] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:22:46] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:22:46] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:22:47] Python API response: HTTP 200
+[2026-02-24 11:22:49] User 2: Found 3 quiz attempts.
+[2026-02-24 11:22:49] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:22:49] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:22:49] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:22:49] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:22:49] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:22:49] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:22:49] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:22:49] Python API response: HTTP 200
+[2026-02-24 11:22:56] User 2: Found 3 quiz attempts.
+[2026-02-24 11:22:56] Quiz 'Kiểm Tra Năng Lực đầu vào': score=22.00000/25.00000 = 88% → PASSED
+[2026-02-24 11:22:56] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:22:56] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:22:56] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:22:56] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:22:56] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:22:56] Final incorrect tags (3): for_loop, do_while, control_flow
+[2026-02-24 11:22:56] Python API response: HTTP 200
+[2026-02-24 11:23:15] User 2: Found 2 quiz attempts.
+[2026-02-24 11:23:15] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:23:15] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:23:15] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:23:15] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:23:15] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:23:15] Final incorrect tags (0): 
+[2026-02-24 11:23:15] Python API response: HTTP 200
+[2026-02-24 11:47:46] User 2: Found 2 quiz attempts.
+[2026-02-24 11:47:46] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:47:46] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:47:46] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:47:46] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:47:46] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:47:46] Final incorrect tags (0): 
+[2026-02-24 11:47:46] Python API response: HTTP 200
+[2026-02-24 11:48:08] User 2: Found 2 quiz attempts.
+[2026-02-24 11:48:08] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:48:08] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:48:08] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:48:08] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:48:08] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:48:08] Final incorrect tags (0): 
+[2026-02-24 11:48:09] Python API response: HTTP 200
+[2026-02-24 11:48:39] User 2: Found 2 quiz attempts.
+[2026-02-24 11:48:39] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:48:39] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:48:39] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:48:39] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:48:39] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:48:39] Final incorrect tags (0): 
+[2026-02-24 11:48:39] Python API response: HTTP 200
+[2026-02-24 11:48:44] User 2: Found 2 quiz attempts.
+[2026-02-24 11:48:44] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:48:44] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:48:44] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:48:44] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:48:44] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:48:44] Final incorrect tags (0): 
+[2026-02-24 11:48:45] Python API response: HTTP 200
+[2026-02-24 11:48:52] User 2: Found 2 quiz attempts.
+[2026-02-24 11:48:52] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:48:52] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:48:52] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:48:52] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:48:52] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:48:52] Final incorrect tags (0): 
+[2026-02-24 11:48:52] Python API response: HTTP 200
+[2026-02-24 11:49:01] User 2: Found 2 quiz attempts.
+[2026-02-24 11:49:01] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:49:01] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:49:01] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:49:01] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:49:01] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:49:01] Final incorrect tags (0): 
+[2026-02-24 11:49:01] Python API response: HTTP 200
+[2026-02-24 11:51:20] User 2: Found 2 quiz attempts.
+[2026-02-24 11:51:20] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:51:20] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:51:20] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:51:20] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:51:20] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:51:20] Final incorrect tags (0): 
+[2026-02-24 11:51:21] Python API response: HTTP 200
+[2026-02-24 11:51:24] User 2: Found 2 quiz attempts.
+[2026-02-24 11:51:24] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 11:51:24] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 11:51:24] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 11:51:24] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 11:51:24] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 11:51:24] Final incorrect tags (0): 
+[2026-02-24 11:51:24] Python API response: HTTP 200
+[2026-02-24 12:02:00] User 2: Found 2 quiz attempts.
+[2026-02-24 12:02:00] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 12:02:00] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 12:02:00] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 12:02:00] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 12:02:00] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 12:02:00] Final incorrect tags (0): 
+[2026-02-24 12:02:00] Python API response: HTTP 200
+[2026-02-24 12:16:08] User 2: Found 2 quiz attempts.
+[2026-02-24 12:16:08] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-02-24 12:16:08] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-02-24 12:16:08] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-02-24 12:16:08] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-02-24 12:16:08] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-02-24 12:16:08] Final incorrect tags (0): 
+[2026-02-24 12:16:08] Python API response: HTTP 200

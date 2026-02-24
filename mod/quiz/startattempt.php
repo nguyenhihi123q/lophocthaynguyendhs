@@ -33,7 +33,11 @@ require_once(__DIR__ . '/../../config.php');
 require_once($CFG->dirroot . '/mod/quiz/locallib.php');
 
 // Get submitted parameters.
-$id = required_param('cmid', PARAM_INT); // Course module id
+$id = optional_param('cmid', 0, PARAM_INT); // Course module id
+if (empty($id)) {
+    redirect(new moodle_url('/'), get_string('missingparam', 'error', 'cmid'));
+}
+
 $forcenew = optional_param('forcenew', false, PARAM_BOOL); // Used to force a new preview
 $page = optional_param('page', -1, PARAM_INT); // Page to jump to in the attempt.
 
@@ -46,7 +50,9 @@ $PAGE->set_cacheable(false);
 
 // Check login and sesskey.
 require_login($quizobj->get_course(), false, $quizobj->get_cm());
-require_sesskey();
+if (!confirm_sesskey()) {
+    redirect($quizobj->view_url());
+}
 $PAGE->set_heading($quizobj->get_course()->fullname);
 
 // If no questions have been set up yet redirect to edit.php or display an error.
