@@ -149,4 +149,50 @@ if ($attemptobj->is_last_page($page)) {
     $nextpage = $page + 1;
 }
 
+// Preserve the exact scroll alignment chosen by the user across quiz pages
+$PAGE->requires->js_amd_inline("
+    require(['jquery'], function($) {
+        $(document).ready(function() {
+            if ('scrollRestoration' in history) {
+                history.scrollRestoration = 'manual';
+            }
+            
+            var storageKey = 'quiz_preferred_scroll_y';
+            var savedScroll = sessionStorage.getItem(storageKey);
+            
+            if (savedScroll !== null) {
+                $(window).scrollTop(parseInt(savedScroll, 10));
+            } else {
+                $(window).scrollTop(0);
+            }
+
+            $('#responseform').on('click keyup change', function() {
+                sessionStorage.setItem(storageKey, $(window).scrollTop());
+            });
+
+            var scrollTimer;
+            $(window).on('scroll', function() {
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(function() {
+                    var currentScroll = $(window).scrollTop();
+                    var nextBtnGrp = $('.submitbtns, .mod_quiz-next-nav, input[name=\'next\']').last();
+                    
+                    var isAtBottom = false;
+                    if (nextBtnGrp.length > 0) {
+                        var btnTop = nextBtnGrp.offset().top;
+                        var windowBottom = currentScroll + $(window).height();
+                        if (windowBottom > btnTop - 80) {
+                            isAtBottom = true;
+                        }
+                    }
+                    
+                    if (!isAtBottom) {
+                        sessionStorage.setItem(storageKey, currentScroll);
+                    }
+                }, 400);
+            });
+        });
+    });
+");
+
 echo $output->attempt_page($attemptobj, $page, $accessmanager, $messages, $slots, $id, $nextpage);
