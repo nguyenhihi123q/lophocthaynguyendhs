@@ -22,6 +22,7 @@ class local_giasutruong_external extends external_api {
         $params = self::validate_parameters(self::create_quiz_parameters(), 
             array('courseid'=>$courseid, 'sectionid'=>$sectionid, 'quizname'=>$quizname));
 
+        /*
         // 1. Tạo bản ghi Quiz mới trong Database
         $quiz = new stdClass();
         $quiz->course = $params['courseid'];
@@ -54,10 +55,11 @@ class local_giasutruong_external extends external_api {
 
         // 4. Xóa cache và làm mới giao diện khóa học
         rebuild_course_cache($params['courseid'], true);
+        */
 
         return array(
             'status' => 'success',
-            'message' => 'Đã tạo thành công Quiz ID: ' . $quizid
+            'message' => 'Đã giả lập gọi API thành công, nhưng logic tạo Quiz đã bị VÔ HIỆU HÓA (comment out)'
         );
     }
 

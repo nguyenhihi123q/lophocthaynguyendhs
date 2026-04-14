@@ -1044,14 +1044,13 @@ nav.navbar,
 .navbar .navbar-brand img,
 .navbar .navbar-brand .logo,
 .navbar .logo img {
-    filter: brightness(0) invert(1) !important;
-    max-height: 32px;
+    max-height: 50px;
     transition: all 0.3s ease;
 }
 
 .navbar .navbar-brand:hover img,
 .navbar .navbar-brand:hover .logo {
-    filter: brightness(0) invert(1) drop-shadow(0 1px 4px rgba(255, 255, 255, 0.4)) !important;
+    filter: drop-shadow(0 1px 4px rgba(255, 255, 255, 0.4)) !important;
 }
 
 /* ── HOVER EFFECTS ────────────────────────────────────────── */
@@ -1319,4 +1318,12 @@ nav.navbar,
         padding-top: 14px !important;
         margin-bottom: 24px !important;
     }
+}
+
+/* ── 🚫 HIDE NAVBAR GRADUATION ICON ──────────────────────── */
+.navbar-brand::before,
+a.navbar-brand.aabtn::before,
+a.navbar-brand.d-none.d-md-flex.align-items-center.m-0.mr-4.p-0.aabtn::before {
+    display: none !important;
+    content: none !important;
 }

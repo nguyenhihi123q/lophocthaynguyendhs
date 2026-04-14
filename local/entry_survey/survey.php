@@ -21,7 +21,7 @@ $PAGE->requires->css('/local/entry_survey/styles/survey.css');
 // Check if already completed
 $responses = local_entry_survey_get_responses($USER->id);
 if ($responses && $responses->completed == 1) {
-    redirect(new moodle_url('/my/'), get_string('surveycompleted', 'local_entry_survey'));
+    redirect(new moodle_url('/local/entry_survey/complete.php'));
 }
 
 // Process form submission
