@@ -2490,3 +2490,864 @@
 [2026-04-20 17:19:33] Completed lessons (0): 
 [2026-04-20 17:19:33] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
 [2026-04-20 17:19:36] Python API response: HTTP 0
+[2026-04-21 15:19:39] User 2: Found 2 quiz attempts.
+[2026-04-21 15:19:39] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:19:39] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:19:39] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:19:39] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:19:39] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:19:39] Final incorrect tags (0): 
+[2026-04-21 15:19:41] Python API response: HTTP 0
+[2026-04-21 15:20:13] User 123: Found 1 quiz attempts.
+[2026-04-21 15:20:13] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:20:13] Completed lessons (0): 
+[2026-04-21 15:20:13] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:20:13] Python API response: HTTP 200
+[2026-04-21 15:21:39] User 123: Found 1 quiz attempts.
+[2026-04-21 15:21:39] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:21:39] Completed lessons (0): 
+[2026-04-21 15:21:39] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:21:39] Python API response: HTTP 200
+[2026-04-21 15:21:50] User 123: Found 1 quiz attempts.
+[2026-04-21 15:21:50] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:21:50] Completed lessons (0): 
+[2026-04-21 15:21:50] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:21:50] Python API response: HTTP 200
+[2026-04-21 15:25:32] User 123: Found 1 quiz attempts.
+[2026-04-21 15:25:32] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:25:32] Completed lessons (0): 
+[2026-04-21 15:25:32] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:25:33] Python API response: HTTP 200
+[2026-04-21 15:25:42] User 123: Found 1 quiz attempts.
+[2026-04-21 15:25:42] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:25:42] Completed lessons (0): 
+[2026-04-21 15:25:42] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:25:42] Python API response: HTTP 200
+[2026-04-21 15:31:59] User 2: Found 2 quiz attempts.
+[2026-04-21 15:31:59] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:31:59] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:31:59] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:31:59] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:31:59] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:31:59] Final incorrect tags (0): 
+[2026-04-21 15:31:59] Python API response: HTTP 200
+[2026-04-21 15:32:21] User 2: Found 2 quiz attempts.
+[2026-04-21 15:32:21] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:32:21] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:32:21] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:32:21] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:32:21] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:32:21] Final incorrect tags (0): 
+[2026-04-21 15:32:21] Python API response: HTTP 200
+[2026-04-21 15:32:36] User 2: Found 2 quiz attempts.
+[2026-04-21 15:32:36] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:32:36] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:32:36] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:32:36] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:32:36] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:32:36] Final incorrect tags (0): 
+[2026-04-21 15:32:37] Python API response: HTTP 200
+[2026-04-21 15:32:51] User 2: Found 2 quiz attempts.
+[2026-04-21 15:32:51] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:32:51] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:32:51] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:32:51] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:32:51] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:32:51] Final incorrect tags (0): 
+[2026-04-21 15:32:51] Python API response: HTTP 200
+[2026-04-21 15:33:10] User 2: Found 2 quiz attempts.
+[2026-04-21 15:33:10] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:33:10] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:33:10] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:33:10] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:33:10] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:33:10] Final incorrect tags (0): 
+[2026-04-21 15:33:10] Python API response: HTTP 200
+[2026-04-21 15:33:22] User 2: Found 2 quiz attempts.
+[2026-04-21 15:33:22] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:33:22] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:33:22] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:33:22] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:33:22] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:33:22] Final incorrect tags (0): 
+[2026-04-21 15:33:22] Python API response: HTTP 200
+[2026-04-21 15:33:32] User 2: Found 2 quiz attempts.
+[2026-04-21 15:33:32] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:33:32] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:33:33] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:33:33] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:33:33] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:33:33] Final incorrect tags (0): 
+[2026-04-21 15:33:33] Python API response: HTTP 200
+[2026-04-21 15:33:48] User 2: Found 2 quiz attempts.
+[2026-04-21 15:33:48] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:33:48] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:33:48] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:33:48] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:33:48] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:33:48] Final incorrect tags (0): 
+[2026-04-21 15:33:48] Python API response: HTTP 200
+[2026-04-21 15:36:18] User 2: Found 2 quiz attempts.
+[2026-04-21 15:36:18] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:36:18] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:36:18] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:36:18] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:36:18] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:36:18] Final incorrect tags (0): 
+[2026-04-21 15:36:18] Python API response: HTTP 200
+[2026-04-21 15:37:05] User 2: Found 2 quiz attempts.
+[2026-04-21 15:37:05] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:37:05] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:37:05] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:37:05] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:37:05] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:37:05] Final incorrect tags (0): 
+[2026-04-21 15:37:06] Python API response: HTTP 200
+[2026-04-21 15:42:55] User 123: Found 1 quiz attempts.
+[2026-04-21 15:42:55] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:42:55] Completed lessons (0): 
+[2026-04-21 15:42:55] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:42:56] Python API response: HTTP 200
+[2026-04-21 15:43:12] User 123: Found 1 quiz attempts.
+[2026-04-21 15:43:12] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:43:12] Completed lessons (0): 
+[2026-04-21 15:43:12] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:43:12] Python API response: HTTP 200
+[2026-04-21 15:43:16] User 123: Found 1 quiz attempts.
+[2026-04-21 15:43:16] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:43:16] Completed lessons (0): 
+[2026-04-21 15:43:16] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:43:16] Python API response: HTTP 200
+[2026-04-21 15:43:45] User 123: Found 1 quiz attempts.
+[2026-04-21 15:43:45] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:43:45] Completed lessons (0): 
+[2026-04-21 15:43:45] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:43:46] Python API response: HTTP 200
+[2026-04-21 15:44:30] User 123: Found 1 quiz attempts.
+[2026-04-21 15:44:30] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:44:30] Completed lessons (0): 
+[2026-04-21 15:44:30] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:44:31] Python API response: HTTP 200
+[2026-04-21 15:44:46] User 123: Found 1 quiz attempts.
+[2026-04-21 15:44:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:44:46] Completed lessons (0): 
+[2026-04-21 15:44:46] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:44:47] Python API response: HTTP 200
+[2026-04-21 15:45:23] User 123: Found 1 quiz attempts.
+[2026-04-21 15:45:23] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:45:23] Completed lessons (0): 
+[2026-04-21 15:45:23] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:45:23] Python API response: HTTP 200
+[2026-04-21 15:47:32] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:32] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:32] Completed lessons (1): 7
+[2026-04-21 15:47:32] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:32] Python API response: HTTP 200
+[2026-04-21 15:47:36] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:36] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:36] Completed lessons (2): 7, 8
+[2026-04-21 15:47:36] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:36] Python API response: HTTP 200
+[2026-04-21 15:47:39] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:39] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:39] Completed lessons (3): 7, 8, 9
+[2026-04-21 15:47:39] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:39] Python API response: HTTP 200
+[2026-04-21 15:47:43] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:43] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:43] Completed lessons (4): 7, 8, 9, 10
+[2026-04-21 15:47:43] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:43] Python API response: HTTP 200
+[2026-04-21 15:47:46] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:46] Completed lessons (5): 7, 8, 9, 10, 12
+[2026-04-21 15:47:46] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:46] Python API response: HTTP 200
+[2026-04-21 15:47:50] User 123: Found 1 quiz attempts.
+[2026-04-21 15:47:50] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:47:50] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 15:47:50] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:47:50] Python API response: HTTP 200
+[2026-04-21 15:48:03] User 123: Found 1 quiz attempts.
+[2026-04-21 15:48:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:48:03] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 15:48:03] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:48:03] Python API response: HTTP 200
+[2026-04-21 15:48:05] User 123: Found 1 quiz attempts.
+[2026-04-21 15:48:05] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:48:05] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 15:48:05] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:48:06] Python API response: HTTP 200
+[2026-04-21 15:48:21] User 123: Found 1 quiz attempts.
+[2026-04-21 15:48:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:48:21] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 15:48:21] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:48:21] Python API response: HTTP 200
+[2026-04-21 15:48:28] User 123: Found 1 quiz attempts.
+[2026-04-21 15:48:28] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 15:48:28] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 15:48:28] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 15:48:28] Python API response: HTTP 200
+[2026-04-21 15:53:54] User 2: Found 2 quiz attempts.
+[2026-04-21 15:53:54] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:53:54] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:53:54] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:53:54] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:53:54] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:53:54] Final incorrect tags (0): 
+[2026-04-21 15:53:54] Python API response: HTTP 200
+[2026-04-21 15:54:00] User 2: Found 2 quiz attempts.
+[2026-04-21 15:54:00] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:54:00] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:54:00] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:54:00] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:54:00] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:54:00] Final incorrect tags (0): 
+[2026-04-21 15:54:00] Python API response: HTTP 200
+[2026-04-21 15:55:21] User 2: Found 2 quiz attempts.
+[2026-04-21 15:55:21] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:55:21] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:55:21] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:55:21] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:55:21] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:55:21] Final incorrect tags (0): 
+[2026-04-21 15:55:21] Python API response: HTTP 200
+[2026-04-21 15:55:30] User 2: Found 2 quiz attempts.
+[2026-04-21 15:55:30] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:55:30] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:55:30] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:55:30] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:55:30] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:55:30] Final incorrect tags (0): 
+[2026-04-21 15:55:31] Python API response: HTTP 200
+[2026-04-21 15:57:26] User 2: Found 2 quiz attempts.
+[2026-04-21 15:57:26] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:57:26] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:57:26] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:57:26] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:57:26] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:57:26] Final incorrect tags (0): 
+[2026-04-21 15:57:27] Python API response: HTTP 200
+[2026-04-21 15:57:37] User 2: Found 2 quiz attempts.
+[2026-04-21 15:57:37] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:57:37] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:57:37] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:57:37] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:57:37] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:57:37] Final incorrect tags (0): 
+[2026-04-21 15:57:37] Python API response: HTTP 200
+[2026-04-21 15:58:53] User 2: Found 2 quiz attempts.
+[2026-04-21 15:58:53] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:58:53] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:58:53] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:58:53] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:58:53] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:58:53] Final incorrect tags (0): 
+[2026-04-21 15:58:53] Python API response: HTTP 200
+[2026-04-21 15:59:13] User 2: Found 2 quiz attempts.
+[2026-04-21 15:59:13] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:59:13] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:59:13] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:59:13] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:59:13] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:59:13] Final incorrect tags (0): 
+[2026-04-21 15:59:13] Python API response: HTTP 200
+[2026-04-21 15:59:58] User 2: Found 2 quiz attempts.
+[2026-04-21 15:59:58] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 15:59:58] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 15:59:58] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 15:59:58] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 15:59:58] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 15:59:58] Final incorrect tags (0): 
+[2026-04-21 15:59:58] Python API response: HTTP 200
+[2026-04-21 16:01:44] User 2: Found 2 quiz attempts.
+[2026-04-21 16:01:44] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:01:44] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:01:44] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:01:44] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:01:44] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:01:44] Final incorrect tags (0): 
+[2026-04-21 16:01:44] Python API response: HTTP 200
+[2026-04-21 16:01:48] User 2: Found 2 quiz attempts.
+[2026-04-21 16:01:48] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:01:48] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:01:48] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:01:48] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:01:48] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:01:48] Final incorrect tags (0): 
+[2026-04-21 16:01:48] Python API response: HTTP 200
+[2026-04-21 16:02:01] User 2: Found 2 quiz attempts.
+[2026-04-21 16:02:01] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:02:01] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:02:01] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:02:01] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:02:01] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:02:01] Final incorrect tags (0): 
+[2026-04-21 16:02:02] Python API response: HTTP 200
+[2026-04-21 16:02:57] User 2: Found 2 quiz attempts.
+[2026-04-21 16:02:57] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:02:57] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:02:57] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:02:57] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:02:57] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:02:57] Final incorrect tags (0): 
+[2026-04-21 16:02:57] Python API response: HTTP 200
+[2026-04-21 16:03:02] User 2: Found 2 quiz attempts.
+[2026-04-21 16:03:02] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:03:02] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:03:02] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:03:02] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:03:02] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:03:02] Final incorrect tags (0): 
+[2026-04-21 16:03:02] Python API response: HTTP 200
+[2026-04-21 16:05:37] User 2: Found 2 quiz attempts.
+[2026-04-21 16:05:37] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:05:37] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:05:37] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:05:37] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:05:37] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:05:37] Final incorrect tags (0): 
+[2026-04-21 16:05:37] Python API response: HTTP 200
+[2026-04-21 16:06:08] User 2: Found 2 quiz attempts.
+[2026-04-21 16:06:08] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:06:08] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:06:08] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:06:08] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:06:08] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:06:08] Final incorrect tags (0): 
+[2026-04-21 16:06:08] Python API response: HTTP 200
+[2026-04-21 16:07:44] User 123: Found 1 quiz attempts.
+[2026-04-21 16:07:44] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:07:44] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:07:44] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:07:45] Python API response: HTTP 200
+[2026-04-21 16:07:51] User 123: Found 1 quiz attempts.
+[2026-04-21 16:07:51] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:07:51] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:07:51] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:07:51] Python API response: HTTP 200
+[2026-04-21 16:11:45] User 123: Found 1 quiz attempts.
+[2026-04-21 16:11:45] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:11:46] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:11:46] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:11:46] Python API response: HTTP 200
+[2026-04-21 16:13:33] User 123: Found 1 quiz attempts.
+[2026-04-21 16:13:33] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:13:33] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:13:33] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:13:33] Python API response: HTTP 200
+[2026-04-21 16:13:49] User 123: Found 1 quiz attempts.
+[2026-04-21 16:13:49] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:13:49] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:13:49] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:13:49] Python API response: HTTP 200
+[2026-04-21 16:14:56] User 123: Found 1 quiz attempts.
+[2026-04-21 16:14:56] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:14:56] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:14:56] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:14:56] Python API response: HTTP 200
+[2026-04-21 16:15:11] User 123: Found 1 quiz attempts.
+[2026-04-21 16:15:11] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:15:11] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:15:11] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:15:11] Python API response: HTTP 200
+[2026-04-21 16:15:23] User 123: Found 1 quiz attempts.
+[2026-04-21 16:15:23] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:15:23] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:15:23] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:15:23] Python API response: HTTP 200
+[2026-04-21 16:16:06] User 123: Found 1 quiz attempts.
+[2026-04-21 16:16:06] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:16:06] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:16:06] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:16:06] Python API response: HTTP 200
+[2026-04-21 16:16:48] User 123: Found 1 quiz attempts.
+[2026-04-21 16:16:48] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:16:48] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:16:48] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:16:48] Python API response: HTTP 200
+[2026-04-21 16:17:54] User 123: Found 1 quiz attempts.
+[2026-04-21 16:17:54] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:17:54] Completed lessons (6): 7, 8, 9, 10, 12, 13
+[2026-04-21 16:17:54] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:17:55] Python API response: HTTP 200
+[2026-04-21 16:18:17] User 123: Found 1 quiz attempts.
+[2026-04-21 16:18:17] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:18:17] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:18:17] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:18:17] Python API response: HTTP 200
+[2026-04-21 16:18:39] User 123: Found 1 quiz attempts.
+[2026-04-21 16:18:39] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:18:39] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:18:39] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:18:39] Python API response: HTTP 200
+[2026-04-21 16:21:27] User 123: Found 1 quiz attempts.
+[2026-04-21 16:21:27] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:21:27] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:21:27] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:21:27] Python API response: HTTP 200
+[2026-04-21 16:22:02] User 123: Found 1 quiz attempts.
+[2026-04-21 16:22:02] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:22:02] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:22:02] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:22:03] Python API response: HTTP 200
+[2026-04-21 16:23:14] User 123: Found 1 quiz attempts.
+[2026-04-21 16:23:14] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:23:14] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:23:14] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:23:14] Python API response: HTTP 200
+[2026-04-21 16:27:32] User 123: Found 1 quiz attempts.
+[2026-04-21 16:27:32] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:27:32] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:27:32] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:27:32] Python API response: HTTP 200
+[2026-04-21 16:27:46] User 123: Found 1 quiz attempts.
+[2026-04-21 16:27:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:27:46] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:27:46] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:27:46] Python API response: HTTP 200
+[2026-04-21 16:28:55] User 123: Found 1 quiz attempts.
+[2026-04-21 16:28:55] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:28:55] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:28:55] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:28:56] Python API response: HTTP 200
+[2026-04-21 16:29:09] User 123: Found 1 quiz attempts.
+[2026-04-21 16:29:09] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:29:09] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:29:09] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:29:10] Python API response: HTTP 200
+[2026-04-21 16:30:21] User 123: Found 1 quiz attempts.
+[2026-04-21 16:30:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:30:21] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:30:21] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:30:21] Python API response: HTTP 200
+[2026-04-21 16:31:03] User 123: Found 1 quiz attempts.
+[2026-04-21 16:31:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:31:03] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:31:03] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:31:04] Python API response: HTTP 200
+[2026-04-21 16:31:40] User 123: Found 1 quiz attempts.
+[2026-04-21 16:31:40] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:31:40] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:31:40] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:31:40] Python API response: HTTP 200
+[2026-04-21 16:34:00] User 2: Found 2 quiz attempts.
+[2026-04-21 16:34:00] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:34:00] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:34:00] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:34:00] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:34:00] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:34:00] Final incorrect tags (0): 
+[2026-04-21 16:34:00] Python API response: HTTP 200
+[2026-04-21 16:34:58] User 2: Found 2 quiz attempts.
+[2026-04-21 16:34:58] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 16:34:58] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 16:34:58] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 16:34:58] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 16:34:58] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 16:34:58] Final incorrect tags (0): 
+[2026-04-21 16:34:59] Python API response: HTTP 200
+[2026-04-21 16:35:13] User 123: Found 1 quiz attempts.
+[2026-04-21 16:35:13] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:35:13] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:35:13] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:35:13] Python API response: HTTP 200
+[2026-04-21 16:38:06] User 123: Found 1 quiz attempts.
+[2026-04-21 16:38:06] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:38:06] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:38:06] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:38:07] Python API response: HTTP 200
+[2026-04-21 16:38:53] User 123: Found 1 quiz attempts.
+[2026-04-21 16:38:53] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:38:53] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:38:53] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:38:53] Python API response: HTTP 200
+[2026-04-21 16:38:59] User 123: Found 1 quiz attempts.
+[2026-04-21 16:38:59] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:38:59] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:38:59] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:38:59] Python API response: HTTP 200
+[2026-04-21 16:39:04] User 123: Found 1 quiz attempts.
+[2026-04-21 16:39:04] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:39:05] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:39:05] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:39:05] Python API response: HTTP 200
+[2026-04-21 16:39:09] User 123: Found 1 quiz attempts.
+[2026-04-21 16:39:09] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:39:09] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:39:09] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:39:10] Python API response: HTTP 200
+[2026-04-21 16:40:02] User 123: Found 1 quiz attempts.
+[2026-04-21 16:40:02] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:40:02] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:40:02] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:40:02] Python API response: HTTP 200
+[2026-04-21 16:40:21] User 123: Found 1 quiz attempts.
+[2026-04-21 16:40:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:40:21] Completed lessons (7): 7, 8, 9, 10, 12, 13, 17
+[2026-04-21 16:40:21] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:40:21] Python API response: HTTP 200
+[2026-04-21 16:40:38] User 123: Found 1 quiz attempts.
+[2026-04-21 16:40:38] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:40:38] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:40:38] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:40:38] Python API response: HTTP 200
+[2026-04-21 16:40:43] User 123: Found 1 quiz attempts.
+[2026-04-21 16:40:43] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:40:43] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:40:43] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:40:43] Python API response: HTTP 200
+[2026-04-21 16:41:01] User 123: Found 1 quiz attempts.
+[2026-04-21 16:41:01] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:41:01] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:41:01] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:41:01] Python API response: HTTP 200
+[2026-04-21 16:41:05] User 123: Found 1 quiz attempts.
+[2026-04-21 16:41:05] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:41:05] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:41:05] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:41:06] Python API response: HTTP 200
+[2026-04-21 16:41:12] User 123: Found 1 quiz attempts.
+[2026-04-21 16:41:12] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:41:12] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:41:12] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:41:12] Python API response: HTTP 200
+[2026-04-21 16:42:17] User 123: Found 1 quiz attempts.
+[2026-04-21 16:42:17] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:42:17] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:42:17] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:42:18] Python API response: HTTP 200
+[2026-04-21 16:42:34] User 123: Found 1 quiz attempts.
+[2026-04-21 16:42:34] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:42:34] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:42:34] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:42:34] Python API response: HTTP 200
+[2026-04-21 16:42:44] User 123: Found 1 quiz attempts.
+[2026-04-21 16:42:44] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:42:44] Completed lessons (8): 7, 8, 9, 10, 12, 13, 14, 17
+[2026-04-21 16:42:44] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:42:45] Python API response: HTTP 200
+[2026-04-21 16:42:56] User 123: Found 1 quiz attempts.
+[2026-04-21 16:42:56] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:42:56] Completed lessons (9): 7, 8, 9, 10, 12, 13, 14, 15, 17
+[2026-04-21 16:42:56] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:42:56] Python API response: HTTP 200
+[2026-04-21 16:43:02] User 123: Found 1 quiz attempts.
+[2026-04-21 16:43:02] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:43:02] Completed lessons (9): 7, 8, 9, 10, 12, 13, 14, 15, 17
+[2026-04-21 16:43:02] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:43:02] Python API response: HTTP 200
+[2026-04-21 16:43:06] User 123: Found 1 quiz attempts.
+[2026-04-21 16:43:06] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:43:06] Completed lessons (9): 7, 8, 9, 10, 12, 13, 14, 15, 17
+[2026-04-21 16:43:06] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:43:06] Python API response: HTTP 200
+[2026-04-21 16:43:56] User 123: Found 1 quiz attempts.
+[2026-04-21 16:43:56] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:43:56] Completed lessons (9): 7, 8, 9, 10, 12, 13, 14, 15, 17
+[2026-04-21 16:43:56] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:43:56] Python API response: HTTP 200
+[2026-04-21 16:45:05] User 123: Found 1 quiz attempts.
+[2026-04-21 16:45:05] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:45:05] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:45:05] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:45:05] Python API response: HTTP 200
+[2026-04-21 16:45:22] User 123: Found 1 quiz attempts.
+[2026-04-21 16:45:22] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:45:22] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:45:22] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:45:22] Python API response: HTTP 200
+[2026-04-21 16:47:08] User 123: Found 1 quiz attempts.
+[2026-04-21 16:47:08] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:47:08] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:47:08] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:47:08] Python API response: HTTP 200
+[2026-04-21 16:49:31] User 123: Found 1 quiz attempts.
+[2026-04-21 16:49:31] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:49:31] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:49:31] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:49:31] Python API response: HTTP 200
+[2026-04-21 16:50:45] User 123: Found 1 quiz attempts.
+[2026-04-21 16:50:45] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:50:45] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:50:45] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:50:46] Python API response: HTTP 200
+[2026-04-21 16:51:02] User 123: Found 1 quiz attempts.
+[2026-04-21 16:51:02] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:51:02] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:51:02] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:51:02] Python API response: HTTP 200
+[2026-04-21 16:52:48] User 123: Found 1 quiz attempts.
+[2026-04-21 16:52:48] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:52:48] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:52:48] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:52:48] Python API response: HTTP 200
+[2026-04-21 16:53:21] User 123: Found 1 quiz attempts.
+[2026-04-21 16:53:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:53:21] Completed lessons (10): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18
+[2026-04-21 16:53:21] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:53:21] Python API response: HTTP 200
+[2026-04-21 16:54:12] User 123: Found 1 quiz attempts.
+[2026-04-21 16:54:12] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:54:12] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:54:12] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:54:12] Python API response: HTTP 200
+[2026-04-21 16:54:41] User 123: Found 1 quiz attempts.
+[2026-04-21 16:54:41] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:54:41] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:54:41] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:54:41] Python API response: HTTP 200
+[2026-04-21 16:55:31] User 123: Found 1 quiz attempts.
+[2026-04-21 16:55:31] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:55:31] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:55:31] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:55:31] Python API response: HTTP 200
+[2026-04-21 16:56:15] User 123: Found 1 quiz attempts.
+[2026-04-21 16:56:15] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:56:15] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:56:15] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:56:15] Python API response: HTTP 200
+[2026-04-21 16:56:35] User 123: Found 1 quiz attempts.
+[2026-04-21 16:56:35] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:56:35] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:56:35] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:56:35] Python API response: HTTP 200
+[2026-04-21 16:57:44] User 123: Found 1 quiz attempts.
+[2026-04-21 16:57:44] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 16:57:44] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 16:57:44] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 16:57:44] Python API response: HTTP 200
+[2026-04-21 17:01:29] User 123: Found 1 quiz attempts.
+[2026-04-21 17:01:29] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:01:29] Completed lessons (11): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19
+[2026-04-21 17:01:29] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:01:29] Python API response: HTTP 200
+[2026-04-21 17:02:10] User 123: Found 1 quiz attempts.
+[2026-04-21 17:02:10] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:02:10] Completed lessons (12): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20
+[2026-04-21 17:02:10] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:02:10] Python API response: HTTP 200
+[2026-04-21 17:02:28] User 123: Found 1 quiz attempts.
+[2026-04-21 17:02:28] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:02:28] Completed lessons (12): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20
+[2026-04-21 17:02:28] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:02:28] Python API response: HTTP 200
+[2026-04-21 17:02:37] User 123: Found 1 quiz attempts.
+[2026-04-21 17:02:37] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:02:37] Completed lessons (12): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20
+[2026-04-21 17:02:37] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:02:37] Python API response: HTTP 200
+[2026-04-21 17:02:57] User 123: Found 1 quiz attempts.
+[2026-04-21 17:02:57] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:02:57] Completed lessons (12): 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 20
+[2026-04-21 17:02:57] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:02:58] Python API response: HTTP 200
+[2026-04-21 17:03:46] User 123: Found 1 quiz attempts.
+[2026-04-21 17:03:46] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:03:46] Completed lessons (13): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
+[2026-04-21 17:03:46] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:03:46] Python API response: HTTP 200
+[2026-04-21 17:03:51] User 123: Found 1 quiz attempts.
+[2026-04-21 17:03:51] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:03:51] Completed lessons (13): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
+[2026-04-21 17:03:51] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:03:52] Python API response: HTTP 200
+[2026-04-21 17:03:55] User 123: Found 1 quiz attempts.
+[2026-04-21 17:03:55] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:03:55] Completed lessons (13): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
+[2026-04-21 17:03:55] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:03:56] Python API response: HTTP 200
+[2026-04-21 17:04:09] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:09] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:09] Completed lessons (13): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
+[2026-04-21 17:04:09] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:10] Python API response: HTTP 200
+[2026-04-21 17:04:20] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:20] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:20] Completed lessons (14): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
+[2026-04-21 17:04:20] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:20] Python API response: HTTP 200
+[2026-04-21 17:04:24] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:24] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:24] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-21 17:04:24] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:24] Python API response: HTTP 200
+[2026-04-21 17:04:28] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:28] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:28] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-21 17:04:28] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:28] Python API response: HTTP 200
+[2026-04-21 17:04:33] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:33] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:33] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-21 17:04:33] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:33] Python API response: HTTP 200
+[2026-04-21 17:04:56] User 123: Found 1 quiz attempts.
+[2026-04-21 17:04:56] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:04:56] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-21 17:04:56] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:04:57] Python API response: HTTP 200
+[2026-04-21 17:06:07] User 123: Found 1 quiz attempts.
+[2026-04-21 17:06:07] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-21 17:06:07] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-21 17:06:07] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-21 17:06:08] Python API response: HTTP 200
+[2026-04-21 17:06:11] User 2: Found 2 quiz attempts.
+[2026-04-21 17:06:11] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-21 17:06:11] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-21 17:06:11] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-21 17:06:11] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-21 17:06:11] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-21 17:06:11] Final incorrect tags (0): 
+[2026-04-21 17:06:11] Python API response: HTTP 200
+[2026-04-22 12:22:13] User 2: Found 2 quiz attempts.
+[2026-04-22 12:22:13] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 12:22:13] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 12:22:13] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 12:22:13] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 12:22:13] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 12:22:13] Final incorrect tags (0): 
+[2026-04-22 12:22:16] Python API response: HTTP 0
+[2026-04-22 12:22:44] User 2: Found 2 quiz attempts.
+[2026-04-22 12:22:44] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 12:22:44] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 12:22:44] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 12:22:44] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 12:22:44] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 12:22:44] Final incorrect tags (0): 
+[2026-04-22 12:22:45] Python API response: HTTP 200
+[2026-04-22 12:22:47] User 2: Found 2 quiz attempts.
+[2026-04-22 12:22:47] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 12:22:47] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 12:22:47] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 12:22:47] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 12:22:47] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 12:22:47] Final incorrect tags (0): 
+[2026-04-22 12:22:48] Python API response: HTTP 200
+[2026-04-22 12:23:37] User 123: Found 1 quiz attempts.
+[2026-04-22 12:23:37] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:23:37] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-22 12:23:37] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:23:37] Python API response: HTTP 200
+[2026-04-22 12:23:53] User 123: Found 1 quiz attempts.
+[2026-04-22 12:23:53] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:23:53] Completed lessons (15): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22
+[2026-04-22 12:23:53] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:23:53] Python API response: HTTP 200
+[2026-04-22 12:24:03] User 123: Found 1 quiz attempts.
+[2026-04-22 12:24:03] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:24:03] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 12:24:03] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:24:04] Python API response: HTTP 200
+[2026-04-22 12:29:16] User 123: Found 1 quiz attempts.
+[2026-04-22 12:29:16] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:29:16] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 12:29:16] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:29:16] Python API response: HTTP 200
+[2026-04-22 12:35:07] User 123: Found 1 quiz attempts.
+[2026-04-22 12:35:07] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:35:07] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 12:35:07] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:35:07] Python API response: HTTP 200
+[2026-04-22 12:52:34] User 123: Found 1 quiz attempts.
+[2026-04-22 12:52:34] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:52:34] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 12:52:34] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:52:34] Python API response: HTTP 200
+[2026-04-22 12:57:36] User 123: Found 1 quiz attempts.
+[2026-04-22 12:57:36] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 12:57:36] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 12:57:36] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 12:57:36] Python API response: HTTP 200
+[2026-04-22 13:01:55] User 2: Found 2 quiz attempts.
+[2026-04-22 13:01:55] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 13:01:55] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 13:01:55] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 13:01:55] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 13:01:55] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 13:01:55] Final incorrect tags (0): 
+[2026-04-22 13:01:56] Python API response: HTTP 200
+[2026-04-22 13:10:16] User 2: Found 2 quiz attempts.
+[2026-04-22 13:10:16] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 13:10:16] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 13:10:16] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 13:10:16] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 13:10:16] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 13:10:16] Final incorrect tags (0): 
+[2026-04-22 13:10:16] Python API response: HTTP 200
+[2026-04-22 13:26:33] User 2: Found 2 quiz attempts.
+[2026-04-22 13:26:33] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 13:26:33] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 13:26:33] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 13:26:33] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 13:26:33] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 13:26:33] Final incorrect tags (0): 
+[2026-04-22 13:26:33] Python API response: HTTP 200
+[2026-04-22 13:29:36] User 123: Found 1 quiz attempts.
+[2026-04-22 13:29:36] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:29:36] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 13:29:36] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:29:37] Python API response: HTTP 200
+[2026-04-22 13:29:51] User 123: Found 1 quiz attempts.
+[2026-04-22 13:29:51] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:29:51] Completed lessons (16): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23
+[2026-04-22 13:29:51] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:29:51] Python API response: HTTP 200
+[2026-04-22 13:30:04] User 123: Found 1 quiz attempts.
+[2026-04-22 13:30:04] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:30:04] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:30:04] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:30:04] Python API response: HTTP 200
+[2026-04-22 13:30:15] User 123: Found 1 quiz attempts.
+[2026-04-22 13:30:15] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:30:16] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:30:16] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:30:16] Python API response: HTTP 200
+[2026-04-22 13:49:52] User 123: Found 1 quiz attempts.
+[2026-04-22 13:49:52] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:49:52] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:49:52] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:49:52] Python API response: HTTP 200
+[2026-04-22 13:50:00] User 123: Found 1 quiz attempts.
+[2026-04-22 13:50:00] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:50:00] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:50:00] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:50:00] Python API response: HTTP 200
+[2026-04-22 13:50:12] User 123: Found 1 quiz attempts.
+[2026-04-22 13:50:12] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:50:12] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:50:12] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:50:12] Python API response: HTTP 200
+[2026-04-22 13:51:42] User 123: Found 1 quiz attempts.
+[2026-04-22 13:51:42] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:51:42] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:51:42] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:51:42] Python API response: HTTP 200
+[2026-04-22 13:52:21] User 123: Found 1 quiz attempts.
+[2026-04-22 13:52:21] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:52:21] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:52:21] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:52:21] Python API response: HTTP 200
+[2026-04-22 13:54:01] User 123: Found 1 quiz attempts.
+[2026-04-22 13:54:01] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:54:01] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:54:01] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:54:01] Python API response: HTTP 200
+[2026-04-22 13:55:42] User 123: Found 1 quiz attempts.
+[2026-04-22 13:55:42] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 13:55:42] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 13:55:42] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 13:55:42] Python API response: HTTP 200
+[2026-04-22 15:11:36] User 2: Found 2 quiz attempts.
+[2026-04-22 15:11:36] Quiz 'bài test bài Vòng lặp While': score=7.00000/8.00000 = 88% → PASSED
+[2026-04-22 15:11:36] ★ PASSED quiz cmid=758 added to completed_lessons
+[2026-04-22 15:11:36] Quiz 'bài test bài Vòng do...While': score=5.00000/8.00000 = 63% → PASSED
+[2026-04-22 15:11:36] ★ PASSED quiz cmid=759 added to completed_lessons
+[2026-04-22 15:11:36] Completed lessons (10): 7, 8, 9, 10, 12, 13, 18, 120, 758, 759
+[2026-04-22 15:11:36] Final incorrect tags (0): 
+[2026-04-22 15:11:36] Python API response: HTTP 200
+[2026-04-22 15:16:28] User 123: Found 1 quiz attempts.
+[2026-04-22 15:16:28] Quiz 'Kiểm Tra Năng Lực đầu vào': score=4.00000/25.00000 = 16% → FAILED
+[2026-04-22 15:16:28] Completed lessons (17): 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+[2026-04-22 15:16:28] Final incorrect tags (28): if_else, conditionals, switch_case, control_flow, arithmetic, operators, ternary, loops, for_loop, do_while, arrays, indexing, access, functions, reference, scope, pointers, dereference, nullptr, strings, c_strings, comparison, user_defined_types, structs, files, file_io, libraries, writing
+[2026-04-22 15:16:31] Python API response: HTTP 0

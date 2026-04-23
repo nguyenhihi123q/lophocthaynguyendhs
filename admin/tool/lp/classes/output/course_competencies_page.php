@@ -45,6 +45,7 @@ use core_competency\external\plan_exporter;
 use tool_lp\external\competency_path_exporter;
 use tool_lp\external\course_competency_statistics_exporter;
 use core_course\external\course_module_summary_exporter;
+require_once($CFG->dirroot . '/competency_helper.php');
 
 /**
  * Class containing data for course competencies page
@@ -145,6 +146,9 @@ class course_competencies_page implements renderable, templatable {
      */
     public function export_for_template(renderer_base $output) {
         global $USER;
+
+        // Auto-sync progress for the current user before rendering statistics.
+        \competency_helper::sync_user_course_progress($USER->id, $this->courseid);
 
         $data = new stdClass();
         $data->courseid = $this->courseid;
