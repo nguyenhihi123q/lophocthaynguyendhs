@@ -82,9 +82,34 @@ function theme_moove_get_extra_scss($theme) {
     $content .= "background-image: url('$loginbgimgurl'); background-size: cover;";
     $content .= ' }';
 
+    // FIX: Nút đăng nhập trên navbar - chữ đen trên nền trắng, luôn hiển thị rõ ràng.
+    // Chỉ áp dụng trong .navbar, không ảnh hưởng đến nút đăng nhập ở footer.
+    $content .= '
+.navbar .usermenu .login a,
+.navbar .login a,
+.navbar a[href*="/login/index.php"] {
+    background-color: #FFFFFF !important;
+    color: #1a1a1a !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 6px 18px !important;
+    border: 1.5px solid rgba(255,255,255,0.5) !important;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease !important;
+}
+.navbar .usermenu .login a:hover,
+.navbar .login a:hover,
+.navbar a[href*="/login/index.php"]:hover {
+    background-color: #f0f0f0 !important;
+    color: #000000 !important;
+    text-decoration: none !important;
+}
+';
+
     // Always return the background image with the scss when we have it.
     return !empty($theme->settings->scss) ? $theme->settings->scss . ' ' . $content : $content;
 }
+
 
 /**
  * Get SCSS to prepend.

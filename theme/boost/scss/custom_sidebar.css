@@ -1327,3 +1327,66 @@ a.navbar-brand.d-none.d-md-flex.align-items-center.m-0.mr-4.p-0.aabtn::before {
     display: none !important;
     content: none !important;
 }
+
+/* ── 🔓 LOGIN BUTTON VISIBILITY FIX ───────────────────────── */
+/* Nút đăng nhập không có class riêng, nên phải dùng href để nhắm đúng */
+/* Rule .navbar a { color: #fff } đang làm chữ bị mất, fix này ghi đè lại */
+a[href*="/login/index.php"] {
+    color: #0369A1 !important;
+    font-weight: 700 !important;
+}
+
+a[href*="/login/index.php"]:hover {
+    color: #0284C7 !important;
+    text-decoration: none !important;
+}
+
+/* ── 📚 KHOẢNG CÁCH GIỮA CÁC KHÓA HỌC (FLEXBOX) ───────────────────── */
+/* Dùng Flexbox gốc của Moodle, chỉ điều chỉnh lại gap và width */
+.block_myoverview .dashboard-card-deck,
+[data-region="card-deck"],
+.pagelayout-mycourses .dashboard-card-deck {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 20px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Wrapper ngoài của thẻ (do Moodle bọc thẻ bằng 1 div .col) */
+.block_myoverview .dashboard-card-deck > .col,
+[data-region="card-deck"] > .col,
+.pagelayout-mycourses .dashboard-card-deck > .col {
+    padding: 0 !important; /* Gỡ padding mặc định để dùng gap */
+    flex: 0 0 calc(33.333% - 14px) !important; /* 3 cột, trừ hao gap */
+    width: calc(33.333% - 14px) !important;
+    max-width: none !important;
+}
+
+/* Đảm bảo thẻ bên trong giãn hết wrapper */
+.block_myoverview .dashboard-card-deck .dashboard-card,
+[data-region="card-deck"] .dashboard-card,
+.pagelayout-mycourses .dashboard-card-deck .dashboard-card {
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+/* Giao diện Tablet (2 cột) */
+@media (max-width: 991px) {
+    .block_myoverview .dashboard-card-deck > .col,
+    [data-region="card-deck"] > .col,
+    .pagelayout-mycourses .dashboard-card-deck > .col {
+        flex: 0 0 calc(50% - 10px) !important;
+        width: calc(50% - 10px) !important;
+    }
+}
+
+/* Giao diện Mobile (1 cột) */
+@media (max-width: 767px) {
+    .block_myoverview .dashboard-card-deck > .col,
+    [data-region="card-deck"] > .col,
+    .pagelayout-mycourses .dashboard-card-deck > .col {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+    }
+}

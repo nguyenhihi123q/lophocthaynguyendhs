@@ -41479,6 +41479,201 @@ body.sitecolor-color-4 #sitecolor_color4 {
 
 @media (max-width: 991.98px) {
   #page-enrol-index #region-main .generalbox {
+  transform: translateX(0);
+  transform: translate3d(0, 0, 0);
+}
+#page-site-index.notloggedin #feature {
+  background-color: #f1f6fd;
+  padding: 4rem 0;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+#page-site-index.notloggedin #feature .card {
+  border: 1px solid #e2e8f0;
+}
+#page-site-index.notloggedin #feature .icon-lg {
+  width: 6rem;
+  height: 6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#page-site-index.notloggedin #feature .icon-lg img {
+  max-width: 100%;
+}
+#page-site-index.notloggedin #numbers {
+  padding: 5.625rem 0;
+}
+#page-site-index.notloggedin #numbers .sectionheading p {
+  line-height: 1;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box {
+  box-shadow: 0 6px 0 rgba(23, 135, 252, 0.65);
+  border-radius: 25px;
+  padding: 30px 40px 35px 40px;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box.bg-primary {
+  background-color: #1787fc !important;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box.bg-cloudburst {
+  background-color: #213053;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box h3 {
+  color: #fff;
+  font-size: 60px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: -1px;
+  line-height: 66px;
+  margin-bottom: 30px;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box p {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: normal;
+  line-height: 30px;
+  margin-bottom: 0;
+}
+#page-site-index.notloggedin #numbers .user-rating-box-area .rate-box-2 {
+  margin-top: 0;
+  box-shadow: 0 6px 0 rgba(33, 48, 83, 0.65);
+}
+#page-site-index.notloggedin #topofscroll {
+  background-color: #f1f6fd;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+#page-site-index.notloggedin #topofscroll #page-content,
+#page-site-index.notloggedin #topofscroll #region-main {
+  background-color: #f1f6fd;
+}
+#page-site-index.notloggedin #topofscroll #page-content {
+  padding-left: 0;
+  padding-right: 0;
+  margin-bottom: 0;
+}
+#page-site-index.notloggedin #topofscroll #frontpage-available-course-list h2 {
+  text-align: center;
+}
+#page-site-index.notloggedin #faq {
+  padding: 4rem 0;
+}
+#page-site-index.notloggedin #faq h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+#page-site-index.notloggedin #faq .accordion {
+  width: 100%;
+}
+#page-site-index.notloggedin #faq .accordion .card {
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+}
+#page-site-index.notloggedin #faq .accordion .card:first-of-type {
+  margin-top: 0;
+}
+#page-site-index.notloggedin #faq .accordion .card .card-header {
+  background-color: #0f47ad;
+}
+#page-site-index.notloggedin #faq .accordion .card .card-header .btn-link {
+  color: #fff;
+}
+
+@media (max-width: 991.98px) {
+  .pagelayout-frontpage .dashboard-card,
+  .pagelayout-coursecategory .dashboard-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 1rem 0;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+  }
+  #page-site-index.notloggedin .footer-content-popover .footer-section {
+    text-align: center;
+  }
+  #page-site-index.notloggedin .column-right .footer-title {
+    display: none;
+  }
+}
+@media (max-width: 576px) {
+  #page-site-index.notloggedin #numbers .rate-box-2 {
+    margin-top: 1rem !important;
+  }
+}
+.pagelayout-mypublic #topofscroll {
+  margin-top: 2rem !important;
+}
+.pagelayout-mypublic .userprofile .description {
+  display: none;
+}
+.pagelayout-mypublic .node_category.card,
+.pagelayout-mypublic .card-profile {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  border: 1px solid #f2f3f7;
+}
+.pagelayout-mypublic .col-md-4 {
+  padding-right: 0;
+}
+.pagelayout-mypublic .col-md-8 {
+  padding-left: 0;
+  padding-right: 0;
+}
+.pagelayout-mypublic .card-profile {
+  text-align: center;
+}
+.pagelayout-mypublic .card-profile .userpicture img {
+  border-radius: 50%;
+  max-width: 60%;
+}
+.pagelayout-mypublic .card-profile .btn-header {
+  width: fit-content;
+}
+.pagelayout-mypublic .card-profile .userinfo {
+  text-align: left;
+}
+.pagelayout-mypublic .card-profile .userinfo .userdescription p:last-of-type {
+  margin-bottom: 0;
+}
+.pagelayout-mypublic .card-profile ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pagelayout-mypublic .card-profile ul dl {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+  .pagelayout-mypublic .col-md-4,
+  .pagelayout-mypublic .col-md-8 {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .pagelayout-mypublic .col-md-4 {
+    margin-bottom: 15px;
+  }
+}
+#page-enrol-index #region-main .generalbox:first-of-type {
+  width: 33.33%;
+  float: left;
+}
+#page-enrol-index #region-main .generalbox:not(:first-of-type) {
+  float: right;
+  width: calc(66.66% - 1rem);
+  padding: 1rem;
+  margin-top: 1rem;
+  margin-left: 1rem;
+  border-radius: 0.5rem;
+  -webkit-box-shadow: 0 0 35px 0 rgba(154, 161, 171, 0.15);
+  box-shadow: 0 0 35px 0 rgba(154, 161, 171, 0.15);
+}
+
+@media (max-width: 991.98px) {
+  #page-enrol-index #region-main .generalbox {
     width: 100% !important;
     float: none !important;
     margin: 0.5rem 0 0.5rem 0 !important;
@@ -41487,3 +41682,28 @@ body.sitecolor-color-4 #sitecolor_color4 {
     padding: 0 !important;
   }
 }
+
+/* Fix: Nút đăng nhập - nền trắng làm chữ trắng vô hình */
+/* Giải pháp: đổi nút thành nền xanh đậm + chữ trắng luôn hiện rõ */
+.navbar .usermenu .login a,
+.navbar .login a,
+a[href*="/login/index.php"] {
+  background-color: #0369A1 !important;
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 6px 16px !important;
+  border: 1.5px solid rgba(255,255,255,0.35) !important;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease !important;
+  text-decoration: none !important;
+}
+
+.navbar .usermenu .login a:hover,
+.navbar .login a:hover,
+a[href*="/login/index.php"]:hover {
+  background-color: #0284C7 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 2px 8px rgba(2,132,199,0.4) !important;
+  text-decoration: none !important;
+}
+
