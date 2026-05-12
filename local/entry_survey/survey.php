@@ -1,7 +1,12 @@
 <?php
-// This file is part of Moodle - http://moodle.org/
+// Tệp này thuộc về hệ thống Moodle - http://moodle.org/
 //
-// Entry Survey - Main Survey Page
+// Khảo sát đầu vào - Trang Khảo sát chính
+// ==========================================
+// PHẦN 1: KHỞI TẠO VÀ CẤU HÌNH TRANG
+// Lấy các thư viện cần thiết của Moodle và thư viện nội bộ (lib.php)
+// Thiết lập URL, Context và Tiêu đề cho trang
+// ==========================================
 
 require_once(__DIR__ . '/../../config.php');
 require_once($CFG->libdir . '/formslib.php');
@@ -18,13 +23,21 @@ $PAGE->set_heading(get_string('surveypagetitle', 'local_entry_survey'));
 // Add custom CSS
 $PAGE->requires->css('/local/entry_survey/styles/survey.css');
 
-// Check if already completed
+// ==========================================
+// PHẦN 2: KIỂM TRA TRẠNG THÁI HOÀN THÀNH
+// Nếu người dùng đã làm khảo sát rồi, lập tức chuyển hướng sang trang kết quả (complete.php)
+// Ngăn người dùng làm lại khảo sát nhiều lần
+// ==========================================
 $responses = local_entry_survey_get_responses($USER->id);
 if ($responses && $responses->completed == 1) {
     redirect(new moodle_url('/local/entry_survey/complete.php'));
 }
 
-// Process form submission
+// ==========================================
+// PHẦN 3: XỬ LÝ DỮ LIỆU KHI SUBMIT FORM
+// Bắt luồng POST khi người dùng ấn nút "Hoàn thành khảo sát"
+// Trích xuất 10 trường dữ liệu và lưu vào Database thông qua hàm local_entry_survey_save_responses
+// ==========================================
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && confirm_sesskey()) {
     $data = new stdClass();
     $data->grade_level = required_param('grade_level', PARAM_INT);
@@ -73,10 +86,14 @@ echo $OUTPUT->header();
         </span>
     </div>
 
+    <!-- ==========================================
+         PHẦN 4: GIAO DIỆN FORM KHẢO SÁT (HTML)
+         Bao gồm 3 phần (Part 1, 2, 3) với 10 câu hỏi tương ứng với 10 trường dữ liệu.
+         ========================================== -->
     <form method="post" action="" id="surveyForm">
         <input type="hidden" name="sesskey" value="<?php echo sesskey(); ?>">
 
-        <!-- PART 1 -->
+        <!-- PHẦN 1: Thông tin cơ bản & Mục tiêu (Câu 1, 2, 3) -->
         <div class="survey-part active" id="part1">
             <div class="part-header">
                 <span class="part-number">1</span>
@@ -215,7 +232,7 @@ echo $OUTPUT->header();
             </div>
         </div>
 
-        <!-- PART 2 -->
+        <!-- PHẦN 2: Đánh giá Năng lực & Phương pháp học (Câu 4, 5, 6, 7) -->
         <div class="survey-part" id="part2">
             <div class="part-header">
                 <span class="part-number">2</span>
@@ -385,7 +402,7 @@ echo $OUTPUT->header();
             </div>
         </div>
 
-        <!-- PART 3 -->
+        <!-- PHẦN 3: Sở thích & Định hướng nghề nghiệp (Câu 8, 9, 10) -->
         <div class="survey-part" id="part3">
             <div class="part-header">
                 <span class="part-number">3</span>
@@ -533,8 +550,12 @@ echo $OUTPUT->header();
     </form>
 </div>
 
+<!-- ==========================================
+     PHẦN 5: JAVASCRIPT XỬ LÝ GIAO DIỆN
+     Quản lý việc chuyển trang (Next/Prev), Validate bắt buộc chọn, và hiệu ứng UI
+     ========================================== -->
 <script>
-    // Define which fields belong to each part
+    // Định nghĩa các trường dữ liệu bắt buộc cho từng phần để Validate
     var partFields = {
         1: ['grade_level', 'learning_goal', 'time_budget'],
         2: ['dominant_subject', 'problem_solving', 'tech_literacy', 'memory_type'],

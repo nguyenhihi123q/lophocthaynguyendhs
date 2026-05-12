@@ -1,21 +1,21 @@
 <?php
-// This file is part of Moodle - http://moodle.org/
+// Tệp này thuộc về hệ thống Moodle - http://moodle.org/
 //
-// Library functions for Entry Survey plugin
+// Các hàm thư viện dùng chung cho plugin Khảo sát đầu vào (Entry Survey)
 
 defined('MOODLE_INTERNAL') || die();
 
 /**
- * Check if user needs to complete the survey
+ * Kiểm tra xem người dùng có cần phải hoàn thành bài khảo sát hay không
  * 
- * @param int $userid User ID to check
- * @return bool True if survey is required
+ * @param int $userid ID của người dùng cần kiểm tra
+ * @return bool Trả về True nếu yêu cầu phải làm khảo sát
  */
 function local_entry_survey_required($userid)
 {
     global $DB;
 
-    // Check if user has completed the survey
+    // Kiểm tra xem người dùng đã có bản ghi hoàn thành khảo sát trong DB chưa
     $record = $DB->get_record('local_entry_survey_responses', array('userid' => $userid));
 
     if ($record && $record->completed == 1) {
@@ -26,9 +26,9 @@ function local_entry_survey_required($userid)
 }
 
 /**
- * Get survey URL
+ * Lấy URL của trang khảo sát
  * 
- * @return moodle_url Survey page URL
+ * @return moodle_url URL của trang khảo sát
  */
 function local_entry_survey_get_url()
 {
@@ -36,11 +36,11 @@ function local_entry_survey_get_url()
 }
 
 /**
- * Save survey responses
+ * Lưu các câu trả lời khảo sát của người dùng
  * 
- * @param int $userid User ID
- * @param object $data Form data
- * @return bool Success status
+ * @param int $userid ID của người dùng
+ * @param object $data Dữ liệu từ form khảo sát
+ * @return bool Trạng thái thành công hay thất bại
  */
 function local_entry_survey_save_responses($userid, $data)
 {
@@ -62,7 +62,7 @@ function local_entry_survey_save_responses($userid, $data)
     $record->timecreated = time();
     $record->timemodified = time();
 
-    // Check if record exists
+    // Kiểm tra xem bản ghi của người dùng này đã tồn tại chưa
     $existing = $DB->get_record('local_entry_survey_responses', array('userid' => $userid));
 
     if ($existing) {
@@ -75,10 +75,10 @@ function local_entry_survey_save_responses($userid, $data)
 }
 
 /**
- * Get user's survey responses
+ * Lấy dữ liệu trả lời khảo sát của người dùng
  * 
- * @param int $userid User ID
- * @return object|false Survey responses or false if not found
+ * @param int $userid ID của người dùng
+ * @return object|false Dữ liệu trả lời khảo sát hoặc false nếu không tìm thấy
  */
 function local_entry_survey_get_responses($userid)
 {
@@ -87,40 +87,40 @@ function local_entry_survey_get_responses($userid)
 }
 
 /**
- * Hook into page output to redirect users who need to complete the survey
- * This is called via local_entry_survey_before_footer
+ * Can thiệp (Hook) vào quá trình xuất dữ liệu trang để chuyển hướng những người dùng cần làm khảo sát
+ * Hàm này được gọi thông qua hook local_entry_survey_before_footer
  */
 function local_entry_survey_before_footer()
 {
     global $PAGE, $SESSION, $USER;
 
-    // Skip if not logged in
+    // Bỏ qua nếu chưa đăng nhập hoặc là tài khoản khách (guest)
     if (!isloggedin() || isguestuser()) {
         return;
     }
 
-    // Skip if already on survey page
+    // Bỏ qua nếu đang ở trang khảo sát rồi (tránh chuyển hướng lặp vô hạn)
     if (strpos($PAGE->url->get_path(), '/local/entry_survey/') !== false) {
         return;
     }
 
-    // Skip for admins
+    // Bỏ qua nếu là quản trị viên (admin)
     if (is_siteadmin()) {
         return;
     }
 
-    // Check if redirect is set in session OR if user needs survey
+    // Kiểm tra xem cờ chuyển hướng có được thiết lập trong session KHÔNG HOẶC người dùng có cần làm khảo sát KHÔNG
     if (!empty($SESSION->entry_survey_redirect) || local_entry_survey_required($USER->id)) {
-        // Clear the session flag
+        // Xóa cờ trong session
         unset($SESSION->entry_survey_redirect);
 
-        // Redirect to survey
+        // Chuyển hướng đến trang khảo sát
         redirect(new moodle_url('/local/entry_survey/survey.php'));
     }
 }
 
 /**
- * Extend navigation - alternative hook method
+ * Can thiệp (Hook) vào thanh điều hướng - một phương pháp hook thay thế
  * 
  * @param global_navigation $navigation
  */
@@ -128,27 +128,27 @@ function local_entry_survey_extend_navigation(global_navigation $navigation)
 {
     global $PAGE, $SESSION, $USER;
 
-    // Inject Modern Styles for Frontpage (runs early, before head is printed)
+    // Chèn mã CSS cho trang chủ (chạy sớm, trước khi thẻ <head> được in ra)
     if ($PAGE->pagetype === 'site-index') {
         $PAGE->requires->css('/local/entry_survey/styles/frontpage.css');
     }
 
-    // Skip remainder if not logged in
+    // Bỏ qua phần còn lại nếu chưa đăng nhập hoặc là tài khoản khách
     if (!isloggedin() || isguestuser()) {
         return;
     }
 
-    // Skip if already on survey page
+    // Bỏ qua nếu đang ở trang khảo sát rồi
     if (strpos($PAGE->url->get_path(), '/local/entry_survey/') !== false) {
         return;
     }
 
-    // Skip for admins
+    // Bỏ qua nếu là quản trị viên
     if (is_siteadmin()) {
         return;
     }
 
-    // Check if user needs to complete survey
+    // Kiểm tra xem người dùng có cần phải hoàn thành khảo sát không
     if (local_entry_survey_required($USER->id)) {
         redirect(new moodle_url('/local/entry_survey/survey.php'));
     }

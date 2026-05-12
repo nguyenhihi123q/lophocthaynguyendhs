@@ -3,12 +3,15 @@
 //
 // Entry Survey - Completion Page with Recommendations
 
+// Nạp các cấu hình và thư viện cần thiết của Moodle
 require_once(__DIR__ . '/../../config.php');
 require_once(__DIR__ . '/lib.php');
 require_once(__DIR__ . '/classes/ml_client.php');
 
+// Bắt buộc người dùng phải đăng nhập mới được xem trang này
 require_login();
 
+// Thiết lập các thông số cho trang Moodle (Layout, Tiêu đề, CSS)
 $PAGE->set_url(new moodle_url('/local/entry_survey/complete.php'));
 $PAGE->set_context(context_system::instance());
 $PAGE->set_pagelayout('standard');
@@ -16,31 +19,35 @@ $PAGE->set_title(get_string('thankyou', 'local_entry_survey'));
 $PAGE->set_heading(get_string('thankyou', 'local_entry_survey'));
 $PAGE->requires->css('/local/entry_survey/styles/survey.css');
 
-// Get user's survey responses
+// Lấy dữ liệu câu trả lời khảo sát của học sinh hiện tại từ Database
 $responses = local_entry_survey_get_responses($USER->id);
 
+// Nếu chưa làm khảo sát hoặc chưa hoàn thành thì đá về trang survey.php
 if (!$responses || $responses->completed != 1) {
     redirect(new moodle_url('/local/entry_survey/survey.php'));
 }
 
 // Use ML API only (no fallback)
+// Khởi tạo các biến chứa kết quả từ AI
 $ml_response = null;
 $ml_profile = null;
 $ml_error = false;
 $recommendations = array();
 
+// GỌI API PYTHON: Gửi khảo sát sang Python để lấy kết quả đề xuất
 $ml_full_response = local_entry_survey_get_ml_full_response($responses);
+
 if ($ml_full_response !== false && isset($ml_full_response['success']) && $ml_full_response['success']) {
-    // Use ML recommendations
+    // Trường hợp THÀNH CÔNG: Lấy danh sách khóa học và hồ sơ tâm lý
     $ml_client = new local_entry_survey_ml_client();
     $recommendations = $ml_client->convert_to_scores($ml_full_response);
     $ml_profile = isset($ml_full_response['profile']) ? $ml_full_response['profile'] : null;
 } else {
-    // ML API error - no fallback
+    // Trường hợp LỖI: API Python không phản hồi hoặc gặp sự cố
     $ml_error = true;
 }
 
-// Get course details
+// Truy vấn thông tin chi tiết của các khóa học từ bảng mdl_course của Moodle
 $courses = array();
 foreach (array_keys($recommendations) as $shortname) {
     $course = $DB->get_record('course', array('shortname' => $shortname));
@@ -49,7 +56,7 @@ foreach (array_keys($recommendations) as $shortname) {
     }
 }
 
-// Map shortnames to Vietnamese names
+// Danh sách Metadata: Ánh xạ mã khóa học sang Tên tiếng Việt, Icon và Màu sắc tương ứng
 $courseNames = array(
     'TINHOC' => array('name' => 'Tin Học', 'icon' => '💻', 'color' => '#5B9BD5'),
     'SINHHOC' => array('name' => 'Sinh Học', 'icon' => '🧬', 'color' => '#45B7AF'),

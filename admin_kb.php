@@ -1,11 +1,27 @@
 <?php
+/**
+ * admin_kb.php — Trang Quản trị Cơ sở Tri thức Chatbot AI
+ *
+ * Chức năng:
+ *   - Xem danh sách toàn bộ tri thức trong knowledge_base.csv
+ *   - Thêm mới, chỉnh sửa, xóa từng dòng tri thức
+ *   - Import hàng loạt bằng cách upload file CSV
+ *   - Tìm kiếm nhanh theo từ khóa / chủ đề
+ *
+ * Phân quyền: Chỉ Admin Moodle hoặc người có quyền quản lý khóa học mới được dùng.
+ * Bảo mật: Dùng sesskey() của Moodle để chống tấn công CSRF.
+ */
 require_once(__DIR__ . '/config.php');
 
-// Chỉ Admin/Manager mới được truy cập
+// ================================================================
+// KIỂM TRA QUYỀN TRUY CẬP
+// Chỉ cho phép tài khoản có vai trò Admin hoặc Manager vào trang này.
+// Nếu không đủ quyền, Moodle sẽ tự động hiển thị trang "Access Denied".
+// ================================================================
 require_login();
 $context = context_system::instance();
 if (!has_capability('moodle/site:config', $context) && !has_capability('moodle/course:manageactivities', context_system::instance())) {
-    require_capability('moodle/site:config', $context); // Sẽ tự throw access denied
+    require_capability('moodle/site:config', $context); // Ném ngoại lệ "Access Denied" nếu không đủ quyền
 }
 
 // ================================================================
@@ -16,27 +32,39 @@ $csv_path = 'D:/Xampp/htdocs/recommender_api/data/knowledge_base.csv';
 // ================================================================
 // XỬ LÝ FORM ACTIONS (POST REQUEST)
 // ================================================================
+// Biến lưu thông báo phản hồi hiển thị sau khi thực hiện hành động (thêm/sửa/xóa/upload)
 $message = '';
-$message_type = '';
+$message_type = ''; // Loại thông báo: 'success' | 'warning' | 'error'
 
+// ================================================================
+// XỬ LÝ FORM — CHỈ CHẠY KHI CÓ REQUEST POST
+// Tất cả hành động thêm/sửa/xóa/upload đều gửi qua phương thức POST.
+// ================================================================
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    // Lấy tên hành động từ hidden input <input name="action">
     $action = optional_param('action', '', PARAM_ALPHA);
-    require_sesskey(); // Bảo mật CSRF của Moodle
+    require_sesskey(); // Xác minh sesskey — chống tấn công CSRF
 
-    // --- THÊM MỚI ---
+    // ----------------------------------------------------------------
+    // CHỨC NĂNG: THÊM MỚI TRI THỨC
+    // Khi người dùng submit form "Thêm tri thức mới" ở cột phải.
+    // ----------------------------------------------------------------
     if ($action === 'add') {
+        // Lấy dữ liệu từ form, Moodle tự lọc ký tự nguy hiểm theo kiểu tham số
         $chu_de   = required_param('chu_de', PARAM_TEXT);
         $tu_khoa  = required_param('tu_khoa', PARAM_TEXT);
-        $noi_dung = required_param('noi_dung', PARAM_RAW);
+        $noi_dung = required_param('noi_dung', PARAM_RAW); // RAW vì nội dung có thể chứa ký tự đặc biệt
 
+        // Đọc toàn bộ CSV để tìm ID lớn nhất hiện có → tạo ID mới = max_id + 1
         $rows = array_map('str_getcsv', file($csv_path));
         $max_id = 0;
-        foreach (array_slice($rows, 1) as $r) {
+        foreach (array_slice($rows, 1) as $r) { // Bỏ qua dòng header (index 0)
             if (!empty($r[0]) && is_numeric($r[0])) {
                 $max_id = max($max_id, (int)$r[0]);
             }
         }
 
+        // Ghi thêm 1 dòng mới vào cuối file CSV (chế độ 'a' = append)
         $fp = fopen($csv_path, 'a');
         fputcsv($fp, [$max_id + 1, $chu_de, $tu_khoa, $noi_dung]);
         fclose($fp);
@@ -44,17 +72,27 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $message_type = 'success';
     }
 
-    // --- XÓA ---
+    // ----------------------------------------------------------------
+    // CHỨC NĂNG: XÓA TRI THỨC
+    // Khi người dùng bấm nút "Xóa" và xác nhận trong hộp thoại confirm().
+    // Cơ chế: đọc toàn bộ CSV → lọc bỏ dòng có ID cần xóa → ghi đè lại file.
+    // ----------------------------------------------------------------
     if ($action === 'delete') {
-        $del_id = required_param('del_id', PARAM_INT);
+        $del_id = required_param('del_id', PARAM_INT); // ID của dòng cần xóa
+
+        // Đọc toàn bộ CSV vào mảng
         $rows = array_map('str_getcsv', file($csv_path));
-        $header = $rows[0];
+        $header = $rows[0]; // Giữ lại dòng tiêu đề (id, chu_de, tu_khoa, noi_dung)
         $new_rows = [$header];
+
+        // Duyệt từng dòng dữ liệu, chỉ giữ lại dòng KHÔNG có ID cần xóa
         foreach (array_slice($rows, 1) as $r) {
             if (!empty($r[0]) && (int)$r[0] !== $del_id) {
                 $new_rows[] = $r;
             }
         }
+
+        // Ghi đè toàn bộ file CSV với danh sách đã lọc (chế độ 'w' = overwrite)
         $fp = fopen($csv_path, 'w');
         foreach ($new_rows as $row) {
             fputcsv($fp, $row);
@@ -64,21 +102,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $message_type = 'warning';
     }
 
-    // --- SỬA ---
+    // ----------------------------------------------------------------
+    // CHỨC NĂNG: CHỈNH SỬA TRI THỨC
+    // Khi người dùng sửa nội dung trong form "Chỉnh sửa" và nhấn "Lưu thay đổi".
+    // Cơ chế: đọc toàn bộ CSV → tìm đúng dòng có edit_id → thay thế → ghi đè lại file.
+    // ----------------------------------------------------------------
     if ($action === 'edit') {
-        $edit_id  = required_param('edit_id', PARAM_INT);
+        $edit_id  = required_param('edit_id', PARAM_INT);  // ID dòng cần cập nhật
         $chu_de   = required_param('chu_de', PARAM_TEXT);
         $tu_khoa  = required_param('tu_khoa', PARAM_TEXT);
         $noi_dung = required_param('noi_dung', PARAM_RAW);
 
+        // Đọc toàn bộ CSV và ghi đè ngay, thay thế dòng khớp ID
         $rows = array_map('str_getcsv', file($csv_path));
-        $fp = fopen($csv_path, 'w');
+        $fp = fopen($csv_path, 'w'); // Mở ở chế độ ghi đè
         foreach ($rows as $i => $row) {
             if ($i === 0) {
-                fputcsv($fp, $row); // Header
+                fputcsv($fp, $row); // Dòng 0 là header — giữ nguyên
             } elseif (!empty($row[0]) && (int)$row[0] === $edit_id) {
+                // Dòng khớp ID → ghi nội dung mới vào
                 fputcsv($fp, [$edit_id, $chu_de, $tu_khoa, $noi_dung]);
             } else {
+                // Các dòng khác → giữ nguyên
                 fputcsv($fp, $row);
             }
         }
@@ -87,9 +132,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $message_type = 'success';
     }
 
-    // --- UPLOAD CSV ---
+    // ----------------------------------------------------------------
+    // CHỨC NĂNG: IMPORT HÀNG LOẠT TỪ FILE CSV
+    // Khi người dùng upload file CSV từ khu vực kéo-thả ở đầu trang.
+    // Hỗ trợ 2 chế độ:
+    //   - 'merge'  : Gộp thêm dữ liệu mới vào, giữ nguyên dữ liệu cũ
+    //   - 'replace': Xóa toàn bộ dữ liệu cũ, thay bằng file mới upload
+    // ----------------------------------------------------------------
     if ($action === 'upload') {
-        $upload_mode = optional_param('upload_mode', 'merge', PARAM_ALPHA); // 'merge' hoặc 'replace'
+        $upload_mode = optional_param('upload_mode', 'merge', PARAM_ALPHA); // Chế độ: 'merge' hoặc 'replace'
 
         if (!isset($_FILES['csv_file']) || $_FILES['csv_file']['error'] !== UPLOAD_ERR_OK) {
             $message = '❌ Lỗi: Không nhận được file. Vui lòng thử lại!';
@@ -103,14 +154,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $tmp_path = $_FILES['csv_file']['tmp_name'];
                 $uploaded_rows = array_map('str_getcsv', file($tmp_path));
 
-                // Bỏ header của file upload (dòng đầu tiên)
+                // Tách dòng tiêu đề (header) ra khỏi mảng dữ liệu
                 $header_row = array_shift($uploaded_rows);
 
-                // Chuẩn hóa: Tìm index của các cột trong file upload
+                // Chuẩn hóa tên cột: chuyển về chữ thường và cắt khoảng trắng
+                // để tìm đúng vị trí cột dù người dùng gõ hoa/thường trong file CSV
                 $h = array_map('strtolower', array_map('trim', $header_row));
-                $idx_chu_de   = array_search('chu_de',   $h);
-                $idx_tu_khoa  = array_search('tu_khoa',  $h);
-                $idx_noi_dung = array_search('noi_dung', $h);
+                $idx_chu_de   = array_search('chu_de',   $h); // Vị trí cột "chu_de" trong file upload
+                $idx_tu_khoa  = array_search('tu_khoa',  $h); // Vị trí cột "tu_khoa"
+                $idx_noi_dung = array_search('noi_dung', $h); // Vị trí cột "noi_dung"
 
                 if ($idx_chu_de === false || $idx_noi_dung === false) {
                     $message = '❌ Lỗi: File CSV phải có cột "chu_de" và "noi_dung". Vui lòng kiểm tra lại!';
@@ -164,21 +216,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // ================================================================
-// ĐỌC DỮ LIỆU CSV HIỆN TẠI
+// ĐỌC DỮ LIỆU CSV HIỆN TẠI ĐỂ HIỂN THỊ LÊN BẢNG
+// Chạy sau khi xử lý POST xong → đọc lại file để bảng luôn hiển thị dữ liệu mới nhất.
 // ================================================================
 $all_rows = [];
 if (file_exists($csv_path)) {
-    $rows = array_map('str_getcsv', file($csv_path));
-    array_shift($rows); // Bỏ header
+    $rows = array_map('str_getcsv', file($csv_path)); // Đọc từng dòng CSV thành mảng
+    array_shift($rows); // Bỏ dòng đầu tiên (header: id, chu_de, tu_khoa, noi_dung)
     foreach ($rows as $r) {
+        // Chỉ lấy dòng hợp lệ: đủ 4 cột và có ID không rỗng
         if (count($r) >= 4 && !empty($r[0])) {
             $all_rows[] = ['id' => (int)$r[0], 'chu_de' => $r[1], 'tu_khoa' => $r[2], 'noi_dung' => $r[3]];
         }
     }
 }
-$edit_row = null;
+// Kiểm tra xem người dùng có đang yêu cầu SỬA một dòng cụ thể không
+// bằng cách đọc tham số ?edit=<id> trên URL (ví dụ: admin_kb.php?edit=5)
+$edit_row = null; // null = đang ở chế độ Thêm mới; có giá trị = đang Chỉnh sửa
 $edit_id_param = optional_param('edit', 0, PARAM_INT);
 if ($edit_id_param) {
+    // Tìm dòng có ID khớp trong danh sách đã đọc → điền vào form bên phải
     foreach ($all_rows as $r) {
         if ($r['id'] === $edit_id_param) {
             $edit_row = $r;
@@ -635,19 +692,28 @@ tbody td { padding: 14px 16px; font-size: 13px; vertical-align: top; }
 </div><!-- .kb-wrap -->
 
 <script>
+/**
+ * filterTable(query)
+ * Chức năng: Tìm kiếm realtime trên bảng tri thức (không reload trang).
+ * Lọc từng dòng <tr> trong tbody: ẩn dòng nào không chứa từ khóa tìm kiếm.
+ */
 function filterTable(query) {
     const q = query.toLowerCase();
     document.querySelectorAll('#kb-table tbody tr').forEach(row => {
         const text = row.innerText.toLowerCase();
-        row.style.display = text.includes(q) ? '' : 'none';
+        row.style.display = text.includes(q) ? '' : 'none'; // Hiện nếu khớp, ẩn nếu không
     });
 }
 
-// Auto-dismiss alert sau 4 giây
+// Tự động ẩn thông báo (alert) sau 4 giây bằng hiệu ứng fade-out
 const alert = document.querySelector('.kb-alert');
 if (alert) setTimeout(() => { alert.style.transition = 'opacity 0.5s'; alert.style.opacity = '0'; setTimeout(() => alert.remove(), 500); }, 4000);
 
-// Hiển thị tên file khi chọn
+/**
+ * showFileName(input)
+ * Chức năng: Hiển thị tên file CSV vừa được chọn ngay dưới vùng kéo-thả,
+ * giúp người dùng xác nhận đúng file trước khi upload.
+ */
 function showFileName(input) {
     if (input.files && input.files[0]) {
         const display = document.getElementById('file-name-display');
@@ -656,7 +722,10 @@ function showFileName(input) {
     }
 }
 
-// Drag & Drop highlight
+// Xử lý Drag & Drop file vào vùng upload
+// dragover: thêm class highlight khi kéo file vào vùng
+// dragleave: bỏ highlight khi kéo ra ngoài
+// drop: gán file được thả vào input[type=file] và hiện tên file
 const zone = document.getElementById('upload-zone');
 if (zone) {
     zone.addEventListener('dragover',  (e) => { e.preventDefault(); zone.classList.add('dragover'); });
@@ -666,8 +735,8 @@ if (zone) {
         zone.classList.remove('dragover');
         const input = document.getElementById('csv-file-input');
         if (e.dataTransfer.files.length) {
-            input.files = e.dataTransfer.files;
-            showFileName(input);
+            input.files = e.dataTransfer.files; // Gán file thả vào input ẩn
+            showFileName(input);                // Hiển thị tên file
         }
     });
 }

@@ -1,39 +1,39 @@
 <?php
-// This file is part of Moodle - http://moodle.org/
+// Tệp này thuộc về hệ thống Moodle - http://moodle.org/
 //
-// ML API Connector - Connects Entry Survey to Recommender API
+// API Connector cho Machine Learning - Kết nối Khảo sát đầu vào với Recommender API (API Gợi ý)
 
 defined('MOODLE_INTERNAL') || die();
 
 /**
- * Configuration for ML Recommender API
+ * Cấu hình cho ML Recommender API
  */
 class local_entry_survey_ml_config
 {
-    /** @var string API base URL */
+    /** @var string URL gốc của API */
     public static $api_url = 'http://localhost:8001';
 
-    /** @var int Connection timeout in seconds */
+    /** @var int Thời gian chờ kết nối (giây) */
     public static $timeout = 10;
 
-    /** @var bool Enable ML recommendations */
+    /** @var bool Kích hoạt tính năng gợi ý bằng Machine Learning */
     public static $enabled = true;
 }
 
 /**
- * ML API Client for Course Recommendations
+ * ML API Client dùng để lấy danh sách đề xuất khóa học
  */
 class local_entry_survey_ml_client
 {
 
-    /** @var string API base URL */
+    /** @var string URL gốc của API */
     private $api_url;
 
-    /** @var int Timeout */
+    /** @var int Thời gian chờ */
     private $timeout;
 
     /**
-     * Constructor
+     * Hàm khởi tạo (Constructor)
      */
     public function __construct()
     {
@@ -42,9 +42,9 @@ class local_entry_survey_ml_client
     }
 
     /**
-     * Check if ML API is available
+     * Kiểm tra xem ML API có đang hoạt động (sẵn sàng) không
      * 
-     * @return bool True if API is healthy
+     * @return bool Trả về True nếu API khỏe (healthy)
      */
     public function is_available()
     {
@@ -52,16 +52,16 @@ class local_entry_survey_ml_client
             $response = $this->make_request('GET', '/api/health');
             return isset($response['status']) && $response['status'] === 'healthy';
         } catch (Exception $e) {
-            debugging('ML API health check failed: ' . $e->getMessage(), DEBUG_DEVELOPER);
+            debugging('Kiểm tra sức khỏe ML API thất bại: ' . $e->getMessage(), DEBUG_DEVELOPER);
             return false;
         }
     }
 
     /**
-     * Get course recommendations from ML API
+     * Lấy danh sách khóa học đề xuất từ ML API
      * 
-     * @param object $responses Survey responses object
-     * @return array|false Recommendations array or false on failure
+     * @param object $responses Đối tượng chứa các câu trả lời khảo sát
+     * @return array|false Mảng chứa các đề xuất hoặc false nếu thất bại
      */
     public function get_recommendations($responses)
     {
@@ -69,7 +69,7 @@ class local_entry_survey_ml_client
             return false;
         }
 
-        // Prepare request payload
+        // Chuẩn bị cục dữ liệu (payload) để gửi đi
         $payload = array(
             'grade_level' => (int) $responses->grade_level,
             'learning_goal' => $responses->learning_goal,
@@ -91,22 +91,22 @@ class local_entry_survey_ml_client
                 return $response;
             }
 
-            debugging('ML API returned error: ' . json_encode($response), DEBUG_DEVELOPER);
+            debugging('ML API trả về lỗi: ' . json_encode($response), DEBUG_DEVELOPER);
             return false;
 
         } catch (Exception $e) {
-            debugging('ML API request failed: ' . $e->getMessage(), DEBUG_DEVELOPER);
+            debugging('Gửi request đến ML API thất bại: ' . $e->getMessage(), DEBUG_DEVELOPER);
             return false;
         }
     }
 
     /**
-     * Make HTTP request to ML API
+     * Thực hiện gửi HTTP request đến ML API
      * 
-     * @param string $method HTTP method (GET, POST)
-     * @param string $endpoint API endpoint
-     * @param array $data Request data for POST
-     * @return array Response data
+     * @param string $method Phương thức HTTP (GET, POST)
+     * @param string $endpoint Đường dẫn API (endpoint)
+     * @param array $data Dữ liệu request dành cho phương thức POST
+     * @return array Dữ liệu phản hồi từ API
      */
     private function make_request($method, $endpoint, $data = null)
     {
@@ -132,23 +132,23 @@ class local_entry_survey_ml_client
         $response = @file_get_contents($url, false, $context);
 
         if ($response === false) {
-            throw new Exception('Failed to connect to ML API at ' . $url);
+            throw new Exception('Không thể kết nối đến ML API tại ' . $url);
         }
 
         $decoded = json_decode($response, true);
 
         if ($decoded === null) {
-            throw new Exception('Invalid JSON response from ML API');
+            throw new Exception('Phản hồi JSON không hợp lệ từ ML API');
         }
 
         return $decoded;
     }
 
     /**
-     * Convert ML API response to format compatible with existing recommendation function
+     * Chuyển đổi phản hồi từ ML API sang định dạng tương thích với hàm lấy gợi ý hiện có
      * 
-     * @param array $ml_response Response from ML API
-     * @return array Scores in format expected by existing code
+     * @param array $ml_response Dữ liệu phản hồi từ ML API
+     * @return array Điểm số theo định dạng mã code hiện tại yêu cầu
      */
     public function convert_to_scores($ml_response)
     {
@@ -160,7 +160,7 @@ class local_entry_survey_ml_client
             }
         }
 
-        // Sort by score descending
+        // Sắp xếp điểm số theo thứ tự giảm dần
         arsort($scores);
 
         return $scores;
@@ -169,10 +169,10 @@ class local_entry_survey_ml_client
 
 
 /**
- * Get full ML response including profile
+ * Lấy toàn bộ phản hồi từ ML bao gồm cả hồ sơ học tập (profile)
  * 
- * @param object $responses Survey response object
- * @return array|false Full ML response or false
+ * @param object $responses Đối tượng chứa câu trả lời khảo sát
+ * @return array|false Toàn bộ phản hồi từ ML hoặc false
  */
 function local_entry_survey_get_ml_full_response($responses)
 {
